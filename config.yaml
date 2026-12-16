@@ -1,0 +1,102 @@
+# Configuración del noticiario.
+# Puedes editar este archivo directamente en GitHub: añadir o quitar fuentes,
+# cambiar el número de titulares o las palabras clave.
+
+zona_horaria: Europe/Madrid
+horas_ventana: 24          # solo noticias de las últimas N horas
+titulares_por_bloque: 6
+
+# Palabras que hacen que una noticia NO entre (ofertas, publicidad...).
+excluir_si_contiene:
+  - descuento
+  - descuentos
+  - oferta
+  - ofertas
+  - chollo
+  - rebaja
+  - rebajas
+  - black friday
+  - cyber monday
+  - código promocional
+  - cupón
+  - patrocinado
+  - "% off"
+  - horóscopo
+  - lotería de navidad comprobar
+  - crucigrama
+
+bloques:
+  - id: ia
+    titulo: Inteligencia artificial
+    icono: "🤖"
+    # Palabras que suben una noticia en el ranking (novedades).
+    impulso: [lanza, lanzamiento, presenta, anuncia, nuevo, nueva, estrena, llega,
+              launch, launches, release, releases, announces, introduces, unveils, new,
+              gpt, gemini, claude, llama, modelo, model, agente, agent]
+    fuentes:
+      - {nombre: Xataka, url: "https://www.xataka.com/tag/inteligencia-artificial/rss2.xml"}
+      - {nombre: Genbeta, url: "https://www.genbeta.com/tag/inteligencia-artificial/rss2.xml"}
+      - {nombre: TechCrunch, url: "https://techcrunch.com/category/artificial-intelligence/feed/"}
+      - {nombre: The Verge, url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"}
+      - {nombre: OpenAI, url: "https://openai.com/news/rss.xml", oficial: true}
+      - {nombre: Google AI, url: "https://blog.google/innovation-and-ai/technology/ai/rss/", oficial: true}
+      # Anthropic no publica RSS propio: este feed lo genera la comunidad a partir de anthropic.com/news
+      - {nombre: Anthropic, url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml", oficial: true}
+
+  - id: tecnologia
+    titulo: Tecnología
+    icono: "💻"
+    impulso: [lanza, presenta, anuncia, nuevo, nueva, estrena, llega, launch, launches,
+              release, announces, unveils, new, iphone, android, apple, samsung, google,
+              microsoft, windows, chip, móvil]
+    # Las noticias que ya salen en el bloque de IA no se repiten aquí.
+    evitar_repetir_de: [ia]
+    fuentes:
+      - {nombre: Xataka, url: "https://www.xataka.com/feedburner.xml"}
+      - {nombre: Hipertextual, url: "https://hipertextual.com/feed"}
+      - {nombre: Genbeta, url: "https://www.genbeta.com/feedburner.xml"}
+      - {nombre: The Verge, url: "https://www.theverge.com/rss/index.xml"}
+      - {nombre: Ars Technica, url: "https://feeds.arstechnica.com/arstechnica/index"}
+
+  - id: politica
+    titulo: Política de España
+    icono: "🏛️"
+    impulso: [gobierno, sánchez, feijóo, abascal, pp, psoe, vox, sumar, podemos, junts,
+              pnv, erc, bildu, congreso, senado, ministro, ministra, moncloa, presupuestos,
+              elecciones, ley, tribunal, supremo, constitucional, fiscal, parlamento]
+    fuentes:
+      - {nombre: El País, url: "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada"}
+      - {nombre: El Mundo, url: "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml"}
+      - {nombre: elDiario.es, url: "https://www.eldiario.es/rss/politica/"}
+      - {nombre: ABC, url: "https://www.abc.es/rss/2.0/espana/"}
+      - {nombre: El Confidencial, url: "https://rss.elconfidencial.com/espana/"}
+      - {nombre: La Razón, url: "https://www.larazon.es/espana/?outputType=xml"}
+
+  - id: realmadrid
+    titulo: Real Madrid
+    icono: "⚽"
+    impulso: [fichaje, lesión, convocatoria, once, alineación, rueda de prensa, renovación,
+              mbappé, vinicius, bellingham, valverde, courtois, bernabéu, champions, liga, copa]
+    fuentes:
+      - {nombre: Marca, url: "https://e00-marca.uecdn.es/rss/futbol/real-madrid.xml"}
+      - {nombre: AS, url: "https://feeds.as.com/mrss-s/list/as/site/as.com/tag/real_madrid_a"}
+      # Relevo no tiene feed del Madrid actualizado: se usa el general filtrando por palabras.
+      - nombre: Relevo
+        url: "https://www.relevo.com/feed/"
+        solo_si_contiene: [real madrid, madridista, bernabéu, valdebebas, mbappé, vinicius,
+                           bellingham, courtois, valverde, florentino]
+      - {nombre: Mundo Deportivo, url: "https://www.mundodeportivo.com/rss/futbol/real-madrid"}
+      # realmadrid.com no tiene RSS: se usa Google News filtrado a esa web.
+      - {nombre: realmadrid.com, url: "https://news.google.com/rss/search?q=site:realmadrid.com+when:1d&hl=es&gl=ES&ceid=ES:es", oficial: true}
+
+  - id: importante
+    titulo: Lo más importante del día
+    icono: "📰"
+    impulso: []
+    fuentes:
+      # RTVE y EFE ya no tienen RSS que funcione: se usa Google News filtrado a cada web.
+      - {nombre: RTVE, url: "https://news.google.com/rss/search?q=site:rtve.es/noticias+when:1d&hl=es&gl=ES&ceid=ES:es"}
+      - {nombre: EFE, url: "https://news.google.com/rss/search?q=site:efe.com+when:1d&hl=es&gl=ES&ceid=ES:es"}
+      - {nombre: Europa Press, url: "https://www.europapress.es/rss/rss.aspx"}
+      - {nombre: 20minutos, url: "https://www.20minutos.es/rss/"}
+      - {nombre: La Vanguardia, url: "https://www.lavanguardia.com/rss/home.xml"}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noticiario · días anteriores</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+<script>(function(){var t=localStorage.getItem('tema');if(t)document.documentElement.setAttribute('data-tema',t);})();</script>
+<style>{% include "base.css.j2" %}</style>
+</head>
+<body>
+<div class="envoltura">
+  <header class="portada">
+    <h1>Noticia<span>rio</span></h1>
+    <p class="fecha">Días anteriores · <a href="../">volver a hoy</a></p>
+  </header>
+  <ul class="dias">
+    {% for d in dias %}<li><a href="{{ d.dia }}.html">{{ d.texto }}</a></li>{% endfor %}
+  </ul>
+</div>
+</body>
+</html>

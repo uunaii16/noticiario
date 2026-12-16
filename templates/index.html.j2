@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noticiario · {{ fecha }}</title>
+<meta name="description" content="Resumen diario de noticias: IA, tecnología, política, Real Madrid y lo más importante del día.">
+<meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+<script>(function(){var t=localStorage.getItem('tema');if(t)document.documentElement.setAttribute('data-tema',t);})();</script>
+<style>{% include "base.css.j2" %}</style>
+</head>
+<body>
+<div class="envoltura">
+  <header class="portada">
+    <div class="marca">
+      <div>
+        <h1>Noticia<span>rio</span></h1>
+        <p class="fecha">{{ fecha }} · actualizado a las {{ hora }}</p>
+      </div>
+      <button class="tema" id="tema" aria-label="Cambiar modo claro u oscuro" title="Modo claro / oscuro"></button>
+    </div>
+  </header>
+
+  <nav class="indice" aria-label="Bloques">
+    {% for b in bloques %}<a href="#{{ b.id }}">{{ b.icono }} {{ b.titulo }}</a>{% endfor %}
+  </nav>
+
+  <main>
+  {% for b in bloques %}
+    <section class="bloque" id="{{ b.id }}">
+      <h2>{{ b.icono }} {{ b.titulo }}</h2>
+      {% if b.entradas %}
+      <ol class="noticias">
+        {% for e in b.entradas %}
+        <li>
+          <a class="titular" href="{{ e.enlace }}" target="_blank" rel="noopener">{{ e.titulo }}</a>
+          {% if e.resumen %}<p class="resumen">{{ e.resumen }}</p>{% endif %}
+          <div class="meta">
+            <span class="hora">{{ "ayer " if e.ayer }}{{ e.hora }}</span>
+            {% if e.enlaces|length > 1 %}<span class="varias">{{ e.enlaces|length }} medios:</span>{% endif %}
+            {% for l in e.enlaces %}<a class="fuente" href="{{ l.enlace }}" target="_blank" rel="noopener" title="{{ l.titulo }}">{{ l.fuente }}</a>{% endfor %}
+          </div>
+        </li>
+        {% endfor %}
+      </ol>
+      {% else %}
+      <ol class="noticias"><li><p class="vacio">No hay noticias de este bloque en las últimas {{ horas }} horas.</p></li></ol>
+      {% endif %}
+      {% if b.fallos %}<p class="aviso">Hoy no se ha podido leer: {{ b.fallos|join(", ") }}.</p>{% endif %}
+    </section>
+  {% endfor %}
+  </main>
+
+  <footer>
+    <p>Se actualiza solo cada día a las 7:00 (hora de Madrid) con noticias de las últimas {{ horas }} horas leídas por RSS.
+    Cuando varios medios cuentan lo mismo, sale una sola vez con el enlace de cada uno.</p>
+    <p><a href="{{ raiz }}archivo/">Días anteriores</a>{% if es_archivo %} · <a href="{{ raiz }}">Hoy</a>{% endif %}</p>
+    <details>
+      <summary>Estado de las fuentes</summary>
+      <ul class="estado">
+        {% for f in fuentes|sort(attribute="fuente") %}
+        <li{% if not f.ok %} class="ko"{% endif %}>{{ f.fuente }} ({{ f.bloque }}): {% if f.ok %}{{ f.n }}{% else %}falló{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </details>
+  </footer>
+</div>
+<script>
+(function(){
+  var r=document.documentElement, b=document.getElementById('tema');
+  function oscuro(){var t=r.getAttribute('data-tema');return t?t==='oscuro':matchMedia('(prefers-color-scheme: dark)').matches;}
+  function pinta(){b.textContent=oscuro()?'☀️':'🌙';}
+  pinta();
+  b.addEventListener('click',function(){
+    var nuevo=oscuro()?'claro':'oscuro';
+    r.setAttribute('data-tema',nuevo); localStorage.setItem('tema',nuevo); pinta();
+  });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',pinta);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+name: Noticiario diario
+
+on:
+  # GitHub usa hora UTC y no entiende el horario de verano, así que se lanza dos
+  # veces (04:45 y 05:45 UTC) y el primer paso espera hasta las 7:00 de Madrid.
+  # En verano las dos caen después de las 6:30: la segunda ve que ya se publicó
+  # ese día y no hace nada.
+  schedule:
+    - cron: "45 4 * * *"
+    - cron: "45 5 * * *"
+  # Botón "Run workflow" para lanzarlo a mano cuando quieras.
+  workflow_dispatch:
+
+permissions:
+  contents: write   # guardar la página del día en archivo/
+  pages: write      # publicar en GitHub Pages
+  id-token: write
+
+concurrency:
+  group: noticiario
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50   # para ver si hoy ya se publicó
+
+      - name: Esperar a las 7:00 de Madrid
+        id: hora
+        if: github.event_name == 'schedule'
+        run: |
+          ahora=$(TZ=Europe/Madrid date +%H:%M)
+          hoy=$(TZ=Europe/Madrid date +%Y-%m-%d)
+          min=$((10#$(TZ=Europe/Madrid date +%H) * 60 + 10#$(TZ=Europe/Madrid date +%M)))
+          echo "Hora en Madrid: $ahora"
+          if git log --format=%s | grep -qx "Noticiario $hoy (programado)"; then
+            echo "Hoy ya se publicó la edición de las 7:00. No se hace nada."
+            echo "saltar=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ $min -lt 390 ]; then
+            echo "Antes de las 6:30 (es la ejecución de más del horario de invierno). No se hace nada."
+            echo "saltar=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ $min -lt 420 ]; then
+            espera=$(( (420 - min) * 60 - 10#$(date +%S) ))
+            echo "Esperando $espera segundos hasta las 7:00..."
+            sleep $espera
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.hora.outputs.saltar != 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        if: steps.hora.outputs.saltar != 'true'
+        run: pip install -r requirements.txt
+
+      - name: Generar la página
+        if: steps.hora.outputs.saltar != 'true'
+        run: python build.py
+
+      - name: Guardar el día en el archivo
+        if: steps.hora.outputs.saltar != 'true'
+        run: |
+          git config user.name "noticiario-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          hoy=$(TZ=Europe/Madrid date +%Y-%m-%d)
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            mensaje="Noticiario $hoy (programado)"
+          else
+            mensaje="Noticiario $hoy (manual)"
+          fi
+          git add archivo/
+          # --allow-empty: la marca "(programado)" debe quedar aunque la página no cambie
+          git commit --allow-empty -m "$mensaje"
+          # si alguien ha cambiado el repo mientras tanto, se integra antes de subir
+          for intento in 1 2 3; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep 5
+          done
+          echo "No se pudo guardar el archivo en el repo"
+          exit 1
+
+      - uses: actions/configure-pages@v5
+        if: steps.hora.outputs.saltar != 'true'
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.hora.outputs.saltar != 'true'
+        with:
+          path: site
+
+      - name: Publicar en GitHub Pages
+        id: despliegue
+        if: steps.hora.outputs.saltar != 'true'
+        uses: actions/deploy-pages@v4
