@@ -23,9 +23,8 @@ concurrency:
 jobs:
   generar:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.despliegue.outputs.page_url }}
+    outputs:
+      saltar: ${{ steps.hora.outputs.saltar }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -99,7 +98,16 @@ jobs:
         with:
           path: site
 
+  # La publicación va en un trabajo aparte: si se hace en el mismo trabajo que
+  # sube la web, GitHub a veces no encuentra el paquete "github-pages".
+  publicar:
+    needs: generar
+    if: needs.generar.outputs.saltar != 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
       - name: Publicar en GitHub Pages
         id: despliegue
-        if: steps.hora.outputs.saltar != 'true'
         uses: actions/deploy-pages@v4
