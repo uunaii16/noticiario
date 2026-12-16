@@ -119,6 +119,8 @@ class Noticia:
     fecha: dt.datetime
     resumen: str
     oficial: bool
+    idioma: str = "es"
+    titulo_original: str = ""
     toks: set[str] = field(default_factory=set)
 
 
@@ -245,8 +247,77 @@ def leer_fuente(fuente: dict, orden: int, ahora: dt.datetime, horas: int,
             fecha=fecha,
             resumen=recortar(resumen, 220) if resumen.lower() != titulo.lower() else "",
             oficial=bool(fuente.get("oficial")),
+            idioma=fuente.get("idioma", "es"),
         ))
     return noticias
+
+
+# ---------------------------------------------------------------------------
+# Traducción al español (modelo libre que se ejecuta en el propio ordenador)
+# ---------------------------------------------------------------------------
+
+ARCHIVOS_MODELO = ["model.bin", "config.json", "shared_vocabulary.json", "source.spm", "target.spm"]
+
+
+def preparar_modelo(conf: dict) -> Path:
+    """Descarga el modelo de traducción la primera vez (luego GitHub lo guarda en caché)."""
+    carpeta = RAIZ / conf.get("carpeta", ".modelos/en-es")
+    if all((carpeta / f).exists() for f in ARCHIVOS_MODELO):
+        return carpeta
+    carpeta.mkdir(parents=True, exist_ok=True)
+    base = f"https://huggingface.co/{conf['modelo']}/resolve/{conf['revision']}/"
+    for f in ARCHIVOS_MODELO:
+        print(f"  Descargando modelo de traducción: {f}")
+        with requests.get(base + f, stream=True, timeout=120) as r:
+            r.raise_for_status()
+            tmp = carpeta / (f + ".part")
+            with open(tmp, "wb") as fh:
+                for trozo in r.iter_content(1 << 20):
+                    fh.write(trozo)
+            tmp.rename(carpeta / f)
+    return carpeta
+
+
+def corregir(texto: str, correcciones: dict[str, str]) -> str:
+    """Arregla fallos típicos del traductor (nombres de marcas traducidos, etc.)."""
+    for mal, bien in correcciones.items():
+        texto = re.sub(r"(?<!\w)" + re.escape(mal) + r"(?!\w)", bien, texto)
+    return texto
+
+
+def traducir_noticias(noticias: list[Noticia], conf: dict) -> None:
+    """Traduce al español los titulares y resúmenes de las fuentes en inglés.
+
+    Usa OPUS-MT (Universidad de Helsinki), un modelo de traducción libre y
+    gratuito que corre en la máquina de GitHub: sin APIs ni límites. Si algo
+    falla, las noticias se quedan en inglés y la web se genera igual.
+    """
+    pendientes = [n for n in noticias if n.idioma == "en"]
+    if not pendientes:
+        return
+    try:
+        import ctranslate2
+        import sentencepiece as spm
+
+        carpeta = preparar_modelo(conf)
+        t0 = time.time()
+        traductor = ctranslate2.Translator(str(carpeta), device="cpu", compute_type="int8")
+        sp_origen = spm.SentencePieceProcessor(model_file=str(carpeta / "source.spm"))
+        sp_destino = spm.SentencePieceProcessor(model_file=str(carpeta / "target.spm"))
+
+        textos = sorted({n.titulo for n in pendientes} | {n.resumen for n in pendientes if n.resumen})
+        entrada = [sp_origen.encode(t, out_type=str)[:200] + ["</s>"] for t in textos]
+        salida = traductor.translate_batch(entrada, beam_size=4, max_batch_size=32)
+        traducido = {t: corregir(sp_destino.decode(r.hypotheses[0]).strip(), conf.get("correcciones", {}))
+                     for t, r in zip(textos, salida)}
+        for n in pendientes:
+            n.titulo_original = n.titulo
+            n.titulo = traducido.get(n.titulo) or n.titulo
+            if n.resumen:
+                n.resumen = traducido.get(n.resumen) or n.resumen
+        print(f"  Traducidos {len(textos)} textos del inglés en {time.time() - t0:.0f} s")
+    except Exception as e:  # noqa: BLE001
+        print(f"  AVISO: no se pudo traducir ({e}). Las noticias en inglés se quedan en inglés.")
 
 
 # ---------------------------------------------------------------------------
@@ -447,7 +518,12 @@ def main() -> None:
         print("\nERROR: ninguna fuente ha dado noticias. No se genera la página.")
         sys.exit(1)
 
-    # 2) Agrupar, puntuar y elegir
+    # 2) Traducir lo que está en inglés (antes de agrupar, así una noticia en
+    #    inglés y la misma en español se reconocen como la misma)
+    if config.get("traduccion"):
+        traducir_noticias([n for ns in resultados.values() for n in ns], config["traduccion"])
+
+    # 3) Agrupar, puntuar y elegir
     # Frecuencia de cada palabra en todos los titulares del día (para los temas calientes)
     fondo: dict[str, int] = {}
     todas = [n for ns in resultados.values() for n in ns]
@@ -514,11 +590,12 @@ def main() -> None:
             primera = p.fecha.astimezone(tz)
             entradas.append({
                 "titulo": p.titulo,
+                "titulo_original": p.titulo_original,
                 "enlace": p.enlace,
                 "resumen": p.resumen,
                 "hora": primera.strftime("%H:%M"),
                 "dia": dia_relativo(primera.date(), ahora_local.date()),
-                "enlaces": [{"fuente": f, "enlace": n.enlace, "titulo": n.titulo}
+                "enlaces": [{"fuente": f, "enlace": n.enlace, "titulo": n.titulo_original or n.titulo}
                             for f, n in por_fuente.items()],
             })
         enlaces_usados[bid] = usados
@@ -534,7 +611,7 @@ def main() -> None:
             "fallos": fallos,
         })
 
-    # 3) Escribir la web
+    # 4) Escribir la web
     env = Environment(loader=FileSystemLoader(RAIZ / "templates"),
                       autoescape=select_autoescape(["html", "j2"]))
     plantilla = env.get_template("index.html.j2")

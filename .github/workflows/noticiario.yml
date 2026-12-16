@@ -60,6 +60,15 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      # El modelo de traducción (~470 MB) se descarga una vez y se guarda en caché.
+      - name: Caché del modelo de traducción
+        if: steps.hora.outputs.saltar != 'true'
+        uses: actions/cache@v4
+        with:
+          path: .modelos
+          key: modelo-${{ hashFiles('config.yaml') }}
+          restore-keys: modelo-
+
       - name: Instalar dependencias
         if: steps.hora.outputs.saltar != 'true'
         run: pip install -r requirements.txt

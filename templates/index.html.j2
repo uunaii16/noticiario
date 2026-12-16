@@ -35,7 +35,7 @@
       <ol class="noticias">
         {% for e in b.entradas %}
         <li>
-          <a class="titular" href="{{ e.enlace }}" target="_blank" rel="noopener">{{ e.titulo }}</a>
+          <a class="titular" href="{{ e.enlace }}" target="_blank" rel="noopener"{% if e.titulo_original %} title="Original: {{ e.titulo_original }}"{% endif %}>{{ e.titulo }}</a>
           {% if e.resumen %}<p class="resumen">{{ e.resumen }}</p>{% endif %}
           <div class="meta">
             <span class="hora">{{ e.dia ~ " " if e.dia }}{{ e.hora }}</span>

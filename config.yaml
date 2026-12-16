@@ -6,6 +6,27 @@ zona_horaria: Europe/Madrid
 horas_ventana: 24          # solo noticias de las últimas N horas
 titulares_por_bloque: 10
 
+# Traducción al español de las fuentes marcadas con "idioma: en".
+# Modelo libre OPUS-MT (Universidad de Helsinki) que corre en la propia máquina
+# de GitHub: gratis y sin límites. Se descarga una vez (~470 MB) y se guarda en caché.
+traduccion:
+  modelo: ooeoeo/opus-mt-tc-big-en-es-ct2-float16
+  revision: 685e28454c38f960d9cddc89e3a6881ec62dc765
+  carpeta: .modelos/en-es
+  # Fallos típicos del traductor: "lo que sale" -> "lo que debería poner".
+  correcciones:
+    Antrópico: Anthropic
+    antrópico: Anthropic
+    Antropico: Anthropic
+    con el brazo: con Arm
+    la computadora: el ordenador
+    una computadora: un ordenador
+    las computadoras: los ordenadores
+    computadora: ordenador
+    computadoras: ordenadores
+    Computadora: Ordenador
+    Géminis: Gemini
+
 # Palabras que hacen que una noticia NO entre (ofertas, publicidad...).
 excluir_si_contiene:
   - descuento
@@ -15,6 +36,7 @@ excluir_si_contiene:
   - chollo
   - rebaja
   - rebajas
+  - liquidación
   - black friday
   - cyber monday
   - código promocional
@@ -54,18 +76,19 @@ bloques:
     fuentes:
       - {nombre: Xataka, url: "https://www.xataka.com/tag/inteligencia-artificial/rss2.xml"}
       - {nombre: Genbeta, url: "https://www.genbeta.com/tag/inteligencia-artificial/rss2.xml"}
-      - {nombre: TechCrunch, url: "https://techcrunch.com/category/artificial-intelligence/feed/"}
-      - {nombre: The Verge, url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"}
-      - {nombre: OpenAI, url: "https://openai.com/news/rss.xml", oficial: true}
-      - {nombre: Google AI, url: "https://blog.google/innovation-and-ai/technology/ai/rss/", oficial: true}
+      - {nombre: TechCrunch, url: "https://techcrunch.com/category/artificial-intelligence/feed/", idioma: en}
+      - {nombre: The Verge, url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", idioma: en}
+      - {nombre: OpenAI, url: "https://openai.com/news/rss.xml", idioma: en, oficial: true}
+      - {nombre: Google AI, url: "https://blog.google/innovation-and-ai/technology/ai/rss/", idioma: en, oficial: true}
       # Anthropic no publica RSS propio: este feed lo genera la comunidad a partir de anthropic.com/news
-      - {nombre: Anthropic, url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml", oficial: true}
-      - {nombre: The Decoder, url: "https://the-decoder.com/feed/"}
+      - {nombre: Anthropic, url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml", idioma: en, oficial: true}
+      - {nombre: The Decoder, url: "https://the-decoder.com/feed/", idioma: en}
       # Google News junta cientos de medios; cada noticia cuenta como de su medio real.
       # Es lo que permite ver qué noticias de IA están contando muchos medios a la vez.
       - nombre: Google News (inglés)
         url: "https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+Gemini+OR+ChatGPT+OR+Claude+OR+%22artificial+intelligence%22+when:2d&hl=en-US&gl=US&ceid=US:en"
         agregador: true
+        idioma: en
         excluir_medios: [Motley Fool, Yahoo Finance, Benzinga, MarketBeat, Seeking Alpha, Investing.com, TipRanks, Zacks]
       - nombre: Google News (español)
         url: "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+OR+OpenAI+OR+ChatGPT+OR+Gemini+OR+Anthropic+when:2d&hl=es&gl=ES&ceid=ES:es"
@@ -84,8 +107,8 @@ bloques:
       - {nombre: Xataka, url: "https://www.xataka.com/feedburner.xml"}
       - {nombre: Hipertextual, url: "https://hipertextual.com/feed"}
       - {nombre: Genbeta, url: "https://www.genbeta.com/feedburner.xml"}
-      - {nombre: The Verge, url: "https://www.theverge.com/rss/index.xml"}
-      - {nombre: Ars Technica, url: "https://feeds.arstechnica.com/arstechnica/index"}
+      - {nombre: The Verge, url: "https://www.theverge.com/rss/index.xml", idioma: en}
+      - {nombre: Ars Technica, url: "https://feeds.arstechnica.com/arstechnica/index", idioma: en}
 
   - id: politica
     titulo: Política de España
