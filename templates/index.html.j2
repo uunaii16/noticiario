@@ -38,7 +38,7 @@
           <a class="titular" href="{{ e.enlace }}" target="_blank" rel="noopener">{{ e.titulo }}</a>
           {% if e.resumen %}<p class="resumen">{{ e.resumen }}</p>{% endif %}
           <div class="meta">
-            <span class="hora">{{ "ayer " if e.ayer }}{{ e.hora }}</span>
+            <span class="hora">{{ e.dia ~ " " if e.dia }}{{ e.hora }}</span>
             {% if e.enlaces|length > 1 %}<span class="varias">{{ e.enlaces|length }} medios:</span>{% endif %}
             {% for l in e.enlaces %}<a class="fuente" href="{{ l.enlace }}" target="_blank" rel="noopener" title="{{ l.titulo }}">{{ l.fuente }}</a>{% endfor %}
           </div>
@@ -46,7 +46,7 @@
         {% endfor %}
       </ol>
       {% else %}
-      <ol class="noticias"><li><p class="vacio">No hay noticias de este bloque en las últimas {{ horas }} horas.</p></li></ol>
+      <ol class="noticias"><li><p class="vacio">No hay noticias de este bloque en las últimas {{ b.horas }} horas.</p></li></ol>
       {% endif %}
       {% if b.fallos %}<p class="aviso">Hoy no se ha podido leer: {{ b.fallos|join(", ") }}.</p>{% endif %}
     </section>

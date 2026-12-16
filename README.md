@@ -7,12 +7,17 @@ Real Madrid y Lo más importante del día). Se regenera solo cada mañana a las
 ## Cómo funciona
 
 1. `build.py` descarga todos los feeds RSS de `config.yaml`.
-2. Se queda con las noticias de las últimas 24 horas y quita ofertas y publicidad.
+2. Se queda con las noticias de las últimas 24 horas (48 en IA) y quita ofertas y publicidad.
 3. Junta las noticias que cuentan lo mismo en varios medios (compara las palabras
    del titular y del inicio del resumen) y deja un enlace por medio.
 4. Ordena por relevancia: cuantos más medios la publican, más arriba. Suman
    también los blogs oficiales (OpenAI, Google, Anthropic, realmadrid.com),
    las palabras de "novedad" de cada bloque y lo reciente que es.
+   En IA, además, se usa Google News (en inglés y en español) para saber cuántos
+   medios cuentan cada noticia, y se detecta el "tema del momento": una palabra
+   poco habitual (p. ej. el nombre de un modelo nuevo) que aparece en titulares
+   de muchos medios distintos sube todas las noticias que la mencionan, y solo
+   sale un titular por tema para que no se repita.
 5. Escribe la web en `site/` y guarda una copia del día en `archivo/`.
 
 ## Archivos

@@ -2,7 +2,7 @@
 """Genera el noticiario diario a partir de feeds RSS.
 
 Lee config.yaml, descarga los feeds, se queda con las noticias de las últimas
-24 horas, junta las que cuentan lo mismo en varias fuentes, elige las más
+24 horas (o las que diga cada bloque), junta las que cuentan lo mismo en varias fuentes, elige las más
 relevantes de cada bloque y escribe la web en la carpeta site/.
 
 Uso:
@@ -227,10 +227,20 @@ def leer_fuente(fuente: dict, orden: int, ahora: dt.datetime, horas: int,
             continue
         if solo_si and not contiene_alguna(texto, solo_si):
             continue
+        nombre = fuente["nombre"]
+        if fuente.get("agregador"):
+            # Google News junta muchos medios: cada noticia cuenta como de su medio
+            # real, así una noticia contada por 8 medios sube por encima del resto.
+            medio = (e.get("source") or {}).get("title") or ""
+            if not medio:
+                continue
+            if any(contiene_alguna(medio, [x]) for x in fuente.get("excluir_medios", [])):
+                continue
+            nombre = medio
         noticias.append(Noticia(
             titulo=titulo,
             enlace=enlace,
-            fuente=fuente["nombre"],
+            fuente=nombre,
             orden_fuente=orden,
             fecha=fecha,
             resumen=recortar(resumen, 220) if resumen.lower() != titulo.lower() else "",
@@ -311,14 +321,50 @@ def agrupar(noticias: list[Noticia]) -> tuple[list[Grupo], dict[str, float]]:
     return grupos, idf
 
 
-def puntuar(g: Grupo, ahora: dt.datetime, horas: int, impulso: list[str]) -> float:
+def tokens_tema(texto: str, equivalencias: dict[str, str]) -> set[str]:
+    """Tokens del titular, pasando palabras en español a su equivalente en inglés."""
+    eq = {tokens(k)[0]: tokens(v)[0] for k, v in equivalencias.items() if tokens(k) and tokens(v)}
+    return {eq.get(t, t) for t in tokens(texto)}
+
+
+def temas_calientes(noticias: list[Noticia], fondo: dict[str, int], total_fondo: int,
+                    equivalencias: dict[str, str], genericas: list[str], minimo: int) -> dict[str, int]:
+    """Palabras poco habituales que aparecen en titulares de muchos medios distintos.
+
+    Sirve para detectar el tema del momento (p. ej. el nombre de un modelo nuevo)
+    aunque cada medio lo cuente con un titular distinto y no se agrupen.
+    Devuelve {palabra: nº de medios}.
+    """
+    genericas_t = {t for w in genericas for t in tokens(w)}
+    medios: dict[str, set[str]] = {}
+    for n in noticias:
+        for t in tokens_tema(n.titulo, equivalencias):
+            if t.isdigit() or t in genericas_t or len(t) < 4:
+                continue
+            medios.setdefault(t, set()).add(n.fuente)
+    resultado = {}
+    for t, ms in medios.items():
+        # si la palabra sale en más del 3 % de todos los titulares del día
+        # (de todos los bloques), es demasiado común para ser "un tema"
+        if len(ms) >= minimo and fondo.get(t, 0) <= 0.03 * total_fondo:
+            resultado[t] = len(ms)
+    return resultado
+
+
+def puntuar(g: Grupo, ahora: dt.datetime, horas: int, impulso: list[str],
+            calientes: dict[str, int] | None = None, extra_oficial: float = 6.0,
+            equivalencias: dict[str, str] | None = None) -> float:
     n_fuentes = len(g.fuentes)
     p = g.principal
     score = 10.0 * n_fuentes
     if n_fuentes > 1:
         score += 2.0 * math.log(len(g.noticias))
     if any(n.oficial for n in g.noticias):
-        score += 6.0
+        score += extra_oficial
+    if calientes:
+        tt = {t for n in g.noticias for t in tokens_tema(n.titulo, equivalencias or {})}
+        mejor = max((calientes[t] for t in tt if t in calientes), default=0)
+        score += 3.0 * min(mejor, 8)
     if impulso:
         texto = " ".join(n.titulo for n in g.noticias)
         hits = sum(1 for w in impulso if contiene_alguna(texto, [w]))
@@ -326,6 +372,9 @@ def puntuar(g: Grupo, ahora: dt.datetime, horas: int, impulso: list[str]) -> flo
     mas_reciente = max(n.fecha for n in g.noticias)
     horas_pasadas = (ahora - mas_reciente).total_seconds() / 3600
     score += 3.0 * max(0.0, 1 - horas_pasadas / max(horas, 1))
+    # con ventanas de más de un día, lo de ayer tiene que ser bastante más gordo
+    if horas_pasadas > 24:
+        score -= 8.0 * (horas_pasadas - 24) / 24
     # titulares muy cortos o de directos/podcasts suelen aportar poco
     if len(p.titulo) < 25:
         score -= 2
@@ -339,6 +388,15 @@ def puntuar(g: Grupo, ahora: dt.datetime, horas: int, impulso: list[str]) -> flo
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
          "septiembre", "octubre", "noviembre", "diciembre"]
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+
+
+def dia_relativo(d: dt.date, hoy: dt.date) -> str:
+    dias = (hoy - d).days
+    if dias <= 0:
+        return ""
+    if dias == 1:
+        return "ayer"
+    return f"{DIAS[d.weekday()]} {d.day}"
 
 
 def fecha_larga(d: dt.datetime) -> str:
@@ -366,8 +424,9 @@ def main() -> None:
     tareas = {}
     with cf.ThreadPoolExecutor(max_workers=10) as pool:
         for bloque in config["bloques"]:
+            horas_b = int(bloque.get("horas_ventana", horas))
             for i, fuente in enumerate(bloque["fuentes"]):
-                fut = pool.submit(leer_fuente, fuente, i, ahora, horas, excluir, args.fixtures)
+                fut = pool.submit(leer_fuente, fuente, i, ahora, horas_b, excluir, args.fixtures)
                 tareas[fut] = (bloque["id"], fuente)
         resultados: dict[str, list[Noticia]] = {b["id"]: [] for b in config["bloques"]}
         estado_fuentes = []
@@ -377,7 +436,7 @@ def main() -> None:
                 ns = fut.result()
                 resultados[bid].extend(ns)
                 estado_fuentes.append({"bloque": bid, "fuente": fuente["nombre"], "ok": True, "n": len(ns)})
-                print(f"  OK   [{bid}] {fuente['nombre']}: {len(ns)} noticias en {horas} h")
+                print(f"  OK   [{bid}] {fuente['nombre']}: {len(ns)} noticias")
             except Exception as e:  # noqa: BLE001
                 estado_fuentes.append({"bloque": bid, "fuente": fuente["nombre"], "ok": False, "error": str(e)[:200]})
                 print(f"  FALLO [{bid}] {fuente['nombre']}: {e}")
@@ -389,6 +448,12 @@ def main() -> None:
         sys.exit(1)
 
     # 2) Agrupar, puntuar y elegir
+    # Frecuencia de cada palabra en todos los titulares del día (para los temas calientes)
+    fondo: dict[str, int] = {}
+    todas = [n for ns in resultados.values() for n in ns]
+    for n in todas:
+        for t in set(tokens(n.titulo)):
+            fondo[t] = fondo.get(t, 0) + 1
     bloques_salida = []
     enlaces_usados: dict[str, set[str]] = {}
     titulos_usados: dict[str, set[str]] = {}
@@ -404,9 +469,35 @@ def main() -> None:
             noticias = [n for n in noticias
                         if n.enlace not in evitar and sin_acentos(n.titulo.lower()) not in titulos_evitar]
 
+        horas_b = int(bloque.get("horas_ventana", horas))
+        calientes = {}
+        equivalencias = bloque.get("equivalencias", {})
+        if bloque.get("temas_calientes"):
+            calientes = temas_calientes(noticias, fondo, len(todas), equivalencias,
+                                        bloque.get("palabras_genericas", []),
+                                        int(bloque.get("temas_minimo_medios", 3)))
+            if calientes:
+                print(f"  Temas del momento [{bid}]: " + ", ".join(
+                    f"{t} ({c})" for t, c in sorted(calientes.items(), key=lambda x: -x[1])[:10]))
         grupos, idf = agrupar(noticias)
-        grupos.sort(key=lambda g: puntuar(g, ahora, horas, bloque.get("impulso", [])), reverse=True)
-        elegidos = grupos[:por_bloque]
+        puntos = {id(g): puntuar(g, ahora, horas_b, bloque.get("impulso", []), calientes,
+                                 float(bloque.get("extra_oficial", 6)), equivalencias)
+                  for g in grupos}
+        grupos.sort(key=lambda g: puntos[id(g)], reverse=True)
+        # Un solo titular por tema del momento (dos si es un tema pequeño), para
+        # que no se coma el bloque ni salga repetido en inglés y en español.
+        elegidos, por_tema = [], {}
+        for g in grupos:
+            tt = {t for n in g.noticias for t in tokens_tema(n.titulo, equivalencias)} & calientes.keys()
+            if tt:
+                # el tema de la noticia es su palabra caliente más fuerte
+                t = max(tt, key=lambda x: (calientes[x], x))
+                if por_tema.get(t, 0) >= (1 if calientes[t] >= 5 else 2):
+                    continue
+                por_tema[t] = por_tema.get(t, 0) + 1
+            elegidos.append(g)
+            if len(elegidos) == por_bloque:
+                break
 
         usados, usados_t = set(), set()
         entradas = []
@@ -426,7 +517,7 @@ def main() -> None:
                 "enlace": p.enlace,
                 "resumen": p.resumen,
                 "hora": primera.strftime("%H:%M"),
-                "ayer": primera.date() != ahora_local.date(),
+                "dia": dia_relativo(primera.date(), ahora_local.date()),
                 "enlaces": [{"fuente": f, "enlace": n.enlace, "titulo": n.titulo}
                             for f, n in por_fuente.items()],
             })
@@ -439,6 +530,7 @@ def main() -> None:
             "icono": bloque.get("icono", ""),
             "entradas": entradas,
             "total": len(noticias),
+            "horas": horas_b,
             "fallos": fallos,
         })
 

@@ -4,7 +4,7 @@
 
 zona_horaria: Europe/Madrid
 horas_ventana: 24          # solo noticias de las últimas N horas
-titulares_por_bloque: 6
+titulares_por_bloque: 10
 
 # Palabras que hacen que una noticia NO entre (ofertas, publicidad...).
 excluir_si_contiene:
@@ -29,6 +29,24 @@ bloques:
   - id: ia
     titulo: Inteligencia artificial
     icono: "🤖"
+    # En IA los lanzamientos gordos se siguen comentando varios días: se miran
+    # 48 h, pero lo de ayer necesita bastantes más medios para quedarse.
+    horas_ventana: 48
+    # Detecta el "tema del momento" (p. ej. el nombre de un modelo nuevo) cuando
+    # muchos medios lo mencionan aunque con titulares distintos, y lo sube.
+    temas_calientes: true
+    temas_minimo_medios: 3
+    # Palabras demasiado habituales en IA para contar como tema del momento.
+    palabras_genericas: [openai, anthropic, google, gemini, chatgpt, claude, meta, microsoft,
+                         apple, nvidia, amazon, inteligencia, artificial, model, modelo,
+                         agent, agente, empresa, company, startup, data, datos, tool, herramienta,
+                         first, primer, launch, lanza, nueva, nuevo, update]
+    # Los blogs oficiales suben un poco, pero menos que una noticia que cuentan varios medios
+    # (si no, se cuelan artículos corporativos del tipo "cómo usa X nuestros modelos").
+    extra_oficial: 3
+    # Para reconocer el mismo tema en titulares en español y en inglés.
+    equivalencias: {estados: states, demanda: sue, demandan: sue, demandas: sue,
+                    chips: chip, seguridad: safety, riesgos: risks}
     # Palabras que suben una noticia en el ranking (novedades).
     impulso: [lanza, lanzamiento, presenta, anuncia, nuevo, nueva, estrena, llega,
               launch, launches, release, releases, announces, introduces, unveils, new,
@@ -42,6 +60,17 @@ bloques:
       - {nombre: Google AI, url: "https://blog.google/innovation-and-ai/technology/ai/rss/", oficial: true}
       # Anthropic no publica RSS propio: este feed lo genera la comunidad a partir de anthropic.com/news
       - {nombre: Anthropic, url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml", oficial: true}
+      - {nombre: The Decoder, url: "https://the-decoder.com/feed/"}
+      # Google News junta cientos de medios; cada noticia cuenta como de su medio real.
+      # Es lo que permite ver qué noticias de IA están contando muchos medios a la vez.
+      - nombre: Google News (inglés)
+        url: "https://news.google.com/rss/search?q=OpenAI+OR+Anthropic+OR+Gemini+OR+ChatGPT+OR+Claude+OR+%22artificial+intelligence%22+when:2d&hl=en-US&gl=US&ceid=US:en"
+        agregador: true
+        excluir_medios: [Motley Fool, Yahoo Finance, Benzinga, MarketBeat, Seeking Alpha, Investing.com, TipRanks, Zacks]
+      - nombre: Google News (español)
+        url: "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+OR+OpenAI+OR+ChatGPT+OR+Gemini+OR+Anthropic+when:2d&hl=es&gl=ES&ceid=ES:es"
+        agregador: true
+        excluir_medios: [MarketScreener, DiarioBitcoin, Investing.com, Finect]
 
   - id: tecnologia
     titulo: Tecnología
