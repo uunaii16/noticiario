@@ -19,7 +19,10 @@
         <h1>Noticia<span>rio</span></h1>
         <p class="fecha">{{ fecha }} · actualizado a las {{ hora }}</p>
       </div>
-      <button class="tema" id="tema" aria-label="Cambiar modo claro u oscuro" title="Modo claro / oscuro"></button>
+      <div class="botones">
+        {% if not es_archivo %}<button class="tema" id="recargar" aria-label="Recargar las noticias" title="Recargar">🔄</button>{% endif %}
+        <button class="tema" id="tema" aria-label="Cambiar modo claro u oscuro" title="Modo claro / oscuro"></button>
+      </div>
     </div>
   </header>
 
@@ -67,6 +70,25 @@
     </details>
   </footer>
 </div>
+{% if not es_archivo %}<script>
+// Recarga: en la app de la pantalla de inicio no hay botón de recargar del navegador.
+// Se pide la página saltándose la caché. Además, al volver a abrir la app se mira
+// si hay una edición más nueva y, si la hay, se carga sola.
+(function(){
+  var generado={{ generado|tojson }}, btn=document.getElementById('recargar');
+  function recargar(){
+    btn.classList.add('girando');
+    location.replace(location.pathname+'?v='+Date.now()+location.hash);
+  }
+  btn.addEventListener('click',recargar);
+  function comprobar(){
+    fetch('estado.json?v='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();})
+      .then(function(e){ if(e.generado && e.generado!==generado) recargar(); }).catch(function(){});
+  }
+  document.addEventListener('visibilitychange',function(){ if(document.visibilityState==='visible') comprobar(); });
+  window.addEventListener('pageshow',comprobar);
+})();
+</script>{% endif %}
 <script>
 (function(){
   var r=document.documentElement, b=document.getElementById('tema');

@@ -623,6 +623,7 @@ def main() -> None:
 
     clave_dia = ahora_local.strftime("%Y-%m-%d")
     comun = {
+        "generado": ahora.isoformat(),
         "fecha": fecha_larga(ahora_local),
         "hora": ahora_local.strftime("%H:%M"),
         "bloques": bloques_salida,
