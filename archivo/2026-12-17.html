@@ -77,7 +77,10 @@ ul.dias li a::first-letter{text-transform:uppercase}
   h1{font-size:24px}
   .titular{font-size:16.5px}
   ul.estado{columns:1}
-}</style>
+}
+.botones{display:flex; gap:8px}
+@keyframes girar{to{transform:rotate(360deg)}}
+.girando{animation:girar .8s linear infinite}</style>
 </head>
 <body>
 <div class="envoltura">
@@ -85,9 +88,12 @@ ul.dias li a::first-letter{text-transform:uppercase}
     <div class="marca">
       <div>
         <h1>Noticia<span>rio</span></h1>
-        <p class="fecha">jueves 17 de diciembre de 2026 · actualizado a las 07:57</p>
+        <p class="fecha">jueves 17 de diciembre de 2026 · actualizado a las 08:06</p>
       </div>
-      <button class="tema" id="tema" aria-label="Cambiar modo claro u oscuro" title="Modo claro / oscuro"></button>
+      <div class="botones">
+        
+        <button class="tema" id="tema" aria-label="Cambiar modo claro u oscuro" title="Modo claro / oscuro"></button>
+      </div>
     </div>
   </header>
 
@@ -103,22 +109,22 @@ ul.dias li a::first-letter{text-transform:uppercase}
       <ol class="noticias">
         
         <li>
-          <a class="titular" href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQUE1oVVI4LTNsZU1UNU1aelYydmNsTUNmMDZMVkNmWU1kdTNHeDZXSEVidmY4TEhQTGlJU1BidzVfTzU3RS1CSy1JX2EySXJfVEl3T19YOEh3UzJwN29qbDBscVhPaFZrMGpmQ1kzcGJtWGl5M1dOME9TT3lMZzhodkNB?oc=5" target="_blank" rel="noopener" title="Original: Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access">Google lanza un nuevo modelo cibernético Gemini Titanium, y un nivel de acceso “más estricto”</a>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXppTXNUZ3czMFdJZ2liSU41OV9kNVJZNElBV0hHUzZCYkN0Q0RjczBVWjJNYVk1eVlBR2d5MnUtZGJzRHhPdklURDVvUUN1MlNuQnpmSC0zWFhhSi01c1AyRks5dDBjdHRGeE43ZUdNcnpSUGZ5bjdsYVd5bmVvdkVTN1Vqdl9WeHpRTzBxMEZ2bDFpekJ5M2dBSQ?oc=5" target="_blank" rel="noopener" title="Original: Google Unveils New Cybersecurity Model, Gemini Titanium">Google presenta un nuevo modelo de ciberseguridad, Gemini Titanium</a>
           
           <div class="meta">
-            <span class="hora">ayer 17:04</span>
-            <span class="varias">5 medios:</span>
-            <a class="fuente" href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/" target="_blank" rel="noopener" title="Google launches Titanium, its first dedicated frontier cyber model">TechCrunch</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQUE1oVVI4LTNsZU1UNU1aelYydmNsTUNmMDZMVkNmWU1kdTNHeDZXSEVidmY4TEhQTGlJU1BidzVfTzU3RS1CSy1JX2EySXJfVEl3T19YOEh3UzJwN29qbDBscVhPaFZrMGpmQ1kzcGJtWGl5M1dOME9TT3lMZzhodkNB?oc=5" target="_blank" rel="noopener" title="Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access">ZDNET</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZGlQM0xOMUw2NkM5ZVBUb0UzeXVFZV9BcEp4cGY4RzdyVjNDRXVPM3pQdUp2UnladkZmeDRYZGVsdDF1VG9qekhNaU5xeXVYVkRQSjVZdnhvTjZmWUtYVi1tUzhwZTQ?oc=5" target="_blank" rel="noopener" title="Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing">Mashable</a><a class="fuente" href="https://news.google.com/rss/articles/CBMia0FVX3lxTE8wdG5aOGxlNmtJRzFaazA5OGVjbk5ab0FxWkhFU1dXQm1NVE5SX3lBUGwzMDA3X0oxVXFlYk9MNHFpSlBNX3dRN0RuMGY2X1hCSnA0NXE2TGtaZWJUa0FkS1h3SWFQWC10enRr?oc=5" target="_blank" rel="noopener" title="Google limita el acceso a Gemini Titanium, su nuevo modelo de IA para ciberseguridad">https://fomoera.com/</a><a class="fuente" href="https://news.google.com/rss/articles/CBMieEFVX3lxTE5UUDJ5eDd5eXFkVmRnRHdnY0IzbVFnN0lENmx3RTYtc2R3Y3hHRk9FdS1ORno1dy10V3VINlQzbVg2N1RERmlXVTFjdWsxUDV0WmNTTWFtTkZLM3VnZUZQR2lBbzBpWXNFUURIR1RVMnFkT29teWRFUg?oc=5" target="_blank" rel="noopener" title="Gemini Titanium: el modelo ciber de Google con acceso restringido a $6/$30">OrcaRouter</a>
+            <span class="hora">ayer 17:01</span>
+            <span class="varias">10 medios:</span>
+            <a class="fuente" href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/" target="_blank" rel="noopener" title="Google launches Titanium, its first dedicated frontier cyber model">TechCrunch</a><a class="fuente" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXppTXNUZ3czMFdJZ2liSU41OV9kNVJZNElBV0hHUzZCYkN0Q0RjczBVWjJNYVk1eVlBR2d5MnUtZGJzRHhPdklURDVvUUN1MlNuQnpmSC0zWFhhSi01c1AyRks5dDBjdHRGeE43ZUdNcnpSUGZ5bjdsYVd5bmVvdkVTN1Vqdl9WeHpRTzBxMEZ2bDFpekJ5M2dBSQ?oc=5" target="_blank" rel="noopener" title="Google Unveils New Cybersecurity Model, Gemini Titanium">The Information</a><a class="fuente" href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPeXhhQjFKVUQ0dGtPcklQWndwLWV6TTRTVTFGbUU2X1lBU1NEd05yRzZTSE9iNC02T3JMUy1XYkdhTXZ5Y0N1UmQwX0F0VmFGc2h1UU1ia2ZMeWp6QTFObFAwU0FsSVFoTEIyMFBkZ2w2QjBjMEtTTG5tMzJ6aGVNSmdaeWt0ajA1S3Jjamo1M2YyZzBmV0xEd0ZyVHhsUjg3Q1JqR3lPMmxGUmMwNkt4ejdOZU56MzQ2U3M3SXk5NFljUWhqRjMw?oc=5" target="_blank" rel="noopener" title="Google Debuts Gemini Titanium, a Restricted Cybersecurity AI Model Distributed Through Wiz">Security Boulevard</a><a class="fuente" href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5" target="_blank" rel="noopener" title="Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours">VentureBeat</a><a class="fuente" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQZVBDQy1RbWZUSG41dlhaNFQ3QnRJMTBhOWYyRVRoWGZsX1l2dW5rT0pyc2FOM1pONXNMaVpzVWl6SWxoZ2c5cnNkLWx1S1ZFY2k2N2EzUmZIanRra3dLSXpIR2ZMWHh5cnRPMUlIbGJQVmVMNDhwU0lGZFQ3YlA1d3RJQ0o0RW5TeThRMV9vNjZGTWFOWV9EaUlIeloyYzlET2hGc2o4ZWNYX0FVT0E?oc=5" target="_blank" rel="noopener" title="Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners">WSJ</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZGlQM0xOMUw2NkM5ZVBUb0UzeXVFZV9BcEp4cGY4RzdyVjNDRXVPM3pQdUp2UnladkZmeDRYZGVsdDF1VG9qekhNaU5xeXVYVkRQSjVZdnhvTjZmWUtYVi1tUzhwZTQ?oc=5" target="_blank" rel="noopener" title="Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing">Mashable</a><a class="fuente" href="https://news.google.com/rss/articles/CBMia0FVX3lxTE8wdG5aOGxlNmtJRzFaazA5OGVjbk5ab0FxWkhFU1dXQm1NVE5SX3lBUGwzMDA3X0oxVXFlYk9MNHFpSlBNX3dRN0RuMGY2X1hCSnA0NXE2TGtaZWJUa0FkS1h3SWFQWC10enRr?oc=5" target="_blank" rel="noopener" title="Google limita el acceso a Gemini Titanium, su nuevo modelo de IA para ciberseguridad">https://fomoera.com/</a><a class="fuente" href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTlTbm42TzVzZUhZcGVPejlPZzJwQk5ja1EyYUtlSVhMVHhwTjhGbGFrTXJYTGYyUVFuWjhNWHlmYVlzRHZ5czc1ZTlPVjhxR1VvRk9Od0FNUWRlWUpWZXNEMGFRWjh1V2FMLXN6d0M1V1JLQ2Ntb2dRUmtyZWVYcGhtU19UWVVNUEM3a2FkM21RLTFUWWhLT2FEclMwQnNPWThrMnJUS3FIUWZtcml3XzJtNmJES3U5Y2o3aVVMRzJEQWNiQTQ2QnI1T3Bkc1J5NnhXakNCUndQSXRVS0FkckNPQzFxSEt2STA2aWxCS2J1UQ?oc=5" target="_blank" rel="noopener" title="Google presenta Gemini Titanium, su nueva IA de vanguardia para frenar los ataques automatizados">Europa Press</a><a class="fuente" href="https://news.google.com/rss/articles/CBMieEFVX3lxTE5UUDJ5eDd5eXFkVmRnRHdnY0IzbVFnN0lENmx3RTYtc2R3Y3hHRk9FdS1ORno1dy10V3VINlQzbVg2N1RERmlXVTFjdWsxUDV0WmNTTWFtTkZLM3VnZUZQR2lBbzBpWXNFUURIR1RVMnFkT29teWRFUg?oc=5" target="_blank" rel="noopener" title="Gemini Titanium: el modelo ciber de Google con acceso restringido a $6/$30">OrcaRouter</a><a class="fuente" href="https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGVNUmgzQXYyX0dGVGNwbm9DX1FRamJ5ZUprV3hHbnJYQ0JoazF5MnFCdjVkeWxJVVd1c0pLby1WUllhclFNTVdWdlRPUzNCWjhkZC1CbExUZWVJTkIwM2NQQmxXUHlVczRrN3hMd2VaaWVwaXVsci05dFZNOTRRc01KejM0LXpTaEtGbFdweHExdUlCUWMydEoySVBWTXJ2REtqOU5mRmk2dzBRS3M4N1Z1VUJvb1JWeXJ5WFhSZVJpQmJPZUFxLWZTaUxMUdIB6AFBVV95cUxPdkQyT2xKNU91RVJZakp5QTVHSW5zMlRBTFl3N3E4QkdUbHR1NUhwTmlhdEJJTFg3cEFaVjFFYW56bDBBRVp2OFR6UUs5MkNZWVBJRnNSQmRyWVY4UWpFUmhoX0F3RGFiM2V1MTFsdUsxdVllaEctakRleUh6czFtLTNJUHRtSEdiMXg1VUx4QWtka2Q1aHNPYWdTNExBN2FnN2dyQVhzTUllTEJnZ2E2OHlack5FeG5CM2JTekEzWFZDR1JwQlc0aUtyNTh3WGw0bzlRNWJseklFbWgyellxb3JzY0pwWVpR?oc=5" target="_blank" rel="noopener" title="Google lanzó Gemini Titanium, una IA de ciberseguridad que solo podrán usar socios aprobados">Infobae</a>
           </div>
         </li>
         
         <li>
-          <a class="titular" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVRUY0dXR0Z4VEVxWUtMYWx6Z3ZXVktFM2RuaWk3Y0lTRTUtRjhIcW5rTHF4MHhKLXZrbEhYVXBHbXB5dFRPX1hPY0pSbXQwdlNQR2luNFQwb09GYk96ZTN3eWJ1blJmY2dQdmtRdWxDSVZadnY1dGFvS1g0NDJKOTBNRVNnSF90OUp1UlNsZTRieXo1UUpBOE15cUhLSHFw?oc=5" target="_blank" rel="noopener">Cuatro estados de EE. UU. demandan a OpenAI, Anthropic, Google y Meta por los riesgos de la IA</a>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQbGFXVFRRbmlLWnFXTERtMmU3d21pSHhwNHdzNnpiVVU4QjFZa3JxR3U2Qjh6bzBtZ2pYRWxkQmd4S3NJQ21WcWRmLVE2SHJDaWRPWHNOR1VBZnkwTlM4d3FnTmJmbWtEQXFPM3FVWUxDWDZKSGtaR1REeC1mSktwYkVPVjREbmpGRENXZ1Y2NElOMW1ENEFwUmw0TC11aEMzZmxiVjUwT01vRmxheHBLVzVDZ3J6Y2k1c0NQY9IBwgFBVV95cUxNU0tac3AwUlNoYUVBZi1vZHh0Yk5mRGVJVGZCaVdRdGV2N2ZZVkVybWdWa252dE5rREFQM0dEOVhXWjJnMFN5R2pQSjVpZHpTbV8xTDdjbkItMUoyRW04ZldocUhQVGQ4V2FObWdlUjVnSEotQnktT2VJa0lCS3ZRSlBBVjZDUzVzZG1QeFc2MVdHOXBSUHBQV3hfTEtlNXB6UWk2ZjRocVV4S0FFSGFfU2dMNk05c29RRnVwOW1OUTNiUQ?oc=5" target="_blank" rel="noopener">Cuatro estados de EU demandan a OpenAI, Anthropic, Meta, Google y empresas chinas por riesgos de IA</a>
           
           <div class="meta">
-            <span class="hora">03:04</span>
-            <span class="varias">5 medios:</span>
-            <a class="fuente" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE42bU5PTVhDX0tiS0pRb2xRbGVaN2FGOFpSdmVTajZkZERsNUI1SU5yZ3JHQ1ZzMm9LZGJwNWVpYS03YjJYOFB5SFBfMlFsNFpMSC0yY1FqdVZIVUt0Z1d6cmhPejNpZ9IBa0FVX3lxTE1ZbkFPTnhTdUFWRlpSQ2pLdlRTc0hBRlRDdzlSQWxnQkxxbzg5b0ZObG1FU05qWmJ2SU92emRYbVVZM3k0SGdoTzhMTVUtVjlrRnZhMWNxTUg0eG4yRm1sYVFOd2oyWXExMi1R?oc=5" target="_blank" rel="noopener" title="Four states sue OpenAI, Anthropic and Google over high-risk AI models">FOX 10 Phoenix</a><a class="fuente" href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBHYVQ3VjFUcmdiOEdsYU9lb1FRSUh5anVaT0QyeW9xYV9EOHdLcXNpbEdIMmczR1J4T2paNmVTTXZvbW82Z1R3VURURVo1cm5HTWFRTXRsZWRDTkZWWUtfMWEtRXlodDh1b3pNQQ?oc=5" target="_blank" rel="noopener" title="Four States Sue OpenAI, Anthropic and More Over &#39;Catastrophic&#39; AI Risks">MacRumors</a><a class="fuente" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5" target="_blank" rel="noopener" title="States sue OpenAI, Meta, Anthropic and Chinese AI giants over &#39;catastrophic&#39; risks">NPR</a><a class="fuente" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVRUY0dXR0Z4VEVxWUtMYWx6Z3ZXVktFM2RuaWk3Y0lTRTUtRjhIcW5rTHF4MHhKLXZrbEhYVXBHbXB5dFRPX1hPY0pSbXQwdlNQR2luNFQwb09GYk96ZTN3eWJ1blJmY2dQdmtRdWxDSVZadnY1dGFvS1g0NDJKOTBNRVNnSF90OUp1UlNsZTRieXo1UUpBOE15cUhLSHFw?oc=5" target="_blank" rel="noopener" title="Cuatro estados de EE. UU. demandan a OpenAI, Anthropic, Google y Meta por los riesgos de la IA">Meteora Web</a><a class="fuente" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQbGFXVFRRbmlLWnFXTERtMmU3d21pSHhwNHdzNnpiVVU4QjFZa3JxR3U2Qjh6bzBtZ2pYRWxkQmd4S3NJQ21WcWRmLVE2SHJDaWRPWHNOR1VBZnkwTlM4d3FnTmJmbWtEQXFPM3FVWUxDWDZKSGtaR1REeC1mSktwYkVPVjREbmpGRENXZ1Y2NElOMW1ENEFwUmw0TC11aEMzZmxiVjUwT01vRmxheHBLVzVDZ3J6Y2k1c0NQY9IBwgFBVV95cUxNU0tac3AwUlNoYUVBZi1vZHh0Yk5mRGVJVGZCaVdRdGV2N2ZZVkVybWdWa252dE5rREFQM0dEOVhXWjJnMFN5R2pQSjVpZHpTbV8xTDdjbkItMUoyRW04ZldocUhQVGQ4V2FObWdlUjVnSEotQnktT2VJa0lCS3ZRSlBBVjZDUzVzZG1QeFc2MVdHOXBSUHBQV3hfTEtlNXB6UWk2ZjRocVV4S0FFSGFfU2dMNk05c29RRnVwOW1OUTNiUQ?oc=5" target="_blank" rel="noopener" title="Cuatro estados de EU demandan a OpenAI, Anthropic, Meta, Google y empresas chinas por riesgos de IA">Emprendedor | El medio líder de Emprendimiento y Negocios</a>
+            <span class="hora">03:45</span>
+            <span class="varias">6 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5" target="_blank" rel="noopener" title="States sue OpenAI, Meta, Anthropic and Chinese AI giants over &#39;catastrophic&#39; risks">NPR</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE42bU5PTVhDX0tiS0pRb2xRbGVaN2FGOFpSdmVTajZkZERsNUI1SU5yZ3JHQ1ZzMm9LZGJwNWVpYS03YjJYOFB5SFBfMlFsNFpMSC0yY1FqdVZIVUt0Z1d6cmhPejNpZ9IBa0FVX3lxTE1ZbkFPTnhTdUFWRlpSQ2pLdlRTc0hBRlRDdzlSQWxnQkxxbzg5b0ZObG1FU05qWmJ2SU92emRYbVVZM3k0SGdoTzhMTVUtVjlrRnZhMWNxTUg0eG4yRm1sYVFOd2oyWXExMi1R?oc=5" target="_blank" rel="noopener" title="Four states sue OpenAI, Anthropic and Google over high-risk AI models">FOX 10 Phoenix</a><a class="fuente" href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBHYVQ3VjFUcmdiOEdsYU9lb1FRSUh5anVaT0QyeW9xYV9EOHdLcXNpbEdIMmczR1J4T2paNmVTTXZvbW82Z1R3VURURVo1cm5HTWFRTXRsZWRDTkZWWUtfMWEtRXlodDh1b3pNQQ?oc=5" target="_blank" rel="noopener" title="Four States Sue OpenAI, Anthropic and More Over &#39;Catastrophic&#39; AI Risks">MacRumors</a><a class="fuente" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQbGFXVFRRbmlLWnFXTERtMmU3d21pSHhwNHdzNnpiVVU4QjFZa3JxR3U2Qjh6bzBtZ2pYRWxkQmd4S3NJQ21WcWRmLVE2SHJDaWRPWHNOR1VBZnkwTlM4d3FnTmJmbWtEQXFPM3FVWUxDWDZKSGtaR1REeC1mSktwYkVPVjREbmpGRENXZ1Y2NElOMW1ENEFwUmw0TC11aEMzZmxiVjUwT01vRmxheHBLVzVDZ3J6Y2k1c0NQY9IBwgFBVV95cUxNU0tac3AwUlNoYUVBZi1vZHh0Yk5mRGVJVGZCaVdRdGV2N2ZZVkVybWdWa252dE5rREFQM0dEOVhXWjJnMFN5R2pQSjVpZHpTbV8xTDdjbkItMUoyRW04ZldocUhQVGQ4V2FObWdlUjVnSEotQnktT2VJa0lCS3ZRSlBBVjZDUzVzZG1QeFc2MVdHOXBSUHBQV3hfTEtlNXB6UWk2ZjRocVV4S0FFSGFfU2dMNk05c29RRnVwOW1OUTNiUQ?oc=5" target="_blank" rel="noopener" title="Cuatro estados de EU demandan a OpenAI, Anthropic, Meta, Google y empresas chinas por riesgos de IA">Emprendedor | El medio líder de Emprendimiento y Negocios</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPX0lZX3pYejNKTFFScTlZd1NCcDZXMEstX21KUWNQQmw2MEgwVVV3VmhmalFQYnN4R1pIR2x6NmhYTENodXY5a0lMWTFqMHVOV0duVUtDNE9hWTFnS1dFeG9NZ3NLbEt4ZWZhaFQzSEFCMV9VcWVJWWwyUURuN0R3N1ln?oc=5" target="_blank" rel="noopener" title="Cuatro estados demandan a OpenAI, Anthropic, Meta y Google para frenar la IA de frontera">MONCLOA.COM</a><a class="fuente" href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMVJqWTZkSU9KNEt2MG5vQktVcWdRc3dLeDVDcE5CeEVlbXJtNHF4UTd2MjdDY053Wm9NWW1oTHZHRGtST0o1eC1GWDM4OTRraTNhNHJUeFgzVTRDTzMyQUF6cGh3WFNIMzIxZXAxMWw5Z1lEbl85QndYY19sLUYxX2hQWnhkRkdFdVJ2bF8xN0ZBSkl2STg4RzJ2clNKc3k4VmtNU05kT3Zjci1pMHItSmxpSlJkZTlQQlowX2pLV05Ua292bjhWM3NDQkdzaGdKTGtwcm9sUlMwZw?oc=5" target="_blank" rel="noopener" title="Fiscales estatales demandan a Google, Meta y OpenAI para frenar inteligencia artificial de alto riesgo">Univision</a>
           </div>
         </li>
         
@@ -127,8 +133,8 @@ ul.dias li a::first-letter{text-transform:uppercase}
           
           <div class="meta">
             <span class="hora">ayer 23:58</span>
-            <span class="varias">5 medios:</span>
-            <a class="fuente" href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5" target="_blank" rel="noopener" title="Anthropic in talks for $17 billion financing to buy Nvidia chips, source says">Reuters</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVNmeEc4UUpvczEyRnVZUDY4SHdvU2VRbFg1ZTZXMWRCWm9jTTc0UTlrSDRRSkE1Z0M4NlItVllWS2dReDFCM3RkaDJ0V0JhZWRMQlhES3FwNlJFMl9scXJKWVMxX3E3RlpjeW1LdFZMMlN6R0VfY25BX09hbWFLa2lzY1E3VXBpR0VMeXhYNGN6RUNDWXJFaXM1Yml0enZXWGx0UlZqWTBxdw?oc=5" target="_blank" rel="noopener" title="Watch Anthropic Seeks $17 Billion For Nvidia Chips: Sources">Bloomberg.com</a><a class="fuente" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQbks0TkZ0cE5QYUxTcFVxbTNPSkU3OFdkYnBZRERNTzZfUnBnbzdCWmFFckRGcm5PeS1fV0k2TldDcjhXck9BNEpyVndGeDRmb2o4QzhrUHhyV1o3MmxPM2FmeDFNOGVqWU5sV3ZXU1NJdndsYjVveDcxNVRnMFZtVmNTdm5KTjEtNnZjTjdmcVhIdzJUZXBHQmZIODNvN2liRnE1QlpaMXZTTWRKdGxHag?oc=5" target="_blank" rel="noopener" title="Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic">Bloomberg</a><a class="fuente" href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWsySEdDV1lFWmlUX1B4MksyR0F1VTZxdllPOFc3bDRFb01ZNm5YUDNqa2J4b21qV05aTlBZYTJndE9laEc2MENiOUtaZTgyLWU1ZjMwb0ZQUFlpWGU3cXRpVGZTUW5BaHJCUXAxbEdGNW50SGZ6WE82TWtkdE14WFM1dU5XZ3ZXVFQtbGhaYWFxSEQyYmc?oc=5" target="_blank" rel="noopener" title="Anthropic’s $17B Nvidia Chip Talks: 3 Lenders Named">shattered.io</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEtqMzBIVmxXMG1NRkJKSlM0OGE0VWhPdFJlZm1SUUVYdlBNRUdDV09lc2VKa3ZIX1NXOVBZdjFKcGtZczVOeTJhNVBseWh3ODIxaTh2ZXVPYjQ2T2drUURxb2FfV1RVVVgtc1ItbWd3bGprVzU2b2wtXzl6dmFWVXdIeUV3TERVV3lqbUl6bVdQNHJ2U05jSlZ1Qk9IZWNUTHVMZ0RJemxoTW1FX3RqeXBsQQ?oc=5" target="_blank" rel="noopener" title="Anthropic negocia 17.000 millones de dólares en financiación para comprar chips de Nvidia">Business Insider España</a>
+            <span class="varias">6 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5" target="_blank" rel="noopener" title="Anthropic in talks for $17 billion financing to buy Nvidia chips, source says">Reuters</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVNmeEc4UUpvczEyRnVZUDY4SHdvU2VRbFg1ZTZXMWRCWm9jTTc0UTlrSDRRSkE1Z0M4NlItVllWS2dReDFCM3RkaDJ0V0JhZWRMQlhES3FwNlJFMl9scXJKWVMxX3E3RlpjeW1LdFZMMlN6R0VfY25BX09hbWFLa2lzY1E3VXBpR0VMeXhYNGN6RUNDWXJFaXM1Yml0enZXWGx0UlZqWTBxdw?oc=5" target="_blank" rel="noopener" title="Watch Anthropic Seeks $17 Billion For Nvidia Chips: Sources">Bloomberg.com</a><a class="fuente" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWY4WkpSbm4wRFM5YTdvOG5WUjVTRkx4UFRSTkJKSXNMdG43bmNDblcyaWQxemFKdDlCY2dkd3RFd1dnU3owV1dqVXlLNUZKaGhuTWdGQjBVanZqZ2Q0VTdMN3NEQk1FSUpBS2Zqdk1zNlV0ZW43ODl5NHNCRk5YQjFyTlRCWFJlZjJNTG4zRlcxbnowTkYtb3F2Ynhkd2RidTA5RnFIcW9wT0JvekFFS01yS2pndTQ?oc=5" target="_blank" rel="noopener" title="Nvidia eyes $17 billion Anthropic chip deal, but the stock is still below key levels">investingLive</a><a class="fuente" href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWsySEdDV1lFWmlUX1B4MksyR0F1VTZxdllPOFc3bDRFb01ZNm5YUDNqa2J4b21qV05aTlBZYTJndE9laEc2MENiOUtaZTgyLWU1ZjMwb0ZQUFlpWGU3cXRpVGZTUW5BaHJCUXAxbEdGNW50SGZ6WE82TWtkdE14WFM1dU5XZ3ZXVFQtbGhaYWFxSEQyYmc?oc=5" target="_blank" rel="noopener" title="Anthropic’s $17B Nvidia Chip Talks: 3 Lenders Named">shattered.io</a><a class="fuente" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQbks0TkZ0cE5QYUxTcFVxbTNPSkU3OFdkYnBZRERNTzZfUnBnbzdCWmFFckRGcm5PeS1fV0k2TldDcjhXck9BNEpyVndGeDRmb2o4QzhrUHhyV1o3MmxPM2FmeDFNOGVqWU5sV3ZXU1NJdndsYjVveDcxNVRnMFZtVmNTdm5KTjEtNnZjTjdmcVhIdzJUZXBHQmZIODNvN2liRnE1QlpaMXZTTWRKdGxHag?oc=5" target="_blank" rel="noopener" title="Goldman, Apollo in Talks on $17 Billion Anthropic Chip Financing Deal">Bloomberg</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEtqMzBIVmxXMG1NRkJKSlM0OGE0VWhPdFJlZm1SUUVYdlBNRUdDV09lc2VKa3ZIX1NXOVBZdjFKcGtZczVOeTJhNVBseWh3ODIxaTh2ZXVPYjQ2T2drUURxb2FfV1RVVVgtc1ItbWd3bGprVzU2b2wtXzl6dmFWVXdIeUV3TERVV3lqbUl6bVdQNHJ2U05jSlZ1Qk9IZWNUTHVMZ0RJemxoTW1FX3RqeXBsQQ?oc=5" target="_blank" rel="noopener" title="Anthropic negocia 17.000 millones de dólares en financiación para comprar chips de Nvidia">Business Insider España</a>
           </div>
         </li>
         
@@ -173,6 +179,16 @@ ul.dias li a::first-letter{text-transform:uppercase}
         </li>
         
         <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNR3kyT0JlSC1QNUhOT0RtQ0VZVzFRSF9IZVE1TlhmY3RMU012NENzcm9IVXdXM0NQMmZRVVRxV0d4QmgyUHBCWXRsQ1J3OGhCZ1JPUGhJOG1ZYTdXcTBLVG5PQ1NHUzB6WEVlZFl6U2tDcUdqVkYzSndmOGxlREwtd05Fb1VIUnZpT2d3bDhKWQ?oc=5" target="_blank" rel="noopener" title="Original: Anthropic launches Claude Opus 5.5: Benchmarks, pricing, safety">Anthropic lanza Claude Opus 5.5: Puntos de referencia, precios, seguridad</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 22:58</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNR3kyT0JlSC1QNUhOT0RtQ0VZVzFRSF9IZVE1TlhmY3RMU012NENzcm9IVXdXM0NQMmZRVVRxV0d4QmgyUHBCWXRsQ1J3OGhCZ1JPUGhJOG1ZYTdXcTBLVG5PQ1NHUzB6WEVlZFl6U2tDcUdqVkYzSndmOGxlREwtd05Fb1VIUnZpT2d3bDhKWQ?oc=5" target="_blank" rel="noopener" title="Anthropic launches Claude Opus 5.5: Benchmarks, pricing, safety">Mashable</a><a class="fuente" href="https://news.google.com/rss/articles/CBMigAFBVV95cUxObU9UM2pEQVV2c1dtVGdKN05wdmJUQ3loTER3TmNLNmxqV3g5UWxhR3FUYTJTT05uVWtpcEpwaGlLUHE5YnVESEZrNmxqQ1ZDMXl0WG00Und2SXNEVV9MeC02dUFPZ2JoMzBZZ0Z5cG5idElxczU2OGk5MHJseWxNNw?oc=5" target="_blank" rel="noopener" title="Gemini Titanium vs. Claude Opus 5 Seguridad: Dos puertas">OrcaRouter</a>
+          </div>
+        </li>
+        
+        <li>
           <a class="titular" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPeC1wUERKSWRIUnpKSDdJNGFQUkphc2UtYTNhS0pNbkp3NmRGMXY5NHJqR3ItTlUwWnNHYTBJRHNINDJmSEZISzQ3TFJheFlQUE9RRl9MSWZEZlFxWTlRenRaQjg5QWZ5Q1FISFBpaFJ4dWVES3BBSzYwM3RoeXdtYmlVZ3VMUkJWdVJQajM4YVBzN3dsU3pVNWtJSE5LZ2tzUVhKbGFrdHlGaExKcGlUWGdvUFo?oc=5" target="_blank" rel="noopener" title="Original: New OpenAI &#34;Skydive&#34; feature lets users control their computers with just their voice">La nueva función &#34;Skydive&#34; de OpenAI permite a los usuarios controlar sus ordenadores solo con su voz</a>
           
           <div class="meta">
@@ -189,16 +205,6 @@ ul.dias li a::first-letter{text-transform:uppercase}
             <span class="hora">ayer 20:33</span>
             <span class="varias">2 medios:</span>
             <a class="fuente" href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjZ2cUs2TjNicXhhYjhoMTBjTl9pRzNzRm02RVhvZm4zX2dFRExwRGhIWTM4RGk1eU5LREk4enpfTWhsOGlEYUxtM2RLUlJyNU9wYW9Lb2c1T01jNlNLRmRfM1BsQkNFMWJzcUdWQnNRc0ZmMmdmbllqWWpjM1NUcWJTZlpVTmtNNFhkUC1pSzdlelBfOVRIYjNQOEVVeG85RzhCbU1DT2hqN1FkLVpn?oc=5" target="_blank" rel="noopener" title="OpenAI Says More Websites Grant Access to ChatGPT AI Agents">Bloomberg</a><a class="fuente" href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd0hxTzZVLWphNmcwd1cybFowZHVFQXZUNThMbUZUUUtMNkM5WXFDY0VCRThGZF9VWXRKZWNYSmF6RVNGb1p4UHdqazBNNTN6Ynk4RjJjX0xObmdHZ2NFeFVoSDFaVWl2WFRlV1QzRFZVbWZreDBNb2YtRzhMRWNXYWhMdXJwNnplTVdtVVFTbHhNcEFwY0U0SGNmUmNZOUtaUV9naWVHTEpiUXJvZTJCY3ZhQ2FYYngzZjhRZjBmcEtZdGJtOXBUdGt0Z3JhcS1pdjlhdzRNVE1nWU04ZVR30gHzAUFVX3lxTE94c3N6Ymw3QVMtSW1ISGtzVXZiREVpZWxiX1gyWGtJTUE5YnZ1X3RLb3NpMU42WW53N1psNUVFajNfU2MzNE16bE1CVnZ4QndxanNpRUlOZ0c0NWVjUmROSzhhWHRGWjh4eHduNG9Yb2NKUFQyUVJjOXJOZEsyX1FKNTZvZlNsdlNRNTcyMi10QzhENEc1TjVXYUQ1OXB3Nld0Njh2bWFtOVF4MndScEZXLXIxSEF2UmxkOXhQMEJCRy14b3dlNDRMUzBRN1NxMHdFYnNIakRsN250Sk94S3JvclVuNXo0a0tETG5RTE80c09qOA?oc=5" target="_blank" rel="noopener" title="ChatGPT gana acceso a más sitios web para comprar y reservar por usted, pero Amazon y eBay aún lo prohíben">Bloomberg Línea</a>
-          </div>
-        </li>
-        
-        <li>
-          <a class="titular" href="https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free" target="_blank" rel="noopener" title="Original: Gemini’s computer use is now free on Mac">El uso del ordenador de Gemini ahora es gratis en Mac</a>
-          <p class="resumen">Google dice que puedes hacer que Gemini maneje tareas tediosas o repetitivas en tu escritorio ahora que el uso del ordenador está disponible de forma gratuita en la aplicación macOS Gemini. Funciona en una ventana de fondo, con una vista previa en vivo que puedes ver...</p>
-          <div class="meta">
-            <span class="hora">martes 15 22:45</span>
-            <span class="varias">2 medios:</span>
-            <a class="fuente" href="https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free" target="_blank" rel="noopener" title="Gemini’s computer use is now free on Mac">The Verge</a><a class="fuente" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQSk45dFhyMlNya3hyQ1hNRGpUbUZyZDM2bF9XU19wZ0hTNmdXZFFkdXZsZ0dDeWJrdDNLbkNxVXktM0cxNk93VlNkcXpHcC1OUlphaC05elpLdHVoVGR3alA1WGt1Q3hOTGxXdWxuTjJzQ0JEd3NzQ2J0ZGQ2WVl3QW9aWVhqN25ORE9EcHVYdUdudXoyNXEtcGFnY0daWEk?oc=5" target="_blank" rel="noopener" title="Google Gemini Now Takes Over Repetitive Tasks On Your Mac for Free">PCMag Middle East</a>
           </div>
         </li>
         
@@ -563,16 +569,6 @@ ul.dias li a::first-letter{text-transform:uppercase}
         </li>
         
         <li>
-          <a class="titular" href="https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html" target="_blank" rel="noopener">Subida de las pensiones en 2027: tablas con las nuevas cuantías mínimas según el tipo de pensión y la situación familiar</a>
-          <p class="resumen">El año 2027 comenzará con una nueva subida de las pensiones públicas. Las contributivas y las de clases pasivas se revalorizarán un 3,5% a partir del 1 de enero, mientras que las pensiones mínimas y no contributivas…</p>
-          <div class="meta">
-            <span class="hora">ayer 12:35</span>
-            <span class="varias">3 medios:</span>
-            <a class="fuente" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWHpaNHdMU0IzR0k0RFVKaEJ1NWU4akZYUEl1a1dVNV9GQW03dllpMmRsTkRpbGhLMHpLZFktaV9GOFVkV2xVWG5aelRsQUlkaGhuaFlBd29MR3J5SXh5TkF6NzZpdGU3YlZXMVBlcVJtZ0NPN2RsSGVnNGpVOWswSUV1c2Q4N3lN?oc=5" target="_blank" rel="noopener" title="Claves de la subida de las pensiones para 2027 aprobada por el Gobierno: un 3,5% general y hasta un 14,2% las mínimas">RTVE</a><a class="fuente" href="https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html" target="_blank" rel="noopener" title="Subida de las pensiones en 2027: tablas con las nuevas cuantías mínimas según el tipo de pensión y la situación familiar">Europa Press</a><a class="fuente" href="https://www.20minutos.es/lainformacion/economia-y-finanzas/estas-son-las-nuevas-cuantias-las-pensiones-minimas-2027-segun-boe-consulta-tabla-completa_7074226_0.html" target="_blank" rel="noopener" title="Estas son las nuevas cuantías de las pensiones mínimas en 2027, según el BOE: consulta la tabla completa">20minutos</a>
-          </div>
-        </li>
-        
-        <li>
           <a class="titular" href="https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-negociaciones-pp-vox-reacciones-sentencia-caso-kitchen-20261216082400.html" target="_blank" rel="noopener">Última hora de la actualidad política, en directo: negociaciones PP y Vox y reacciones a la sentencia del caso Kitchen</a>
           <p class="resumen">La candidata de Frente Amplio a las elecciones generales del 29N, Ada Colau, ha prometido que en su labor de oposición no van a dar &#34;ni un minuto de tregua&#34; al líder del PP, Alberto Núñez Feijóo, al que ha definido como…</p>
           <div class="meta">
@@ -642,6 +638,16 @@ ul.dias li a::first-letter{text-transform:uppercase}
           </div>
         </li>
         
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUhMWE5uYXpVV0ZQNWhpSjItQ0hzTmJLcC1qQVNlQzJqZ205Q3ctVHRJV2lJb3FwNGVia0otaWFFZHA5SU0xN0FRVzZIb2pCWEtvUWFTc0x6ZzdLZ05aaXBBUG5WNlpSWno3UWlueGxjWkE0QzlVd3dfejd4VlI0TEtQaU55WUk2RTVXbmc3bUhDRmM?oc=5" target="_blank" rel="noopener">Argentina entra en recesión técnica tras una nueva caída del PIB del 1,6% en el tercer trimestre</a>
+          
+          <div class="meta">
+            <span class="hora">05:01</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUhMWE5uYXpVV0ZQNWhpSjItQ0hzTmJLcC1qQVNlQzJqZ205Q3ctVHRJV2lJb3FwNGVia0otaWFFZHA5SU0xN0FRVzZIb2pCWEtvUWFTc0x6ZzdLZ05aaXBBUG5WNlpSWno3UWlueGxjWkE0QzlVd3dfejd4VlI0TEtQaU55WUk2RTVXbmc3bUhDRmM?oc=5" target="_blank" rel="noopener" title="Argentina entra en recesión técnica tras una nueva caída del PIB del 1,6% en el tercer trimestre">RTVE</a><a class="fuente" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9YVU9aUkRldXhtLWpiZWhac3gwNHB6eFBaVWR3YldHTklZR2t2bHpkdGJXQm9aUzJhQ3hiOXRfMVdIN0d5aFUtVDV1enY1cmVrQUthRGRqZ0p6cnNJcTM4VW5BNlFkVk9xa2x4RDZyRmdUQ2h1WTBGdzl3Zk9UZw?oc=5" target="_blank" rel="noopener" title="Argentina cae en recesión técnica, tras una bajada del PIB del 1,6 % en el tercer trimestre de 2026">EFE</a>
+          </div>
+        </li>
+        
       </ol>
       
       
@@ -687,7 +693,7 @@ ul.dias li a::first-letter{text-transform:uppercase}
         
         <li>Google News (español) (ia): 88</li>
         
-        <li>Google News (inglés) (ia): 95</li>
+        <li>Google News (inglés) (ia): 94</li>
         
         <li>Hipertextual (tecnologia): 7</li>
         
@@ -697,7 +703,7 @@ ul.dias li a::first-letter{text-transform:uppercase}
         
         <li>Marca (realmadrid): 8</li>
         
-        <li>Mundo Deportivo (realmadrid): 18</li>
+        <li>Mundo Deportivo (realmadrid): 19</li>
         
         <li>OpenAI (ia): 5</li>
         
@@ -723,6 +729,7 @@ ul.dias li a::first-letter{text-transform:uppercase}
     </details>
   </footer>
 </div>
+
 <script>
 (function(){
   var r=document.documentElement, b=document.getElementById('tema');
