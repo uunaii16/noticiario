@@ -1,13 +1,13 @@
 name: Noticiario diario
 
 on:
-  # GitHub usa hora UTC y no entiende el horario de verano, así que se lanza dos
-  # veces (04:45 y 05:45 UTC) y el primer paso espera hasta las 7:00 de Madrid.
-  # En verano las dos caen después de las 6:30: la segunda ve que ya se publicó
-  # ese día y no hace nada.
+  # GitHub usa hora UTC, no entiende el horario de verano y a menudo retrasa o
+  # se salta tareas programadas (sobre todo en repos nuevos y a las horas en punto).
+  # Por eso se lanza cada 20 minutos entre las 04:07 y las 08:47 UTC: la primera
+  # ejecución que llega a partir de las 6:30 de Madrid espera a las 7:00 y publica;
+  # las demás ven que hoy ya se publicó y terminan en segundos.
   schedule:
-    - cron: "45 4 * * *"
-    - cron: "45 5 * * *"
+    - cron: "7,27,47 4-8 * * *"
   # Botón "Run workflow" para lanzarlo a mano cuando quieras.
   workflow_dispatch:
 
@@ -38,13 +38,15 @@ jobs:
           hoy=$(TZ=Europe/Madrid date +%Y-%m-%d)
           min=$((10#$(TZ=Europe/Madrid date +%H) * 60 + 10#$(TZ=Europe/Madrid date +%M)))
           echo "Hora en Madrid: $ahora"
-          if git log --format=%s | grep -qx "Noticiario $hoy (programado)"; then
+          # se mira la rama tal y como está ahora (otra ejecución puede haber publicado ya)
+          git fetch --quiet --depth=50 origin "$GITHUB_REF_NAME"
+          if git log FETCH_HEAD --format=%s | grep -qx "Noticiario $hoy (programado)"; then
             echo "Hoy ya se publicó la edición de las 7:00. No se hace nada."
             echo "saltar=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           if [ $min -lt 390 ]; then
-            echo "Antes de las 6:30 (es la ejecución de más del horario de invierno). No se hace nada."
+            echo "Todavía no son las 6:30 en Madrid. No se hace nada."
             echo "saltar=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi

@@ -51,7 +51,9 @@ python build.py
 
 ## Notas
 
-- GitHub a veces retrasa las tareas programadas unos minutos.
+- GitHub a veces retrasa o se salta tareas programadas. Por eso la tarea se lanza
+  cada 20 minutos entre las 5 y las 10 de la mañana (hora de Madrid) y solo la
+  primera publica; si alguna se pierde, la siguiente la cubre.
 - Si un día no funciona ninguna fuente, la web no se toca (se queda la del día
   anterior) y GitHub te avisa por correo de que la tarea ha fallado.
 - GitHub desactiva las tareas programadas de repos sin actividad en 60 días. Como
