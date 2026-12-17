@@ -120,6 +120,7 @@ class Noticia:
     resumen: str
     oficial: bool
     idioma: str = "es"
+    agregado: bool = False  # viene de Google News (su fecha no siempre es fiable)
     titulo_original: str = ""
     toks: set[str] = field(default_factory=set)
 
@@ -205,6 +206,18 @@ def leer_fuente(fuente: dict, orden: int, ahora: dt.datetime, horas: int,
     solo_si = fuente.get("solo_si_contiene")
 
     noticias = []
+    # Google News a veces "redescubre" de golpe artículos viejos de un medio y les
+    # pone fecha de hoy. Si un medio tiene muchísimas entradas en el feed, se ignora.
+    rafaga = set()
+    if fuente.get("agregador"):
+        cuenta: dict[str, int] = {}
+        for e in feed.entries:
+            m = (e.get("source") or {}).get("title") or ""
+            cuenta[m] = cuenta.get(m, 0) + 1
+        maximo = int(fuente.get("max_por_medio", 8))
+        rafaga = {m for m, c in cuenta.items() if c >= maximo}
+        if rafaga:
+            print(f"  Aviso [{fuente['nombre']}]: se ignoran por ráfaga sospechosa: {', '.join(sorted(rafaga))}")
     for e in feed.entries:
         fecha, sin_hora = fecha_de(e)
         if not fecha or fecha > ahora + dt.timedelta(hours=1):
@@ -221,6 +234,8 @@ def leer_fuente(fuente: dict, orden: int, ahora: dt.datetime, horas: int,
             # a veces repite el medio dos veces ("... - Real Madrid CF | Web Oficial")
             if " - " in titulo and len(titulo.rsplit(" - ", 1)[1]) < 30:
                 titulo = titulo.rsplit(" - ", 1)[0].strip()
+        # restos de la web que se cuelan en el titular
+        titulo = re.sub(r"^(art[ií]culo siguiente|next article|read more)\s*:?\s*", "", titulo, flags=re.I)
         resumen = limpiar_html(e.get("summary", ""))
         if "news.google.com" in fuente["url"]:
             resumen = ""  # el resumen de Google News solo repite el título
@@ -234,9 +249,12 @@ def leer_fuente(fuente: dict, orden: int, ahora: dt.datetime, horas: int,
             # Google News junta muchos medios: cada noticia cuenta como de su medio
             # real, así una noticia contada por 8 medios sube por encima del resto.
             medio = (e.get("source") or {}).get("title") or ""
-            if not medio:
+            # nombres de medio que son una URL suelen ser webs de copia automática
+            if not medio or medio.lower().startswith("http"):
                 continue
             if any(contiene_alguna(medio, [x]) for x in fuente.get("excluir_medios", [])):
+                continue
+            if medio in rafaga:
                 continue
             nombre = medio
         noticias.append(Noticia(
@@ -248,6 +266,7 @@ def leer_fuente(fuente: dict, orden: int, ahora: dt.datetime, horas: int,
             resumen=recortar(resumen, 220) if resumen.lower() != titulo.lower() else "",
             oficial=bool(fuente.get("oficial")),
             idioma=fuente.get("idioma", "es"),
+            agregado=bool(fuente.get("agregador")),
         ))
     return noticias
 
@@ -280,6 +299,8 @@ def preparar_modelo(conf: dict) -> Path:
 
 def corregir(texto: str, correcciones: dict[str, str]) -> str:
     """Arregla fallos típicos del traductor (nombres de marcas traducidos, etc.)."""
+    # el traductor a veces se inventa un "Artículo siguiente" al principio
+    texto = re.sub(r"^(art[ií]culo siguiente|siguiente art[ií]culo)\s*:?\s*", "", texto, flags=re.I)
     for mal, bien in correcciones.items():
         texto = re.sub(r"(?<!\w)" + re.escape(mal) + r"(?!\w)", bien, texto)
     return texto
@@ -377,7 +398,12 @@ def agrupar(noticias: list[Noticia]) -> tuple[list[Grupo], dict[str, float]]:
     for n in sorted(noticias, key=lambda x: x.fecha):
         mejor, mejor_s = None, 0.0
         for g in grupos:
-            s = max(similitud(n, m, idf) for m in g.noticias)
+            sims = [similitud(n, m, idf) for m in g.noticias]
+            s = max(sims)
+            # en grupos grandes, además de parecerse a una, tiene que parecerse al
+            # grupo en conjunto (evita que se cuelen noticias de otro tema en cadena)
+            if len(sims) >= 3 and sum(sims) / len(sims) < UMBRAL_GRUPO * 0.5:
+                s = 0.0
             if s > mejor_s:
                 mejor, mejor_s = g, s
         if mejor and mejor_s >= UMBRAL_GRUPO:
@@ -556,6 +582,9 @@ def main() -> None:
                 print(f"  Temas del momento [{bid}]: " + ", ".join(
                     f"{t} ({c})" for t, c in sorted(calientes.items(), key=lambda x: -x[1])[:10]))
         grupos, idf = agrupar(noticias)
+        # Una noticia que solo trae Google News, de un solo medio, no se publica:
+        # su fecha puede ser la de cuando Google la vio, no la del artículo.
+        grupos = [g for g in grupos if not (len(g.fuentes) == 1 and all(n.agregado for n in g.noticias))]
         puntos = {id(g): puntuar(g, ahora, horas_b, bloque.get("impulso", []), calientes,
                                  float(bloque.get("extra_oficial", 6)), equivalencias)
                   for g in grupos}
