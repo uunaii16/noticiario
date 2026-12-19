@@ -10,6 +10,11 @@ on:
     - cron: "7,27,47 4-8 * * *"
   # Botón "Run workflow" para lanzarlo a mano cuando quieras.
   workflow_dispatch:
+    inputs:
+      programado:
+        description: "Edición de las 7:00 (lanzada desde fuera): espera a las 7:00 y cuenta como programada"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # guardar la página del día en archivo/
@@ -32,7 +37,7 @@ jobs:
 
       - name: Esperar a las 7:00 de Madrid
         id: hora
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.programado
         run: |
           ahora=$(TZ=Europe/Madrid date +%H:%M)
           hoy=$(TZ=Europe/Madrid date +%Y-%m-%d)
@@ -85,7 +90,7 @@ jobs:
           git config user.name "noticiario-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           hoy=$(TZ=Europe/Madrid date +%Y-%m-%d)
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.programado }}" = "true" ]; then
             mensaje="Noticiario $hoy (programado)"
           else
             mensaje="Noticiario $hoy (manual)"
