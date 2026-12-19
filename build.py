@@ -35,6 +35,8 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 RAIZ = Path(__file__).resolve().parent
 SALIDA = RAIZ / "site"
 ARCHIVO = RAIZ / "archivo"  # copia permanente de cada día (se guarda en el repo)
+VISTAS = ARCHIVO / "vistas.json"  # enlaces y titulares ya publicados en días anteriores
+DIAS_RECUERDO = 7
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -97,6 +99,10 @@ def contiene_alguna(texto: str, palabras: list[str]) -> bool:
         if re.search(r"(?<![a-z0-9])" + re.escape(w) + r"(?![a-z0-9])", t):
             return True
     return False
+
+
+def clave_titulo(titulo: str) -> str:
+    return " ".join(tokens(titulo))
 
 
 def recortar(texto: str, n: int) -> str:
@@ -544,6 +550,26 @@ def main() -> None:
         print("\nERROR: ninguna fuente ha dado noticias. No se genera la página.")
         sys.exit(1)
 
+    # 1b) Quitar lo que ya salió en la web otro día: cada edición, noticias nuevas.
+    #     (Las de hoy no cuentan, para que relanzarlo el mismo día dé lo mismo.)
+    hoy = ahora_local.strftime("%Y-%m-%d")
+    try:
+        vistas = json.loads(VISTAS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        vistas = {}
+    limite_dias = (ahora_local.date() - dt.timedelta(days=DIAS_RECUERDO)).isoformat()
+    vistas = {d: v for d, v in vistas.items() if limite_dias <= d < hoy}
+    ya_enlaces = {e for v in vistas.values() for e in v.get("enlaces", [])}
+    ya_titulos = {t for v in vistas.values() for t in v.get("titulos", [])}
+    quitadas = 0
+    for bid in resultados:
+        antes = len(resultados[bid])
+        resultados[bid] = [n for n in resultados[bid]
+                           if n.enlace not in ya_enlaces and clave_titulo(n.titulo) not in ya_titulos]
+        quitadas += antes - len(resultados[bid])
+    if vistas:
+        print(f"  Quitadas {quitadas} noticias que ya salieron en días anteriores")
+
     # 2) Traducir lo que está en inglés (antes de agrupar, así una noticia en
     #    inglés y la misma en español se reconocen como la misma)
     if config.get("traduccion"):
@@ -557,6 +583,7 @@ def main() -> None:
         for t in set(tokens(n.titulo)):
             fondo[t] = fondo.get(t, 0) + 1
     bloques_salida = []
+    publicadas_hoy: dict[str, set[str]] = {"enlaces": set(), "titulos": set()}
     enlaces_usados: dict[str, set[str]] = {}
     titulos_usados: dict[str, set[str]] = {}
     for bloque in config["bloques"]:
@@ -627,6 +654,10 @@ def main() -> None:
                 "enlaces": [{"fuente": f, "enlace": n.enlace, "titulo": n.titulo_original or n.titulo}
                             for f, n in por_fuente.items()],
             })
+        for g in elegidos:
+            for n in g.noticias:
+                publicadas_hoy["enlaces"].add(n.enlace)
+                publicadas_hoy["titulos"].add(clave_titulo(n.titulo_original or n.titulo))
         enlaces_usados[bid] = usados
         titulos_usados[bid] = usados_t
         fallos = [e["fuente"] for e in estado_fuentes if e["bloque"] == bid and not e["ok"]]
@@ -651,6 +682,8 @@ def main() -> None:
     ARCHIVO.mkdir(exist_ok=True)
 
     clave_dia = ahora_local.strftime("%Y-%m-%d")
+    vistas[clave_dia] = {k: sorted(v) for k, v in publicadas_hoy.items()}
+    VISTAS.write_text(json.dumps(vistas, ensure_ascii=False, indent=0), encoding="utf-8")
     comun = {
         "generado": ahora.isoformat(),
         "fecha": fecha_larga(ahora_local),

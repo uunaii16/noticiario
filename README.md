@@ -18,11 +18,14 @@ Real Madrid y Lo más importante del día). Se regenera solo cada mañana a las
    poco habitual (p. ej. el nombre de un modelo nuevo) que aparece en titulares
    de muchos medios distintos sube todas las noticias que la mencionan, y solo
    sale un titular por tema para que no se repita.
-5. Traduce al español los titulares y resúmenes de las fuentes en inglés con
+5. Quita las noticias que ya salieron en la web los 7 días anteriores (por enlace
+   y por titular; la lista está en `archivo/vistas.json`), así cada edición trae
+   noticias nuevas. Si un tema sigue, solo entran los artículos nuevos sobre él.
+6. Traduce al español los titulares y resúmenes de las fuentes en inglés con
    OPUS-MT, un traductor libre que corre en la propia máquina de GitHub (gratis,
    sin APIs ni límites). Al pasar el ratón por un titular traducido se ve el original.
    Si el traductor falla, esas noticias salen en inglés y la web se genera igual.
-6. Escribe la web en `site/` y guarda una copia del día en `archivo/`.
+7. Escribe la web en `site/` y guarda una copia del día en `archivo/`.
 
 ## Archivos
 
