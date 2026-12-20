@@ -456,6 +456,16 @@ def temas_calientes(noticias: list[Noticia], fondo: dict[str, int], total_fondo:
     return resultado
 
 
+def tema_ya_publicado(g: Grupo, previos: list[Noticia], idf: dict[str, float]) -> bool:
+    """True si el grupo cuenta lo mismo que un titular publicado otro día."""
+    for n in g.noticias:
+        tn = set(tokens(n.titulo))
+        for p in previos:
+            if len(tn & p.toks) >= 3 and similitud(n, p, idf) >= 0.45:
+                return True
+    return False
+
+
 def puntuar(g: Grupo, ahora: dt.datetime, horas: int, impulso: list[str],
             calientes: dict[str, int] | None = None, extra_oficial: float = 6.0,
             equivalencias: dict[str, str] | None = None) -> float:
@@ -476,7 +486,9 @@ def puntuar(g: Grupo, ahora: dt.datetime, horas: int, impulso: list[str],
         score += 1.5 * min(hits, 3)
     mas_reciente = max(n.fecha for n in g.noticias)
     horas_pasadas = (ahora - mas_reciente).total_seconds() / 3600
-    score += 3.0 * max(0.0, 1 - horas_pasadas / max(horas, 1))
+    # lo más reciente sube bastante: una noticia de hace 1 h vale como un medio más
+    # que una de hace 24 h
+    score += 12.0 * max(0.0, 1 - horas_pasadas / max(horas, 1))
     # con ventanas de más de un día, lo de ayer tiene que ser bastante más gordo
     if horas_pasadas > 24:
         score -= 8.0 * (horas_pasadas - 24) / 24
@@ -572,6 +584,21 @@ def main() -> None:
     if vistas:
         print(f"  Quitadas {quitadas} noticias que ya salieron en días anteriores")
 
+    # Titulares que se publicaron en días anteriores (se leen de las páginas del archivo)
+    titulares_previos: list[Noticia] = []
+    for i in range(1, DIAS_RECUERDO + 1):
+        d = (ahora_local.date() - dt.timedelta(days=i)).isoformat()
+        pagina = ARCHIVO / f"{d}.html"
+        if not pagina.exists():
+            continue
+        texto = pagina.read_text(encoding="utf-8")
+        for t in re.findall(r'class="titular"[^>]*>(.*?)</a>', texto, re.S):
+            t = html.unescape(t).strip()
+            titulares_previos.append(Noticia(t, "", "", 0, ahora, "", False, toks=set(tokens(t))))
+    if titulares_previos:
+        print(f"  {len(titulares_previos)} titulares de días anteriores para no repetir temas")
+
+
     # 2) Traducir lo que está en inglés (antes de agrupar, así una noticia en
     #    inglés y la misma en español se reconocen como la misma)
     if config.get("traduccion"):
@@ -614,6 +641,9 @@ def main() -> None:
         # Una noticia que solo trae Google News, de un solo medio, no se publica:
         # su fecha puede ser la de cuando Google la vio, no la del artículo.
         grupos = [g for g in grupos if not (len(g.fuentes) == 1 and all(n.agregado for n in g.noticias))]
+        # Si el tema ya salió otro día (aunque sea con artículos nuevos), fuera.
+        if titulares_previos:
+            grupos = [g for g in grupos if not tema_ya_publicado(g, titulares_previos, idf)]
         puntos = {id(g): puntuar(g, ahora, horas_b, bloque.get("impulso", []), calientes,
                                  float(bloque.get("extra_oficial", 6)), equivalencias)
                   for g in grupos}

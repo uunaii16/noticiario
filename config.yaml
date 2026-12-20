@@ -18,6 +18,9 @@ traduccion:
     Antrópico: Anthropic
     antrópico: Anthropic
     Antropico: Anthropic
+    Acciones antrópicas: Acciones de Anthropic
+    antrópicas: de Anthropic
+    antrópica: de Anthropic
     con el brazo: con Arm
     de la computadora: del ordenador
     la computadora: el ordenador
@@ -52,9 +55,8 @@ bloques:
   - id: ia
     titulo: Inteligencia artificial
     icono: "🤖"
-    # En IA los lanzamientos gordos se siguen comentando varios días: se miran
-    # 48 h, pero lo de ayer necesita bastantes más medios para quedarse.
-    horas_ventana: 48
+    # Un poco más de 24 h para no perder lo publicado justo antes de la edición anterior.
+    horas_ventana: 30
     # Detecta el "tema del momento" (p. ej. el nombre de un modelo nuevo) cuando
     # muchos medios lo mencionan aunque con titulares distintos, y lo sube.
     temas_calientes: true
