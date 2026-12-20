@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noticiario · domingo 20 de diciembre de 2026</title>
+<meta name="description" content="Resumen diario de noticias: IA, tecnología, política, Real Madrid y lo más importante del día.">
+<meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+<script>(function(){var t=localStorage.getItem('tema');if(t)document.documentElement.setAttribute('data-tema',t);})();</script>
+<style>:root{
+  --bg:#f6f5f2; --card:#ffffff; --text:#1c1c1e; --muted:#6b6b70; --line:#e6e4df;
+  --accent:#c2410c; --chip:#f1efe9; --chip-text:#3a3a3c; --link:#1c1c1e;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-tema="claro"]){
+    --bg:#121214; --card:#1c1c1f; --text:#ececef; --muted:#9a9aa2; --line:#2c2c31;
+    --accent:#fb923c; --chip:#26262b; --chip-text:#d4d4d8; --link:#f4f4f5;
+    color-scheme: dark;
+  }
+}
+:root[data-tema="oscuro"]{
+  --bg:#121214; --card:#1c1c1f; --text:#ececef; --muted:#9a9aa2; --line:#2c2c31;
+  --accent:#fb923c; --chip:#26262b; --chip-text:#d4d4d8; --link:#f4f4f5;
+  color-scheme: dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:64px}
+body{margin:0; background:var(--bg); color:var(--text);
+  font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--link); text-decoration:none}
+.envoltura{max-width:760px; margin:0 auto; padding:0 16px 48px}
+header.portada{padding:28px 0 12px}
+.marca{display:flex; align-items:center; justify-content:space-between; gap:12px}
+h1{font-size:28px; letter-spacing:-.02em; margin:0}
+h1 span{color:var(--accent)}
+.fecha{color:var(--muted); margin:4px 0 0; font-size:15px}
+.fecha::first-letter{text-transform:uppercase}
+button.tema{border:1px solid var(--line); background:var(--card); color:var(--text);
+  border-radius:999px; width:40px; height:40px; font-size:18px; cursor:pointer}
+nav.indice{position:sticky; top:0; z-index:5; background:var(--bg);
+  display:flex; gap:8px; overflow-x:auto; padding:10px 0; margin:0 -16px; padding-left:16px; padding-right:16px;
+  border-bottom:1px solid var(--line); scrollbar-width:none}
+nav.indice::-webkit-scrollbar{display:none}
+nav.indice a{flex:0 0 auto; background:var(--chip); color:var(--chip-text); border-radius:999px;
+  padding:6px 12px; font-size:14px; white-space:nowrap}
+section.bloque{margin-top:28px}
+section.bloque h2{font-size:20px; margin:0 0 10px; display:flex; align-items:center; gap:8px}
+section.bloque h2 small{font-weight:400; color:var(--muted); font-size:13px; margin-left:auto}
+ol.noticias{list-style:none; margin:0; padding:0; background:var(--card); border:1px solid var(--line);
+  border-radius:14px; overflow:hidden}
+ol.noticias li{padding:14px 16px; border-top:1px solid var(--line)}
+ol.noticias li:first-child{border-top:0}
+.titular{font-size:17px; font-weight:600; line-height:1.35; display:block}
+.titular:hover{color:var(--accent)}
+.resumen{color:var(--muted); font-size:14.5px; margin:4px 0 0}
+.meta{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-top:8px; font-size:13px; color:var(--muted)}
+.meta .hora{margin-right:2px}
+.meta a.fuente{background:var(--chip); color:var(--chip-text); border-radius:6px; padding:2px 8px}
+.meta a.fuente:hover{color:var(--accent)}
+.meta .varias{color:var(--accent); font-weight:600}
+.vacio{color:var(--muted); padding:14px 16px; margin:0}
+.aviso{color:var(--muted); font-size:13px; margin:6px 2px 0}
+footer{margin-top:40px; color:var(--muted); font-size:13px; line-height:1.6}
+footer a{text-decoration:underline}
+details summary{cursor:pointer}
+ul.estado{columns:2; padding-left:18px; margin:8px 0}
+.ko{color:#dc2626}
+ul.dias{list-style:none; padding:0; background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden}
+ul.dias li a{display:block; padding:12px 16px; border-top:1px solid var(--line)}
+ul.dias li:first-child a{border-top:0}
+ul.dias li a::first-letter{text-transform:uppercase}
+@media (max-width:480px){
+  h1{font-size:24px}
+  .titular{font-size:16.5px}
+  ul.estado{columns:1}
+}
+.botones{display:flex; gap:8px}
+@keyframes girar{to{transform:rotate(360deg)}}
+.girando{animation:girar .8s linear infinite}</style>
+</head>
+<body>
+<div class="envoltura">
+  <header class="portada">
+    <div class="marca">
+      <div>
+        <h1>Noticia<span>rio</span></h1>
+        <p class="fecha">domingo 20 de diciembre de 2026 · actualizado a las 07:00</p>
+      </div>
+      <div class="botones">
+        
+        <button class="tema" id="tema" aria-label="Cambiar modo claro u oscuro" title="Modo claro / oscuro"></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="indice" aria-label="Bloques">
+    <a href="#ia">🤖 Inteligencia artificial</a><a href="#tecnologia">💻 Tecnología</a><a href="#politica">🏛️ Política de España</a><a href="#realmadrid">⚽ Real Madrid</a><a href="#importante">📰 Lo más importante del día</a>
+  </nav>
+
+  <main>
+  
+    <section class="bloque" id="ia">
+      <h2>🤖 Inteligencia artificial</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" target="_blank" rel="noopener" title="Original: Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?">¿Está restringiendo Anthropic la investigación de la IA por seguridad, o para &#39;codearse&#39; a sus competidores?</a>
+          <p class="resumen">Anthropic dijo: &#34;Esperamos que este enfoque sea impopular&#34;.</p>
+          <div class="meta">
+            <span class="hora">ayer 21:05</span>
+            
+            <a class="fuente" href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" target="_blank" rel="noopener" title="Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?">TechCrunch</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener" title="Original: Google’s 2026 year in review: Research breakthroughs for the agentic era">El año 2026 de Google en revisión: Avances en la investigación para la era de los agentes</a>
+          <p class="resumen">Collage de imágenes de investigación de 2026, incluido un robot en una cocina, un colibrí y azulejos para Gemini Neon y Gemma 4.</p>
+          <div class="meta">
+            <span class="hora">viernes 18 17:00</span>
+            
+            <a class="fuente" href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener" title="Google’s 2026 year in review: Research breakthroughs for the agentic era">Google AI</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank" rel="noopener" title="Original: Anthropic wants to pace AI development. Wall Street is betting on acceleration.">Anthropic quiere acelerar el desarrollo de la IA. Wall Street está apostando por la aceleración.</a>
+          <p class="resumen">Wall Street proyecta ingresos de billones de dólares para Anthropic, incluso cuando la compañía de inteligencia artificial, los investigadores de seguridad y los legisladores presionan para que se impongan restricciones en el ritmo de desarrollo de modelos de inteligencia artificial cada vez más poderosos.</p>
+          <div class="meta">
+            <span class="hora">viernes 18 21:48</span>
+            
+            <a class="fuente" href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank" rel="noopener" title="Anthropic wants to pace AI development. Wall Street is betting on acceleration.">TechCrunch</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses" target="_blank" rel="noopener" title="Original: Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’">Anthropic quiere que los científicos prueben los miles de &#34;descubrimientos&#34; de la biología de Claude</a>
+          <p class="resumen">Anthropic dice que sus agentes de IA de Claude han generado &#34;decenas de miles&#34; de descubrimientos potenciales en biología. Ahora, la compañía necesita científicos humanos para ayudar a probar las &#34;conjeturas&#34; de Claude en el mundo real, y es...</p>
+          <div class="meta">
+            <span class="hora">viernes 18 14:00</span>
+            
+            <a class="fuente" href="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses" target="_blank" rel="noopener" title="Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’">The Verge</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" target="_blank" rel="noopener" title="Original: FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’">El denunciante de la FAA dice que el despliegue de la IA está dejando a los controladores de tráfico aéreo “confusos y frustrados”</a>
+          <p class="resumen">Un controlador de tráfico aéreo de la Administración Federal de Aviación dijo que la “integración apresurada” de una herramienta de inteligencia artificial llamada sistema SMART ha dejado a sus colegas “confundidos y frustrados”.</p>
+          <div class="meta">
+            <span class="hora">ayer 21:43</span>
+            
+            <a class="fuente" href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" target="_blank" rel="noopener" title="FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’">TechCrunch</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro" target="_blank" rel="noopener">No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro</a>
+          <p class="resumen">Sábado a las 16.00 Estas Navidades los grupos de amigos y familiares en WhatsApp, y los MDs de Instagram, probablemente se llenen de imágenes y vídeos creados con IA, y el motivo es muy concreto: la barrera de entrada…</p>
+          <div class="meta">
+            <span class="hora">ayer 16:01</span>
+            
+            <a class="fuente" href="https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro" target="_blank" rel="noopener" title="No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review" target="_blank" rel="noopener" title="Original: The year AI got better, and the backlash got worse">El año en que la IA mejoró y la reacción negativa empeoró</a>
+          <p class="resumen">Hoy, el reportero senior de IA de Verge, Hayden Field, está de vuelta para nuestra revisión de IA de fin de año, donde profundizamos en sus preguntas sobre la IA y cómo la cubrimos. Y tuvimos mucho que cubrir. Este fue el año en que la IA pasó de chatbots a ...</p>
+          <div class="meta">
+            <span class="hora">ayer 16:00</span>
+            
+            <a class="fuente" href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review" target="_blank" rel="noopener" title="The year AI got better, and the backlash got worse">The Verge</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games" target="_blank" rel="noopener" title="Original: Of course AI can’t make GTA VI">Por supuesto, la IA no puede hacer GTA VI</a>
+          <p class="resumen">La pieza cultural más grande e influyente de este año es notable en gran parte porque fue hecha por personas. Grand Theft Auto VI, que tuvo el mayor lanzamiento de cualquier videojuego en los EE.</p>
+          <div class="meta">
+            <span class="hora">ayer 15:00</span>
+            
+            <a class="fuente" href="https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games" target="_blank" rel="noopener" title="Of course AI can’t make GTA VI">The Verge</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" target="_blank" rel="noopener" title="Original: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension">EFF pide a Google que deje que todos desactiven la IA en la Búsqueda, lanza una extensión para eliminar la IA</a>
+          <p class="resumen">El grupo de derechos digitales también introdujo una extensión gratuita del navegador que elimina los resúmenes generados por la IA de Google y Bing.</p>
+          <div class="meta">
+            <span class="hora">viernes 18 23:19</span>
+            
+            <a class="fuente" href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" target="_blank" rel="noopener" title="EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension">TechCrunch</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/" target="_blank" rel="noopener" title="Original: a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse">Martin Casado sobre por qué no debemos temer un apocalipsis de seguridad de IA</a>
+          <p class="resumen">El inversor estrella de Andreessen Horowitz, Martin Casado, dice que de todas las cosas que le molestan sobre la IA (y tiene su lista), la ciberseguridad no lo asusta.</p>
+          <div class="meta">
+            <span class="hora">ayer 00:43</span>
+            
+            <a class="fuente" href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/" target="_blank" rel="noopener" title="a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse">TechCrunch</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      <p class="aviso">Hoy no se ha podido leer: Google News (inglés), Google News (español), The Decoder.</p>
+    </section>
+  
+    <section class="bloque" id="tecnologia">
+      <h2>💻 Tecnología</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/magnet/corea-norte-abolio-impuestos-1974-asi-que-kim-jong-ha-encontrado-otra-fuente-para-financiar-10-barcos-guerra-cinco-anos-movil-sus-ciudadanos" target="_blank" rel="noopener">Corea del Norte abolió los impuestos en 1974, así que Kim Jong-un ha encontrado otra fuente para financiar 10 barcos de guerra en cinco años: el móvil de sus ciudadanos</a>
+          <p class="resumen">Hace más de medio siglo, Corea del Norte se proclamó el primer país del mundo libre de impuestos . Sin embargo, aquello nunca significó que sus ciudadanos dejaran de contribuir económicamente a las arcas del Estado…</p>
+          <div class="meta">
+            <span class="hora">ayer 17:31</span>
+            
+            <a class="fuente" href="https://www.xataka.com/magnet/corea-norte-abolio-impuestos-1974-asi-que-kim-jong-ha-encontrado-otra-fuente-para-financiar-10-barcos-guerra-cinco-anos-movil-sus-ciudadanos" target="_blank" rel="noopener" title="Corea del Norte abolió los impuestos en 1974, así que Kim Jong-un ha encontrado otra fuente para financiar 10 barcos de guerra en cinco años: el móvil de sus ciudadanos">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://hipertextual.com/cine-television/3-razones-para-ver-ray-gunn-de-netflix-la-nueva-pelicula-de-animacion-de-brad-bird/" target="_blank" rel="noopener">3 razones para ver ‘Ray Gunn’ de Netflix, la nueva película de animación de Brad Bird</a>
+          <p class="resumen">Ray Gunn de Netflix es uno de esos proyectos de animación del que quizás no has oído hablar, pero que merece toda tu atención. En particular, porque lo nuevo de Brad Bird (autor de la saga Los Increíbles) es una…</p>
+          <div class="meta">
+            <span class="hora">ayer 17:00</span>
+            
+            <a class="fuente" href="https://hipertextual.com/cine-television/3-razones-para-ver-ray-gunn-de-netflix-la-nueva-pelicula-de-animacion-de-brad-bird/" target="_blank" rel="noopener" title="3 razones para ver ‘Ray Gunn’ de Netflix, la nueva película de animación de Brad Bird">Hipertextual</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/" target="_blank" rel="noopener" title="Original: Review: With Dune Part III, we have a sci-fi trilogy for the ages">Con Dune Part III, tenemos una trilogía de ciencia ficción para todos los tiempos</a>
+          <p class="resumen">Las vibraciones son geniales. Solo no pienses demasiado en las evidentes inconsistencias en la trama, el arco de Paul Atreides</p>
+          <div class="meta">
+            <span class="hora">ayer 22:46</span>
+            
+            <a class="fuente" href="https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/" target="_blank" rel="noopener" title="Review: With Dune Part III, we have a sci-fi trilogy for the ages">Ars Technica</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/magnet/encuentran-papeleta-loteria-1960-dentro-virgen-ahora-todo-pueblo-valenciano-busca-numero-para-navidad" target="_blank" rel="noopener">Encuentran una papeleta de lotería de 1960 dentro de una Virgen y ahora todo un pueblo valenciano busca el mismo número para Navidad</a>
+          <p class="resumen">Que levante la mano quien lleve encima un décimo de lotería. La Lotería de Navidad prevé batir su récord de ventas este 2026: 205 series de 100.000 números, que equivalen a 205 millones de décimos, a 20 euros cada uno…</p>
+          <div class="meta">
+            <span class="hora">ayer 21:01</span>
+            
+            <a class="fuente" href="https://www.xataka.com/magnet/encuentran-papeleta-loteria-1960-dentro-virgen-ahora-todo-pueblo-valenciano-busca-numero-para-navidad" target="_blank" rel="noopener" title="Encuentran una papeleta de lotería de 1960 dentro de una Virgen y ahora todo un pueblo valenciano busca el mismo número para Navidad">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.genbeta.com/actualidad/emilio-monagas-fontanero-para-desatascar-fregadero-casa-hay-que-usar-tipico-chupon-cinta-americana" target="_blank" rel="noopener">Emilio Monagas, fontanero: &#34;Para desatascar un fregadero en casa hay que usar el típico chupón y cinta americana&#34;</a>
+          <p class="resumen">Si tenemos un fregadero de dos cubetas y queremos desatascarlo con una ventosa, es importante que nos fijemos también en la pila que tenemos al lado. De poco sirve colocar el desatascador sobre uno de los sumideros si…</p>
+          <div class="meta">
+            <span class="hora">ayer 20:01</span>
+            
+            <a class="fuente" href="https://www.genbeta.com/actualidad/emilio-monagas-fontanero-para-desatascar-fregadero-casa-hay-que-usar-tipico-chupon-cinta-americana" target="_blank" rel="noopener" title="Emilio Monagas, fontanero: &#34;Para desatascar un fregadero en casa hay que usar el típico chupón y cinta americana&#34;">Genbeta</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/medicina-y-salud/decimos-que-odiamos-villancicos-ciencia-explica-que-seguimos-dandole-al-play-cada-diciembre" target="_blank" rel="noopener">Decimos odiar los villancicos, pero Mariah Carey supera los 100 millones de oyentes cada diciembre: la ciencia explica esta contradicción</a>
+          <p class="resumen">Conforme pasa la noche de Halloween, los vídeos donde vemos a Mariah Carey descongelándose comienzan a circular por las redes, y a los pocos días ya estamos escuchando por todos lados villancicos, incluso viendo las…</p>
+          <div class="meta">
+            <span class="hora">ayer 20:01</span>
+            
+            <a class="fuente" href="https://www.xataka.com/medicina-y-salud/decimos-que-odiamos-villancicos-ciencia-explica-que-seguimos-dandole-al-play-cada-diciembre" target="_blank" rel="noopener" title="Decimos odiar los villancicos, pero Mariah Carey supera los 100 millones de oyentes cada diciembre: la ciencia explica esta contradicción">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://hipertextual.com/cine-television/las-mejores-series-del-ano-en-prime-video-que-quizas-no-recuerdas-se-estrenaron-este-ano/" target="_blank" rel="noopener">Las mejores series del año en Prime Video que quizás no recuerdas se estrenaron este año</a>
+          <p class="resumen">Prime Video tiene uno de los catálogos de mayor calidad del streaming. Y lo ha logrado, con un consecuente crecimiento en su oferta, además de reforzar la excelencia en sus títulos. El resultado fue que, durante el año…</p>
+          <div class="meta">
+            <span class="hora">ayer 20:00</span>
+            
+            <a class="fuente" href="https://hipertextual.com/cine-television/las-mejores-series-del-ano-en-prime-video-que-quizas-no-recuerdas-se-estrenaron-este-ano/" target="_blank" rel="noopener" title="Las mejores series del año en Prime Video que quizás no recuerdas se estrenaron este año">Hipertextual</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/videojuegos/uno-videojuegos-importantes-todos-tiempos-imposible-jugar-hoy-culpa-laberinto-licencias" target="_blank" rel="noopener">Es uno de los videojuegos más importantes de todos los tiempos, y es imposible de jugar hoy por culpa de un laberinto de licencias</a>
+          <p class="resumen">El videojuego que fijó las reglas de la estrategia en tiempo real lleva el nombre de una de las franquicias más rentables del momento (con &#39;Dune: Parte tres&#39; llegando a los cines este 18 de diciembre). Esa es la…</p>
+          <div class="meta">
+            <span class="hora">ayer 19:31</span>
+            
+            <a class="fuente" href="https://www.xataka.com/videojuegos/uno-videojuegos-importantes-todos-tiempos-imposible-jugar-hoy-culpa-laberinto-licencias" target="_blank" rel="noopener" title="Es uno de los videojuegos más importantes de todos los tiempos, y es imposible de jugar hoy por culpa de un laberinto de licencias">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/magnet/hace-4-500-anos-se-sello-tumba-faraon-sahura-1837-explorador-entro-sala-equivocada" target="_blank" rel="noopener">Hace 4.500 años se selló la tumba del faraón Sahura. En 1837 un explorador entró en la sala equivocada</a>
+          <p class="resumen">Desde 1837, los egiptólogos daban una premisa por buena: la sala central de la pirámide de Sahura, en el yacimiento de Abusir , era donde estaba su tumba. La idea nace del ingeniero civil británico John Perring , el…</p>
+          <div class="meta">
+            <span class="hora">ayer 19:01</span>
+            
+            <a class="fuente" href="https://www.xataka.com/magnet/hace-4-500-anos-se-sello-tumba-faraon-sahura-1837-explorador-entro-sala-equivocada" target="_blank" rel="noopener" title="Hace 4.500 años se selló la tumba del faraón Sahura. En 1837 un explorador entró en la sala equivocada">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.genbeta.com/vivienda/oficial-espana-cambia-normas-a-partir-ahora-propietarios-vivienda-podran-recibir-ayuda-21-400-euros-para-reformar-bano-cocina" target="_blank" rel="noopener">Ya es oficial: España cambia las normas y, a partir de ahora, los propietarios de vivienda podrán recibir una ayuda de 21.400 euros para reformar el baño o la cocina</a>
+          <p class="resumen">El pasado 23 de abril se publicó en el BOE el Real Decreto 326/2026 , que regula el nuevo Plan Estatal de Vivienda. Entre las novedades que introduce está la posibilidad de ampliar excepcionalmente los plazos de…</p>
+          <div class="meta">
+            <span class="hora">ayer 19:01</span>
+            
+            <a class="fuente" href="https://www.genbeta.com/vivienda/oficial-espana-cambia-normas-a-partir-ahora-propietarios-vivienda-podran-recibir-ayuda-21-400-euros-para-reformar-bano-cocina" target="_blank" rel="noopener" title="Ya es oficial: España cambia las normas y, a partir de ahora, los propietarios de vivienda podrán recibir una ayuda de 21.400 euros para reformar el baño o la cocina">Genbeta</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      
+    </section>
+  
+    <section class="bloque" id="politica">
+      <h2>🏛️ Política de España</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://elpais.com/espana/2026-12-20/montse-lluis-la-monja-alferez-que-negocia-en-nombre-de-abascal.html" target="_blank" rel="noopener">Montse Lluis, la “monja alférez” que negocia en nombre de Abascal</a>
+          <p class="resumen">Exdirectiva de la COPE, Kiko Méndez-Monasterio, asesor y empresario, la fichó para Vox</p>
+          <div class="meta">
+            <span class="hora">05:30</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://elpais.com/espana/2026-12-20/montse-lluis-la-monja-alferez-que-negocia-en-nombre-de-abascal.html" target="_blank" rel="noopener" title="Montse Lluis, la “monja alférez” que negocia en nombre de Abascal">El País</a><a class="fuente" href="https://www.abc.es/espana/montse-lluis-legionaria-abascal-resuelve-vox-20261220025611-nt.html" target="_blank" rel="noopener" title="Montse Lluis, la &#39;legionaria&#39; de Abascal que resuelve todo en Vox">ABC</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.elmundo.es/espana/2026/12/19/6b26b354e4d4d8657c8b45b4.html" target="_blank" rel="noopener">León XIV recibe al Rey Emérito en el Vaticano en una audiencia de carácter privado</a>
+          <p class="resumen">La visita supone el primer encuentro de Juan Carlos I con un Pontífice desde que abdicó en 2014 Leer</p>
+          <div class="meta">
+            <span class="hora">ayer 17:44</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.elmundo.es/espana/2026/12/19/6b26b354e4d4d8657c8b45b4.html" target="_blank" rel="noopener" title="León XIV recibe al Rey Emérito en el Vaticano en una audiencia de carácter privado">El Mundo</a><a class="fuente" href="https://www.larazon.es/espana/papa-leon-xiv-recibe-audiencia-privada-juan-carlos_202612196b2690fce379b114e4e0aac7.html" target="_blank" rel="noopener" title="El Papa León XIV recibe en audiencia privada a Juan Carlos I">La Razón</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.eldiario.es/politica/psoe-discute-sucesion-sanchez-lideres-territoriales-favor-abordar-congreso-extraordinario_1_13746462.html" target="_blank" rel="noopener">El PSOE discute la sucesión de Sánchez con más líderes territoriales a favor de abordar ya el congreso extraordinario</a>
+          <p class="resumen">Andalucía, Murcia, Canarias, Madrid, Navarra y Euskadi apuestan por no alargar la interinidad en el liderazgo del partido más allá de febrero, una postura que comparten otras federaciones que, sin embargo, prefieren no…</p>
+          <div class="meta">
+            <span class="hora">ayer 21:41</span>
+            
+            <a class="fuente" href="https://www.eldiario.es/politica/psoe-discute-sucesion-sanchez-lideres-territoriales-favor-abordar-congreso-extraordinario_1_13746462.html" target="_blank" rel="noopener" title="El PSOE discute la sucesión de Sánchez con más líderes territoriales a favor de abordar ya el congreso extraordinario">elDiario.es</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.eldiario.es/politica/pp-planea-renovar-constitucional-candidatos-perfil-duro-anos-insultos-tribunal_1_13729351.html" target="_blank" rel="noopener">El PP planea renovar el Constitucional con candidatos de perfil duro tras años de insultos al tribunal</a>
+          <p class="resumen">Las asambleas autonómicas controladas por los de Alberto Núñez Feijóo proponen que el Senado prolongue el mandato de José María Macías e incluir a la fiscal conservadora Cristina Dexeus, el catedrático Roberto Blanco o…</p>
+          <div class="meta">
+            <span class="hora">ayer 21:41</span>
+            
+            <a class="fuente" href="https://www.eldiario.es/politica/pp-planea-renovar-constitucional-candidatos-perfil-duro-anos-insultos-tribunal_1_13729351.html" target="_blank" rel="noopener" title="El PP planea renovar el Constitucional con candidatos de perfil duro tras años de insultos al tribunal">elDiario.es</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html" target="_blank" rel="noopener">Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”</a>
+          <p class="resumen">El Gobierno tiene a punto los argumentos jurídicos para aplicar la medida a García Ortiz, a la espera de la decisión de Sánchez. El Consejo de Ministros del lunes prorrogará medidas sociales</p>
+          <div class="meta">
+            <span class="hora">05:30</span>
+            
+            <a class="fuente" href="https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html" target="_blank" rel="noopener" title="Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”">El País</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html" target="_blank" rel="noopener">El PP y Vox ultiman su primer reparto de poder con el control de las Cortes</a>
+          <p class="resumen">Los populares dan por hecho que cerrarán antes del miércoles el acuerdo para las mesas del Congreso y el Senado, mientras siguen abiertas las negociaciones en secreto sobre el programa y la composición del Gobierno</p>
+          <div class="meta">
+            <span class="hora">05:30</span>
+            
+            <a class="fuente" href="https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html" target="_blank" rel="noopener" title="El PP y Vox ultiman su primer reparto de poder con el control de las Cortes">El País</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.abc.es/espana/juristas-proximos-feijoo-aconsejan-renovar-constitucional-20261220025559-nt.html" target="_blank" rel="noopener">Juristas próximos a Feijóo aconsejan renovar el Constitucional cuanto antes</a>
+          <p class="resumen">Tras consolidar una holgada mayoría absoluta en el Senado en las elecciones del 29N, el Partido Popular aspira a conquistar los tres quintos de la Cámara Alta tras las autonómicas que se celebrarán en mayo de 2027, lo…</p>
+          <div class="meta">
+            <span class="hora">03:03</span>
+            
+            <a class="fuente" href="https://www.abc.es/espana/juristas-proximos-feijoo-aconsejan-renovar-constitucional-20261220025559-nt.html" target="_blank" rel="noopener" title="Juristas próximos a Feijóo aconsejan renovar el Constitucional cuanto antes">ABC</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.larazon.es/espana/vox-revelara-sentido-sus-negociaciones-23-diciembre-ese-dia-vera-mesas_202612206b22f501ca3ee244ee060758.html" target="_blank" rel="noopener">Vox no revelará el sentido de sus negociaciones con el PP hasta el 23 de diciembre: &#34;Ese día se verá en las Mesas&#34;</a>
+          <p class="resumen">El partido despejará algunas incógnitas cuando se constituyan las Cortes: «Nada hasta entonces», insisten</p>
+          <div class="meta">
+            <span class="hora">03:00</span>
+            
+            <a class="fuente" href="https://www.larazon.es/espana/vox-revelara-sentido-sus-negociaciones-23-diciembre-ese-dia-vera-mesas_202612206b22f501ca3ee244ee060758.html" target="_blank" rel="noopener" title="Vox no revelará el sentido de sus negociaciones con el PP hasta el 23 de diciembre: &#34;Ese día se verá en las Mesas&#34;">La Razón</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.larazon.es/espana/ultimos-dias-sanchez-moncloa-anatomia-mudanza-presidencial_202612206b2736aee379b114e4e0ebac.html" target="_blank" rel="noopener">Los últimos días de Sánchez en Moncloa: anatomía de una mudanza presidencial</a>
+          <p class="resumen">Presidencia tiene contratado con una empresa madrileña el transporte de mobiliario y documentación</p>
+          <div class="meta">
+            <span class="hora">03:00</span>
+            
+            <a class="fuente" href="https://www.larazon.es/espana/ultimos-dias-sanchez-moncloa-anatomia-mudanza-presidencial_202612206b2736aee379b114e4e0ebac.html" target="_blank" rel="noopener" title="Los últimos días de Sánchez en Moncloa: anatomía de una mudanza presidencial">La Razón</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.abc.es/espana/alberto-asarta-diputado-vox-presidira-mesa-edad-20261219161532-nt.html" target="_blank" rel="noopener">Alberto Asarta, diputado de Vox, presidirá la Mesa de Edad del Congreso</a>
+          <p class="resumen">La sesión constitutiva del nuevo Congreso surgido de las elecciones generales del pasado 29 de noviembre estará dirigida el próximo miércoles por una Mesa de Edad presidida por el diputado de Vox por Castellón Alberto…</p>
+          <div class="meta">
+            <span class="hora">01:29</span>
+            
+            <a class="fuente" href="https://www.abc.es/espana/alberto-asarta-diputado-vox-presidira-mesa-edad-20261219161532-nt.html" target="_blank" rel="noopener" title="Alberto Asarta, diputado de Vox, presidirá la Mesa de Edad del Congreso">ABC</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      
+    </section>
+  
+    <section class="bloque" id="realmadrid">
+      <h2>⚽ Real Madrid</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://www.marca.com/futbol/real-madrid/2026/12/19/madrid-podria-jugar-partido-copa-europa-campo-sant-andreu.html" target="_blank" rel="noopener">El Madrid podría jugar el partido de Copa con el Europa en el campo del Sant Andreu</a>
+          <p class="resumen">Las presiones del club blanco podría acabar en un cambio de escenario Leer</p>
+          <div class="meta">
+            <span class="hora">ayer 18:02</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.marca.com/futbol/real-madrid/2026/12/19/madrid-podria-jugar-partido-copa-europa-campo-sant-andreu.html" target="_blank" rel="noopener" title="El Madrid podría jugar el partido de Copa con el Europa en el campo del Sant Andreu">Marca</a><a class="fuente" href="https://as.com/futbol/videos/la-respuesta-de-mourinho-sobre-jugar-en-el-campo-del-europa-mucho-honor-f202612-v/" target="_blank" rel="noopener" title="Cuantísimo honor: la respuesta de Mourinho sobre jugar en el campo del Europa">AS</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://as.com/futbol/videos/la-respuesta-de-casado-sobre-mbappe-bellingham-y-vinicius-que-el-madridismo-no-entiende-f202612-v/" target="_blank" rel="noopener">La respuesta de Casadó sobre Mbappé, Bellingham y Vinicius que el madridismo no entiende</a>
+          <p class="resumen">El centrocampista, ex del Barça, respondió esto sobre si se iría a cenar con estos jugadores del club blanco. Presten atención a la respuesta.</p>
+          <div class="meta">
+            <span class="hora">ayer 16:54</span>
+            
+            <a class="fuente" href="https://as.com/futbol/videos/la-respuesta-de-casado-sobre-mbappe-bellingham-y-vinicius-que-el-madridismo-no-entiende-f202612-v/" target="_blank" rel="noopener" title="La respuesta de Casadó sobre Mbappé, Bellingham y Vinicius que el madridismo no entiende">AS</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://as.com/futbol/primera/mbappe-a-por-otro-broche-de-navidad-f202612-n/" target="_blank" rel="noopener">Mbappé, a por otro broche de Navidad</a>
+          <p class="resumen">El astro francés, que hace un año igualaba un récord de Cristiano, busca en Riazor mantener su pleno de haber marcado a todos los rivales en Liga.</p>
+          <div class="meta">
+            <span class="hora">00:47</span>
+            
+            <a class="fuente" href="https://as.com/futbol/primera/mbappe-a-por-otro-broche-de-navidad-f202612-n/" target="_blank" rel="noopener" title="Mbappé, a por otro broche de Navidad">AS</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://as.com/futbol/alineacion-posible-del-real-madrid-contra-el-deportivo-f202612-n/" target="_blank" rel="noopener">Alineación posible del Real Madrid contra el Deportivo</a>
+          <p class="resumen">Rüdiger ocupará el lugar del lesionado Huijsen y Mou planea repetir con la dupla Camavinga-Tchouameni en el doble pivote. Mbappé, Bellingham, Diomande y Güler, de vuelta tras Ávila. Vinicius apunta al banquillo.</p>
+          <div class="meta">
+            <span class="hora">00:12</span>
+            
+            <a class="fuente" href="https://as.com/futbol/alineacion-posible-del-real-madrid-contra-el-deportivo-f202612-n/" target="_blank" rel="noopener" title="Alineación posible del Real Madrid contra el Deportivo">AS</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://as.com/futbol/feliz-copa-de-navidad-del-madrid-f202612-n/" target="_blank" rel="noopener">Feliz Copa de Navidad del Madrid</a>
+          <p class="resumen">Un solitario tanto de Caruso da a las blancas el pase a cuartos de final del trofeo del KO. Janet mantuvo con vida al Argual hasta el final.</p>
+          <div class="meta">
+            <span class="hora">ayer 20:56</span>
+            
+            <a class="fuente" href="https://as.com/futbol/feliz-copa-de-navidad-del-madrid-f202612-n/" target="_blank" rel="noopener" title="Feliz Copa de Navidad del Madrid">AS</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264868/mbappe-aubameyang-decada-toda-velocidad.html" target="_blank" rel="noopener">Mbappé y Aubameyang, una década a toda velocidad</a>
+          <p class="resumen">a velocidad y el gol, dos de las señas de identidad de Kylian Mbappé y Pierre-Emerick Aubameyang , volverán a reunir este domingo en Riazor a dos delanteros de generaciones diferentes que, casi una década después de su…</p>
+          <div class="meta">
+            <span class="hora">ayer 15:30</span>
+            
+            <a class="fuente" href="https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264868/mbappe-aubameyang-decada-toda-velocidad.html" target="_blank" rel="noopener" title="Mbappé y Aubameyang, una década a toda velocidad">Mundo Deportivo</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264923/convocatoria-real-madrid-viajar-riazor.html" target="_blank" rel="noopener">Esta es la convocatoria del Real Madrid para viajar a Riazor</a>
+          <p class="resumen">Después de nueve años sin hacerlo, el Real Madrid jugará este domingo un partido de Liga en Riazor, el estadio del Deportivo de la Coruña y, para conseguir los tres puntos, Mourinho ha desvelado una convocatoria en la…</p>
+          <div class="meta">
+            <span class="hora">ayer 13:47</span>
+            
+            <a class="fuente" href="https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264923/convocatoria-real-madrid-viajar-riazor.html" target="_blank" rel="noopener" title="Esta es la convocatoria del Real Madrid para viajar a Riazor">Mundo Deportivo</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.marca.com/futbol/real-madrid/2026/12/19/alineaciones-probables-deportivo-real-madrid-jornada-17-liga-ea-sports.html" target="_blank" rel="noopener">Alineaciones probables del Deportivo-Real Madrid de la jornada 17 de la Liga EA Sports</a>
+          <p class="resumen">Los planes de Antonio Hidalgo y José Mourinho Leer</p>
+          <div class="meta">
+            <span class="hora">ayer 13:22</span>
+            
+            <a class="fuente" href="https://www.marca.com/futbol/real-madrid/2026/12/19/alineaciones-probables-deportivo-real-madrid-jornada-17-liga-ea-sports.html" target="_blank" rel="noopener" title="Alineaciones probables del Deportivo-Real Madrid de la jornada 17 de la Liga EA Sports">Marca</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://as.com/opinion/mourinho-impone-su-criterio-f202612-n/" target="_blank" rel="noopener">Mourinho impone su criterio</a>
+          <p class="resumen">Mourinho sabe que está ante una temporada muy complicada. ¿Por qué va a renunciar a tener a Endrick durante el curso?</p>
+          <div class="meta">
+            <span class="hora">01:22</span>
+            
+            <a class="fuente" href="https://as.com/opinion/mourinho-impone-su-criterio-f202612-n/" target="_blank" rel="noopener" title="Mourinho impone su criterio">AS</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://as.com/opinion/endrick-no-podra-con-el-madrid-f202612-n/" target="_blank" rel="noopener">Endrick no podrá con el Madrid</a>
+          <p class="resumen">Este tipo de declaraciones como la que hizo al terminar el partido de Copa en Ávila le hacen mucho más daño de lo que piensa.</p>
+          <div class="meta">
+            <span class="hora">01:21</span>
+            
+            <a class="fuente" href="https://as.com/opinion/endrick-no-podra-con-el-madrid-f202612-n/" target="_blank" rel="noopener" title="Endrick no podrá con el Madrid">AS</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      <p class="aviso">Hoy no se ha podido leer: realmadrid.com.</p>
+    </section>
+  
+    <section class="bloque" id="importante">
+      <h2>📰 Lo más importante del día</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://www.europapress.es/cultura/cine-00128/noticia-bola-negra-alza-forque-mejor-largometraje-noche-consagra-bardem-ser-querido-20261219235133.html" target="_blank" rel="noopener">&#39;La Bola Negra&#39; se alza con el Forqué a Mejor Largometraje en una noche que consagra a Bardem y &#39;El Ser Querido&#39;</a>
+          <p class="resumen">&#39;Celeste&#39; y &#39;El Castillo&#39; triunfan en las categoría de serie en una gala que ha recordado a Manolo Solo, fallecido el pasado mes de julio</p>
+          <div class="meta">
+            <span class="hora">ayer 23:51</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.europapress.es/cultura/cine-00128/noticia-bola-negra-alza-forque-mejor-largometraje-noche-consagra-bardem-ser-querido-20261219235133.html" target="_blank" rel="noopener" title="&#39;La Bola Negra&#39; se alza con el Forqué a Mejor Largometraje en una noche que consagra a Bardem y &#39;El Ser Querido&#39;">Europa Press</a><a class="fuente" href="https://www.lavanguardia.com/cultura/cine/20261220/11713094/bola-negra-gana-forque-mejor-pelicula-querido-lleva-interpretaciones.html" target="_blank" rel="noopener" title="‘La bola negra’ gana el Forqué a mejor película y ‘El ser querido’ se lleva las interpretaciones">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.20minutos.es/internacional/eeuu-concluye-que-inteligencia-rusa-esta-detras-las-explosiones-una-fabrica-militar-serbia_7075754_0.html" target="_blank" rel="noopener">EEUU dice que Rusia está detrás de las explosiones en una fábrica de Serbia con 14 muertos y 1.700 heridos</a>
+          <p class="resumen">Según &#39;The New York Times&#39;, la responsable de las deflagraciones en la fábrica de explosivos es la GRU, el servicio de inteligencia militar ruso.</p>
+          <div class="meta">
+            <span class="hora">ayer 20:39</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.20minutos.es/internacional/eeuu-concluye-que-inteligencia-rusa-esta-detras-las-explosiones-una-fabrica-militar-serbia_7075754_0.html" target="_blank" rel="noopener" title="EEUU dice que Rusia está detrás de las explosiones en una fábrica de Serbia con 14 muertos y 1.700 heridos">20minutos</a><a class="fuente" href="https://www.lavanguardia.com/internacional/20261219/11712915/ee-uu-culpa-rusia-explosiones-fabrica-municiones-serbia-new-york-times.html" target="_blank" rel="noopener" title="EE.UU. culpa a Rusia de las explosiones en la fábrica de municiones serbia, según el ‘New York Times’">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.20minutos.es/cataluna/barcelona/herido-barcelona-caer-viento-parte-escenario-sagrada-familia_7075752_0.html" target="_blank" rel="noopener">Un herido en Barcelona al caer por el fuerte viento parte de un escenario en la Sagrada Familia</a>
+          <p class="resumen">Las fuertes rachas de viento han obligado a suspender el evento programado en la basílica en el marco de los actos programados para la Navidad.</p>
+          <div class="meta">
+            <span class="hora">ayer 20:29</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.20minutos.es/cataluna/barcelona/herido-barcelona-caer-viento-parte-escenario-sagrada-familia_7075752_0.html" target="_blank" rel="noopener" title="Un herido en Barcelona al caer por el fuerte viento parte de un escenario en la Sagrada Familia">20minutos</a><a class="fuente" href="https://www.lavanguardia.com/sucesos/20261219/11712922/herido-leve-barcelona-caer-viento-parte-escenario-sagrada-familia.html" target="_blank" rel="noopener" title="Un herido leve al caer por el viento parte de un escenario en la Sagrada Familia">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.20minutos.es/deportes/futbol/fiscalia-brasilena-denuncia-antony-por-supuestas-agresiones-abusos-psicologicos-su-expareja_7075707_0.html" target="_blank" rel="noopener">La Fiscalía brasileña denuncia a Antony por supuestas agresiones y abusos psicológicos a su ex</a>
+          <p class="resumen">La denuncia contra el jugador del Real Betis fue presentada por el Ministerio Público.</p>
+          <div class="meta">
+            <span class="hora">ayer 16:40</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.20minutos.es/deportes/futbol/fiscalia-brasilena-denuncia-antony-por-supuestas-agresiones-abusos-psicologicos-su-expareja_7075707_0.html" target="_blank" rel="noopener" title="La Fiscalía brasileña denuncia a Antony por supuestas agresiones y abusos psicológicos a su ex">20minutos</a><a class="fuente" href="https://www.lavanguardia.com/deportes/futbol/20261219/11712846/fiscalia-brasilena-denuncia-antony-agresiones-abusos-psicologicos-exnovia.html" target="_blank" rel="noopener" title="La Fiscalía brasileña denuncia a Antony por agresiones y abusos psicológicos a su exnovia">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.20minutos.es/canarias/llegan-hierro-dos-cayucos-con-296-inmigrantes-entre-ellos-31-menores_7075703_0.html" target="_blank" rel="noopener">Llegan a El Hierro dos cayucos con 296 inmigrantes, entre ellos 31 menores</a>
+          <p class="resumen">Las embarcaciones partieron de Gambia y Senegal y navegaron entre seis y ocho días. Los sanitarios atendieron a dos embarazadas y a otros dos migrantes con lesiones.</p>
+          <div class="meta">
+            <span class="hora">ayer 15:58</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.20minutos.es/canarias/llegan-hierro-dos-cayucos-con-296-inmigrantes-entre-ellos-31-menores_7075703_0.html" target="_blank" rel="noopener" title="Llegan a El Hierro dos cayucos con 296 inmigrantes, entre ellos 31 menores">20minutos</a><a class="fuente" href="https://www.lavanguardia.com/vida/20261219/11712837/llegan-hierro-dos-cayucos-295-migrantes-bordo.html" target="_blank" rel="noopener" title="Llegan a El Hierro dos cayucos con 296 migrantes, entre ellos 31 menores y dos embarazadas">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html" target="_blank" rel="noopener">Illa promete al nuevo Gobierno &#34;colaborar&#34; si respeta a Cataluña y &#34;firmeza&#34; si no lo hace</a>
+          <p class="resumen">El president de la Generalitat de Cataluña ha asegurado que defenderán &#34;las instituciones de autogobierno&#34; de acuerdo a los valores catalanes.</p>
+          <div class="meta">
+            <span class="hora">ayer 14:44</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html" target="_blank" rel="noopener" title="Illa promete al nuevo Gobierno &#34;colaborar&#34; si respeta a Cataluña y &#34;firmeza&#34; si no lo hace">20minutos</a><a class="fuente" href="https://www.lavanguardia.com/politica/20261219/11712812/illa-abre-colaborar-nuevo-gobierno-respeta-entiende-catalunya.html" target="_blank" rel="noopener" title="Illa se abre a colaborar con el nuevo Gobierno si “respeta y entiende” a Catalunya">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.20minutos.es/deportes/futbol/fiscalia-se-querella-contra-barca-hermano-messi-por-un-presunto-delito-fiscal-2-7-millones_7075680_0.html" target="_blank" rel="noopener">La Fiscalía se querella contra el Barça y el hermano de Leo Messi por un presunto delito fiscal de 2,7 millones de euros</a>
+          <p class="resumen">La querella va contra el club, Josep María Bartomeu y varios representantes de jugadores, entre ellos Rodrigo Messi.</p>
+          <div class="meta">
+            <span class="hora">ayer 13:55</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.20minutos.es/deportes/futbol/fiscalia-se-querella-contra-barca-hermano-messi-por-un-presunto-delito-fiscal-2-7-millones_7075680_0.html" target="_blank" rel="noopener" title="La Fiscalía se querella contra el Barça y el hermano de Leo Messi por un presunto delito fiscal de 2,7 millones de euros">20minutos</a><a class="fuente" href="https://www.lavanguardia.com/deportes/fc-barcelona/20261219/11712820/fiscalia-querella-barca-presunto-delito-fiscal-2-7-millones.html" target="_blank" rel="noopener" title="La Físcalia se querella contra el Barça por un presunto delito fiscal de 2,7 millones">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.europapress.es/nacional/noticia-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-lista-deseos-reforma-financiacion-pge-20261219111651.html" target="_blank" rel="noopener">Los presidentes autonómicos ya ponen deberes a Feijóo y conforman su &#39;lista de deseos&#39;: reforma de la financiación y PGE</a>
+          <p class="resumen">Los mandatarios autonómicos ya han ido desgranando sus peticiones al próximo Gobierno central que previsiblemente dirigirá el líder del PP, Alberto Núñez Feijóo, con una lista de deseos en la que destacan la reforma de…</p>
+          <div class="meta">
+            <span class="hora">ayer 11:16</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.europapress.es/nacional/noticia-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-lista-deseos-reforma-financiacion-pge-20261219111651.html" target="_blank" rel="noopener" title="Los presidentes autonómicos ya ponen deberes a Feijóo y conforman su &#39;lista de deseos&#39;: reforma de la financiación y PGE">Europa Press</a><a class="fuente" href="https://www.20minutos.es/nacional/los-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-su-lista-deseos-reforma-financiacion-pge_7075651_0.html" target="_blank" rel="noopener" title="Los presidentes autonómicos ya ponen deberes a Feijóo y conforman su &#39;lista de deseos&#39;: reforma de la financiación y PGE">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.20minutos.es/ofertas-descuentos/cenas-listas-5-minutos-sin-manchar-sartenes-ni-aplastar-pan-hazte-con-parrilla-electrica-cecotec_7075484_0.html" target="_blank" rel="noopener">Cenas listas en 5 minutos sin manchar sartenes ni aplastar el pan: hazte con la parrilla eléctrica de Cecotec</a>
+          <p class="resumen">Con esta parrilla eléctrica podrás preparar desde pinchitos a sandwiches, pasando por cualquier cosa que se te ocurra, y es baratísima.</p>
+          <div class="meta">
+            <span class="hora">06:00</span>
+            
+            <a class="fuente" href="https://www.20minutos.es/ofertas-descuentos/cenas-listas-5-minutos-sin-manchar-sartenes-ni-aplastar-pan-hazte-con-parrilla-electrica-cecotec_7075484_0.html" target="_blank" rel="noopener" title="Cenas listas en 5 minutos sin manchar sartenes ni aplastar el pan: hazte con la parrilla eléctrica de Cecotec">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.lavanguardia.com/gente/20261220/11713251/forque-actores-nominados-companeros-el-castillo-guitarricadelafuente.html" target="_blank" rel="noopener">La alfombra roja valora los mejores trabajos de los nominados en los Premios Forqué de cine</a>
+          <p class="resumen">Pedimos a actrices y actores que escojan cuál es el trabajo que más les ha gustado o sorprendido de sus compañeros nominados: junto con ‘La bola negra’, Guitarricadelafuente y ‘El castillo’ son los ganadores</p>
+          <div class="meta">
+            <span class="hora">00:57</span>
+            
+            <a class="fuente" href="https://www.lavanguardia.com/gente/20261220/11713251/forque-actores-nominados-companeros-el-castillo-guitarricadelafuente.html" target="_blank" rel="noopener" title="La alfombra roja valora los mejores trabajos de los nominados en los Premios Forqué de cine">La Vanguardia</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      <p class="aviso">Hoy no se ha podido leer: EFE, RTVE.</p>
+    </section>
+  
+  </main>
+
+  <footer>
+    <p>Se actualiza solo cada día a las 7:00 (hora de Madrid) con noticias de las últimas 24 horas leídas por RSS.
+    Cuando varios medios cuentan lo mismo, sale una sola vez con el enlace de cada uno.</p>
+    <p><a href="../archivo/">Días anteriores</a> · <a href="../">Hoy</a></p>
+    <details>
+      <summary>Estado de las fuentes</summary>
+      <ul class="estado">
+        
+        <li>20minutos (importante): 118</li>
+        
+        <li>ABC (politica): 25</li>
+        
+        <li>Anthropic (ia): 0</li>
+        
+        <li>Ars Technica (tecnologia): 2</li>
+        
+        <li>AS (realmadrid): 25</li>
+        
+        <li class="ko">EFE (importante): falló</li>
+        
+        <li>El Confidencial (politica): 10</li>
+        
+        <li>El Mundo (politica): 16</li>
+        
+        <li>El País (politica): 13</li>
+        
+        <li>elDiario.es (politica): 3</li>
+        
+        <li>Europa Press (importante): 10</li>
+        
+        <li>Genbeta (tecnologia): 11</li>
+        
+        <li>Genbeta (ia): 0</li>
+        
+        <li>Google AI (ia): 1</li>
+        
+        <li class="ko">Google News (español) (ia): falló</li>
+        
+        <li class="ko">Google News (inglés) (ia): falló</li>
+        
+        <li>Hipertextual (tecnologia): 10</li>
+        
+        <li>La Razón (politica): 15</li>
+        
+        <li>La Vanguardia (importante): 71</li>
+        
+        <li>Marca (realmadrid): 10</li>
+        
+        <li>Mundo Deportivo (realmadrid): 10</li>
+        
+        <li>OpenAI (ia): 3</li>
+        
+        <li class="ko">realmadrid.com (realmadrid): falló</li>
+        
+        <li>Relevo (realmadrid): 1</li>
+        
+        <li class="ko">RTVE (importante): falló</li>
+        
+        <li>TechCrunch (ia): 6</li>
+        
+        <li class="ko">The Decoder (ia): falló</li>
+        
+        <li>The Verge (ia): 6</li>
+        
+        <li>The Verge (tecnologia): 6</li>
+        
+        <li>Xataka (ia): 10</li>
+        
+        <li>Xataka (tecnologia): 24</li>
+        
+      </ul>
+    </details>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var r=document.documentElement, b=document.getElementById('tema');
+  function oscuro(){var t=r.getAttribute('data-tema');return t?t==='oscuro':matchMedia('(prefers-color-scheme: dark)').matches;}
+  function pinta(){b.textContent=oscuro()?'☀️':'🌙';}
+  pinta();
+  b.addEventListener('click',function(){
+    var nuevo=oscuro()?'claro':'oscuro';
+    r.setAttribute('data-tema',nuevo); localStorage.setItem('tema',nuevo); pinta();
+  });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',pinta);
+})();
+</script>
+</body>
+</html>
