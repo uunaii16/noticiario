@@ -159,7 +159,9 @@ def descargar(url: str, fixtures: Path | None) -> bytes:
     if fixtures:
         return (fixtures / nombre_fixture(url)).read_bytes()
     ultimo_error = None
-    for intento in range(3):
+    # Google News a veces da 503/429 a las máquinas de GitHub durante un rato:
+    # se reintenta varias veces esperando cada vez más (hasta ~2 minutos en total).
+    for intento in range(5):
         try:
             r = requests.get(
                 url,
@@ -174,7 +176,7 @@ def descargar(url: str, fixtures: Path | None) -> bytes:
             return r.content
         except Exception as e:  # noqa: BLE001
             ultimo_error = e
-            time.sleep(2 * (intento + 1))
+            time.sleep(5 * 2 ** intento)
     raise RuntimeError(str(ultimo_error))
 
 
