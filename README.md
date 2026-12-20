@@ -2,7 +2,7 @@
 
 Resumen diario de noticias en 5 bloques (IA, Tecnología, Política de España,
 Real Madrid y Lo más importante del día). Se regenera solo cada mañana a las
-7:00 (hora de Madrid) con GitHub Actions y se publica gratis en GitHub Pages.
+7:00 (hora de Madrid), con actualizaciones a las 14:00 y 20:00, y se publica gratis en GitHub Pages.
 
 ## Cómo funciona
 
