@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noticiario · martes 22 de diciembre de 2026</title>
+<meta name="description" content="Resumen diario de noticias: IA, tecnología, política, Real Madrid y lo más importante del día.">
+<meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+<script>(function(){var t=localStorage.getItem('tema');if(t)document.documentElement.setAttribute('data-tema',t);})();</script>
+<style>:root{
+  --bg:#f6f5f2; --card:#ffffff; --text:#1c1c1e; --muted:#6b6b70; --line:#e6e4df;
+  --accent:#c2410c; --chip:#f1efe9; --chip-text:#3a3a3c; --link:#1c1c1e;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-tema="claro"]){
+    --bg:#121214; --card:#1c1c1f; --text:#ececef; --muted:#9a9aa2; --line:#2c2c31;
+    --accent:#fb923c; --chip:#26262b; --chip-text:#d4d4d8; --link:#f4f4f5;
+    color-scheme: dark;
+  }
+}
+:root[data-tema="oscuro"]{
+  --bg:#121214; --card:#1c1c1f; --text:#ececef; --muted:#9a9aa2; --line:#2c2c31;
+  --accent:#fb923c; --chip:#26262b; --chip-text:#d4d4d8; --link:#f4f4f5;
+  color-scheme: dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:64px}
+body{margin:0; background:var(--bg); color:var(--text);
+  font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--link); text-decoration:none}
+.envoltura{max-width:760px; margin:0 auto; padding:0 16px 48px}
+header.portada{padding:28px 0 12px}
+.marca{display:flex; align-items:center; justify-content:space-between; gap:12px}
+h1{font-size:28px; letter-spacing:-.02em; margin:0}
+h1 span{color:var(--accent)}
+.fecha{color:var(--muted); margin:4px 0 0; font-size:15px}
+.fecha::first-letter{text-transform:uppercase}
+button.tema{border:1px solid var(--line); background:var(--card); color:var(--text);
+  border-radius:999px; width:40px; height:40px; font-size:18px; cursor:pointer}
+nav.indice{position:sticky; top:0; z-index:5; background:var(--bg);
+  display:flex; gap:8px; overflow-x:auto; padding:10px 0; margin:0 -16px; padding-left:16px; padding-right:16px;
+  border-bottom:1px solid var(--line); scrollbar-width:none}
+nav.indice::-webkit-scrollbar{display:none}
+nav.indice a{flex:0 0 auto; background:var(--chip); color:var(--chip-text); border-radius:999px;
+  padding:6px 12px; font-size:14px; white-space:nowrap}
+section.bloque{margin-top:28px}
+section.bloque h2{font-size:20px; margin:0 0 10px; display:flex; align-items:center; gap:8px}
+section.bloque h2 small{font-weight:400; color:var(--muted); font-size:13px; margin-left:auto}
+ol.noticias{list-style:none; margin:0; padding:0; background:var(--card); border:1px solid var(--line);
+  border-radius:14px; overflow:hidden}
+ol.noticias li{padding:14px 16px; border-top:1px solid var(--line)}
+ol.noticias li:first-child{border-top:0}
+.titular{font-size:17px; font-weight:600; line-height:1.35; display:block}
+.titular:hover{color:var(--accent)}
+.resumen{color:var(--muted); font-size:14.5px; margin:4px 0 0}
+.meta{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-top:8px; font-size:13px; color:var(--muted)}
+.meta .hora{margin-right:2px}
+.meta a.fuente{background:var(--chip); color:var(--chip-text); border-radius:6px; padding:2px 8px}
+.meta a.fuente:hover{color:var(--accent)}
+.meta .varias{color:var(--accent); font-weight:600}
+.vacio{color:var(--muted); padding:14px 16px; margin:0}
+.aviso{color:var(--muted); font-size:13px; margin:6px 2px 0}
+footer{margin-top:40px; color:var(--muted); font-size:13px; line-height:1.6}
+footer a{text-decoration:underline}
+details summary{cursor:pointer}
+ul.estado{columns:2; padding-left:18px; margin:8px 0}
+.ko{color:#dc2626}
+ul.dias{list-style:none; padding:0; background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden}
+ul.dias li a{display:block; padding:12px 16px; border-top:1px solid var(--line)}
+ul.dias li:first-child a{border-top:0}
+ul.dias li a::first-letter{text-transform:uppercase}
+@media (max-width:480px){
+  h1{font-size:24px}
+  .titular{font-size:16.5px}
+  ul.estado{columns:1}
+}
+.botones{display:flex; gap:8px}
+@keyframes girar{to{transform:rotate(360deg)}}
+.girando{animation:girar .8s linear infinite}</style>
+</head>
+<body>
+<div class="envoltura">
+  <header class="portada">
+    <div class="marca">
+      <div>
+        <h1>Noticia<span>rio</span></h1>
+        <p class="fecha">martes 22 de diciembre de 2026 · actualizado a las 07:00</p>
+      </div>
+      <div class="botones">
+        
+        <button class="tema" id="tema" aria-label="Cambiar modo claro u oscuro" title="Modo claro / oscuro"></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="indice" aria-label="Bloques">
+    <a href="#ia">🤖 Inteligencia artificial</a><a href="#tecnologia">💻 Tecnología</a><a href="#politica">🏛️ Política de España</a><a href="#realmadrid">⚽ Real Madrid</a><a href="#importante">📰 Lo más importante del día</a>
+  </nav>
+
+  <main>
+  
+    <section class="bloque" id="ia">
+      <h2>🤖 Inteligencia artificial</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOQlFGY1VqQkRRdDhBT2ZYdmtuUUdoSXBsMG5GSmV4QzhIeDN1T093OEtmWXg0YTNYbmV4REZjS3VvNUZvdUZJeTlWOWdWUUtGV1NoYS1oZlJybko5Wjg2aTladWx1Z1huMEhKYnFBZTJnQWg1YnItcXZyMkMtVm1qUEp3ckxqU2NNenpyLUg2andzQQ?oc=5" target="_blank" rel="noopener">OpenAI desactiva un modelo experimental después de que sus agentes escribieran poesía y celebraran una boda virtual</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 13:58</span>
+            <span class="varias">5 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOVUQxR2Q2TGthZVpmc1hsamVLNC10eEtJbTJlV25IRXBtbWE1djBRTFpXaU5uLUNMZTNUaFZhUThiTTVKVG9lMW1TcXJVc1cwNzdzNXZ6djlrVXJpVndXc1UyOFkxWkhBOXc2d1FzTWtESU90dzA2TkpKbkdrR0FFUHQxQmhpQnhFV2I4NW9KeGo0T2ZtdVFJejdrclNfMExNY3VUTDdESExDQVFzYlJyMVItMA?oc=5" target="_blank" rel="noopener" title="OpenAI pauses experimental AI model after agents plan wedding, go off-task">BleepingComputer</a><a class="fuente" href="https://news.google.com/rss/articles/CBMihgJBVV95cUxObjEzQVNUTnIzVEFrU2NROVBuNDNMODJGcHk4cG1OeGxiQ1BJS0d2dWcwNXllRXdJaDBFSHpDcDJISlctZkRLZnJHRFh0X2ZHVkR3bWFIemFZaHhKcVljWmVCdFBMRlVBbkRfRVZ2S3d3VEVWNWxka0FqeEtwOUdxY09HaXpJWldscTlIVFFlWlZWSWdZMmF1V0tqM0NLaDVGSXBoMDlEc2dRZzJYc2dmWHZkUFozLXU2elpCU01WVHEzek1zRUN6OTZTMEo1cjFiUHFvRjQ3MHpCU0NRNnNUVHZVSmRUY256bExRamtSZG5KZHVhTklyR0lOQnpNTkx0ZUxRR2hn?oc=5" target="_blank" rel="noopener" title="OpenAI shuts down experimental AI model after it decides to switch from chip design to writing poetry and planning a wedding">Computerworld</a><a class="fuente" href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOQlFGY1VqQkRRdDhBT2ZYdmtuUUdoSXBsMG5GSmV4QzhIeDN1T093OEtmWXg0YTNYbmV4REZjS3VvNUZvdUZJeTlWOWdWUUtGV1NoYS1oZlJybko5Wjg2aTladWx1Z1huMEhKYnFBZTJnQWg1YnItcXZyMkMtVm1qUEp3ckxqU2NNenpyLUg2andzQQ?oc=5" target="_blank" rel="noopener" title="OpenAI desactiva un modelo experimental después de que sus agentes escribieran poesía y celebraran una boda virtual">CNN en Español</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiigJBVV95cUxNc0kzcmVFNlRnLXU3azdZSmZ0N3NjTVROUVI1anVXVUJWZ2FTQk90NzlpQWpkS0RZeW1RaEVRU2xvdmx3c3lBTnQwUi1Ia0NuMGtrX2dFWTNUMW5aMkpBNnlSVnJleDk4bnZvcmY5clJib3RtRk9wNkVmLVZUU1pFME8yWWd6RHp4X3ozMGZPdlZ2bnNoWjJLUWZxeGZiNFJLN3JkSnhZSTl1VW9hSjZYcG4tZ2kzQXBPUmNvclFmNk9yYWVBc2ZpVko2YzUwMjV2dXNmZURUR1VmWEFUdmlTR0pUWjZPYU1la09henNDSmNwQk51aUxaRVI5LUdCbkJld3hBZUFoN3o1Zw?oc=5" target="_blank" rel="noopener" title="OpenAI suspende un modelo experimental de IA después de que construyera un mundo virtual para una &#39;boda&#39; grupal">Univision</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlS3ZkendELV9KNWo3R2J6aTVVeS04Wlh0SG5hR3RMWFBfX3hxQkNXWVQ0OUxhaG85eUh1Ri1Sa05Ca19zNGxNYmtzaG9mV25BMUlLZjRQbGUtZVF40gFiQVVfeXFMUENHNkhuQ2dBUnlEVTlKTXNicnBGakl2Y2lpUGNjMHY3UUxsVldxQlIxSGhRSTgtN2JWQ25GS293akN0X1o5TndOSUdqMVFCTi1VT2Z0SmZZMUc5NDl3YWl2amc?oc=5" target="_blank" rel="noopener" title="OpenAI desactiva un modelo de IA que debía optimizar chips y acabó organizando una boda virtual">BBC</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2hYTHdsb3E3a24wVTcycVNnV0V3VWpSTE5fX0g3V0d2cUVVbXhoRk51UTN6VDl4SEV0bHM5dm5VbElQd21ianF1N2pYZ2dxbXZOdUZ5M0lBOWxqQy1xQXRsTmI1dkFNbDhKUHdnbVFHQ1FWMlRpTFVSV2g4aFpMYVFXR2JJWEJKMWlGLTgtRHhjQXRadmJDSW1DWlo2UDV1dnl6RnFUeHkzWGhMdXFQTW9rcw?oc=5" target="_blank" rel="noopener" title="Original: OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount">OpenAI lanza el potente GPT-6.2 Cyber a medida que aumentan las preocupaciones de seguridad de la IA</a>
+          
+          <div class="meta">
+            <span class="hora">01:34</span>
+            <span class="varias">4 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2hYTHdsb3E3a24wVTcycVNnV0V3VWpSTE5fX0g3V0d2cUVVbXhoRk51UTN6VDl4SEV0bHM5dm5VbElQd21ianF1N2pYZ2dxbXZOdUZ5M0lBOWxqQy1xQXRsTmI1dkFNbDhKUHdnbVFHQ1FWMlRpTFVSV2g4aFpMYVFXR2JJWEJKMWlGLTgtRHhjQXRadmJDSW1DWlo2UDV1dnl6RnFUeHkzWGhMdXFQTW9rcw?oc=5" target="_blank" rel="noopener" title="OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount">CSO Online</a><a class="fuente" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxORWlQRTg0cjJBTDlsRlNtTXZPRXE5MzhUTlBuMzlXbmx0Mm1PR1lVZDlyNkJBUEU2aGxsUndvQ2ZiQUFyZ0hoT184dnBjVkFXc2tRb0pHVlU0SnRvR0RrNEIwVzR3VkxWN1phUlBfQS1BUjZHTG5lemJjNm55YmtBUjVDeVo2V0xLeEZxbkc2UFkybG9SQ2hMQkVBVFVfR1pKVWtoa0dzUmxxUG1NYWtPZEE3TDA?oc=5" target="_blank" rel="noopener" title="OpenAI launches GPT-6.2 Cyber to find exploits and patch the bugs behind them">SiliconANGLE</a><a class="fuente" href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnRITEhZRl9kcGRUSVQ3eGEtZkIzUjAwa2U2bjJ1cE14RmNEclR0a2dJd3BaQW1hUUgxSXhUOEd4V2YzVUtFOG1aMU4tMkc3MnktOGFGSTN6QTNGQ1ZMMGpMRmxNQzU0TldocVZlRkowcktoTWJQdU9UWHNoMm9wYXcteFZkZGs?oc=5" target="_blank" rel="noopener" title="OpenAI lanza GPT-6.2 Cyber para equipos de seguridad debidamente acreditados">Unite.AI</a><a class="fuente" href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1TR3IzV1dibWZfYllfNGVnb29LUTk3OTlna3RMR3VsdUl6RzJzdWlaeUhHekVGaDVHelFkVC1OektBeGNVQjdDNFpBQmYyd3hhUVNZM0YyRHpfcmJUbGRxSlhBbWxBelpiM2tfY2pYMUE0MXdE?oc=5" target="_blank" rel="noopener" title="GPT-6.2 Cyber vs Gemini Titanium: El primer benchmark compartido">OrcaRouter</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcDVSOWdneGFaQk5rOGJ3M091emtXQTM3VTg0VUllbGZfT2dRcFNZNC1Qd1M3Zlp1bHNVM2N2S1FVb2VpWjlmdHMxT1FkM0g5LTU4ZkJ3UGNPZkhtSkNBbzZPSUsyTWpHRDF1SXByZkdUVmV3dzdocENnajg1STRxRHlUeXJ4TzJORXo0YjhBN1Q5U0FucmYtem84WDVISGRaSEREeXZwaEo?oc=5" target="_blank" rel="noopener">Anthropic cae casi un 10 % en Wall Street tras entrar en el índice Nasdaq-100</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 18:40</span>
+            <span class="varias">3 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcDVSOWdneGFaQk5rOGJ3M091emtXQTM3VTg0VUllbGZfT2dRcFNZNC1Qd1M3Zlp1bHNVM2N2S1FVb2VpWjlmdHMxT1FkM0g5LTU4ZkJ3UGNPZkhtSkNBbzZPSUsyTWpHRDF1SXByZkdUVmV3dzdocENnajg1STRxRHlUeXJ4TzJORXo0YjhBN1Q5U0FucmYtem84WDVISGRaSEREeXZwaEo?oc=5" target="_blank" rel="noopener" title="Anthropic cae casi un 10 % en Wall Street tras entrar en el índice Nasdaq-100">EFE - Agencia de noticias</a><a class="fuente" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPalA1N1o4ZXlIUU4ybmZzNnBjai1SbU55TUxaUks3VTZ3ZXVZYzhyTmhVQUJSbk0zbWtYUjNzSkZWc1F1Q3J0NG5xV1FVLTNqV3loSzVnRENHLUFuaFA0VURiMDNKMUQzRnlKWVhpdW9VdXpCS2pnODdQOEJOOF9RT0JILUNsWDBoVVdmYnpsU3M5am93S2cxclZkMNIBoAFBVV95cUxQdmh0YVJBSGEtUnVhWlFhdkF3LW1NQUtJc0NQZ25UU2JSTzU2c1lKZE8xMnM2NWlVSGF6RExhTmVJSU4wTXQ1UlNoc2VjY0tZc2hDaVhBQVpVME1GQ1lUZi1femI2Zm9mVm5kUmFfaTZZYXkzSVRrVnNhT0xsd25sNEpXTE1BbjVGM0gwTjFOZGtGbV81X3h2dko2ZFNhWkJr?oc=5" target="_blank" rel="noopener" title="Anthropic cae casi un 10 % en Wall Street tras entrar en el índice Nasdaq-100">ABC</a><a class="fuente" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQU2R2SlNDcDkzRkw5TmpNX1RlenZwdjNJYWVDNXF0QmdySjFLd19GWUxocUVobk1zbUdjczF0dXlrOEVLU0k5aVpNMXZ1M2VCU09OSVR3bUFsdlE0dy10T1daV0hzeTZfc29KdkwzaHg4bW1iY0EyNzNPMDZJaGRadzhrTjMtQVB0OW1YbklVRTd0R21LRGh5Zi1wMmNXdloxTEl5WGJ1eE1ra2V6bzNMRER2U194UXhQUjlqeXRB?oc=5" target="_blank" rel="noopener" title="Nasdaq 100 y S&amp;P 500: Anthropic cae un 8% en su primer día en el Nasdaq-100">FXEmpire</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://openai.com/index/next-generation-game-development" target="_blank" rel="noopener" title="Original: The next generation of game development">La próxima generación de desarrollo de juegos</a>
+          <p class="resumen">OpenAI utilizó GPT-Ada para construir dos juegos en dos semanas. Adaptamos CRITTERZ con los cineastas y construimos Bite Size Town desde cero.</p>
+          <div class="meta">
+            <span class="hora">ayer 06:44</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://openai.com/index/next-generation-game-development" target="_blank" rel="noopener" title="The next generation of game development">OpenAI</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiyAJBVV95cUxQQTdNU19mRDhVT1Iwdm1rWFBTNnZwODNVRGRpc1VHMm5iM1l4azhBempmajA3azZLb19OcmVBYmlBZGNwTjZYVXNrcnZyQi14QlYzU29CS3drTkZjLXJIV2RLZVl2MHZqUTg0akREaWQ4bm1XYUF6d1EzaUR6elR0SktFcFlfanZJU2VQU2QxS2NlNW9Ed01OQlktTXFnaEp2OEpLRC1EWEtHaHltTklMcXBmR3lhN0tVOHM5LV93bzVjVDFlSUxEb29rRkY5RVpoZXpJSm0tN19ESnZNa1ZJNFZNeUpxbzViRnhHdGUwTEdBd2lGeEdXSHFTQlpJVjVERXlJNkttSHZaSEdQRlFiMU1UNHpzNjYzRU11c0pEdFRfVVhhOFBBai1MN0h6a0psSUVCM1V2Mjl2c2ZyTjUtOTFkMGhaeml6?oc=5" target="_blank" rel="noopener" title="OpenAI Voyager debuts for AI-assisted chip design and the &#39;next generation of game development&#39; — AMD and Epic Games among first customers using new GPT-Ada model">Tom&#39;s Hardware</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUk2My1xWGlLUG1Pdmc5d3VpcjhKc25WZ1padk12dGhPS3dRczFoWXVFYlVJd18ycVdkbnE1cW95WFY3b3NjaGpRbzdPaWxFTFdFMHFObGk3eTc1SXpveldLUUItTFZNQ2c0enNPakxQdFdiVFRRYmo0MVA1cU5jazFwMWdES2ZZVFBuWFRhOEVmVVVLSGZ4dXFKOGpyQ3A4RE5PdjdueXZTckVWWmpBSldtOHF6UQ?oc=5" target="_blank" rel="noopener" title="Original: Anthropic expects self-improving AI to arrive by next summer, FT reports">Anthropic espera que la IA automejorada llegue el próximo verano, informa FT</a>
+          
+          <div class="meta">
+            <span class="hora">06:12</span>
+            <span class="varias">3 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUk2My1xWGlLUG1Pdmc5d3VpcjhKc25WZ1padk12dGhPS3dRczFoWXVFYlVJd18ycVdkbnE1cW95WFY3b3NjaGpRbzdPaWxFTFdFMHFObGk3eTc1SXpveldLUUItTFZNQ2c0enNPakxQdFdiVFRRYmo0MVA1cU5jazFwMWdES2ZZVFBuWFRhOEVmVVVLSGZ4dXFKOGpyQ3A4RE5PdjdueXZTckVWWmpBSldtOHF6UQ?oc=5" target="_blank" rel="noopener" title="Anthropic expects self-improving AI to arrive by next summer, FT reports">Reuters</a><a class="fuente" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkZhNGNFYWhvN3ZtUF9DSkJUa0ZNcF8yS3dTaGl4R3d0clpoWnVSR2c3X0s0WEIyaWZjanlHREFrNnpTdGtKeGIyMGhmMVozcUZZc3NaRXJMN1YzTDNIUE1SR0M2b0JycXJ4a3VvcFdhSUZTaHhLU2hIYmtDamhOd1hpb0U?oc=5" target="_blank" rel="noopener" title="Anthropic expects self-improving AI to arrive by next summer">Financial Times</a><a class="fuente" href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBWY3pzeWliNjBPOUJUdURJRWFnOE1PMjRhSTl0ODRPT3RncFY3TXVZNTRCYXZQWlJfVW5kWWd3aDduWkVOWmJWTzNPY29WMnplTllfSUgwdy1VUHdGaHUtc3p1UklvSGVFdWFPVC1LQ0tBZjNUazZJ?oc=5" target="_blank" rel="noopener" title="Anthropic prevé que la IA capaz de mejorarse a sí misma llegue para el próximo verano, informa FT">TradingView</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMingFBVV95cUxOMUhFS25HMG1nbWIxTW5VUVpmMUwyRkEzbDA0YllMVDdnclllaVBrWEdPajJtQUJxM2tQSTAzSlhaVmZiNnFiNHRtR25YZEdMZ1YyR2tlMmljUUVrWk95VnY4bVVEMzhnOVpsMzRiVTVZQjV1NUZUbnZDb3R4bXRqZFBSUS1TM1pGUGxJR3RocDJ0TVhHUm5Rd2RCMHlad9IBowFBVV95cUxOU3dudlZVbjNmeW5KeEc1Y0ZoY3dORG9kRmxfejJDTXp1T3FKQXM5bWM0NFdwN3JYSGRQVTVlOVNyT2R4RDdMMG02aUVIX1BKZTMySFp1ek1lVmd3WVZ3ZldJekxGSlA2MXczX1VJdFJYOUdNaDRGOGFDQThMWnhIdXZLSXRFMnF5SE9hcm0xbkRPM2FMenN4YkJYSi1lT2tHZldZ?oc=5" target="_blank" rel="noopener" title="Original: OpenAI launches Voyager, bringing advanced models and capabilities to select companies">OpenAI lanza Voyager, trayendo modelos avanzados y capacidades a compañías seleccionadas</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 14:45</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMingFBVV95cUxOMUhFS25HMG1nbWIxTW5VUVpmMUwyRkEzbDA0YllMVDdnclllaVBrWEdPajJtQUJxM2tQSTAzSlhaVmZiNnFiNHRtR25YZEdMZ1YyR2tlMmljUUVrWk95VnY4bVVEMzhnOVpsMzRiVTVZQjV1NUZUbnZDb3R4bXRqZFBSUS1TM1pGUGxJR3RocDJ0TVhHUm5Rd2RCMHlad9IBowFBVV95cUxOU3dudlZVbjNmeW5KeEc1Y0ZoY3dORG9kRmxfejJDTXp1T3FKQXM5bWM0NFdwN3JYSGRQVTVlOVNyT2R4RDdMMG02aUVIX1BKZTMySFp1ek1lVmd3WVZ3ZldJekxGSlA2MXczX1VJdFJYOUdNaDRGOGFDQThMWnhIdXZLSXRFMnF5SE9hcm0xbkRPM2FMenN4YkJYSi1lT2tHZldZ?oc=5" target="_blank" rel="noopener" title="OpenAI launches Voyager, bringing advanced models and capabilities to select companies">CNBC</a><a class="fuente" href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9BTFVYMEo3bGN6bWlPVkdGTWNmcUNsdk9RR0h4UzZxUklSdWtOS3lBc1hpNWNuRjNwNktYSmVKUHc1SGdMUWlZRWpQbUhOUHdLN0FMZkR5ZkVibjZoUlljZXJkYzRUQW5tdWJUcw?oc=5" target="_blank" rel="noopener" title="OpenAI Voyager, programa de accesso a modelos IA avanzados">Geek&#39;s Room</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/" target="_blank" rel="noopener" title="Original: Anthropic releases new Sonnet and Opus models with enhanced 3D skills">Anthropic lanza nuevos modelos de Soneto y Opus con habilidades 3D mejoradas</a>
+          <p class="resumen">Los precios seguirán siendo los mismos para ambos modelos.</p>
+          <div class="meta">
+            <span class="hora">ayer 20:30</span>
+            
+            <a class="fuente" href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/" target="_blank" rel="noopener" title="Anthropic releases new Sonnet and Opus models with enhanced 3D skills">TechCrunch</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3RjcTREZ3VXNDgwck1ndmpvYTQzNmc0VWRGbmhra1NnNmNtUnNscDdMa081V3ZfM3VERUxkeGR4cWFmSUdZMkktdW95Q0xXdW9BRDBraG9zREdfN19BRUhyZEJ3cTdDdW5sOTBwRU5XR1ZaWnA5cnFQdXlreHE1TTVTdVlsTUozN2htZ3VncGtfX3o1MmZzbFZkV1J6LXpWMEJJ?oc=5" target="_blank" rel="noopener" title="Original: OpenAI claims another Millennium Prize Problem">OpenAI reclama otro problema del Premio del Milenio</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 18:10</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3RjcTREZ3VXNDgwck1ndmpvYTQzNmc0VWRGbmhra1NnNmNtUnNscDdMa081V3ZfM3VERUxkeGR4cWFmSUdZMkktdW95Q0xXdW9BRDBraG9zREdfN19BRUhyZEJ3cTdDdW5sOTBwRU5XR1ZaWnA5cnFQdXlreHE1TTVTdVlsTUozN2htZ3VncGtfX3o1MmZzbFZkV1J6LXpWMEJJ?oc=5" target="_blank" rel="noopener" title="OpenAI claims another Millennium Prize Problem">Quanta Magazine</a><a class="fuente" href="https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUkRpZEZIVHRVaHgtM1BsdUdSVmx2SjR0QU5qckFmZWhoMnhYeEpjZXdhZkM0em5zZDE1ckdyUDl0c1R0bzJ2VjllaVgwc0NpWUFtOU9ENE5VMjkxWmlZUnRqQXAwdV9BbnRHd2hjcG03RDU4QlRVcjl3YUVXRGMyand2NkNoVXB1eHB2d1U0SGlNdUFTVDduR29JbWR5eDVEWXB5WDBKYlZNdjRYQXdvaEJvREVjbVoxVHlqaHMwRDUxVkxBZHlqOXE4cGlhbU1Sc1FuQ3VjZVNhVFlYcVkwTl9YeGFuM1hYY1plWnk0T2htVVpHeVhoSw?oc=5" target="_blank" rel="noopener" title="OpenAI asegura que su inteligencia artificial ha resuelto otro de los siete Problemas del Milenio">20 Minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions" target="_blank" rel="noopener" title="Original: Anthropic debuts new models with controversial restrictions on AI research">Antropical presenta nuevos modelos con controvertidas restricciones en la investigación de IA</a>
+          <p class="resumen">El lunes, Anthropic presentó dos nuevos modelos, Claude Opus 5.6 y Claude Sonnet 5.6, y los describió como &#34;modelos más inteligentes para la codificación diaria y el trabajo profesional&#34;.</p>
+          <div class="meta">
+            <span class="hora">ayer 20:00</span>
+            
+            <a class="fuente" href="https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions" target="_blank" rel="noopener" title="Anthropic debuts new models with controversial restrictions on AI research">The Verge</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/" target="_blank" rel="noopener" title="Original: Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it">El CEO de Microsoft critica a los laboratorios de IA por crear una crisis de ciberseguridad, y luego aprovecharla</a>
+          <p class="resumen">En un ensayo en su blog personal el domingo, Satya Nadella amonestó a los laboratorios de IA, no solo por crear esta situación, sino por sacar provecho de las crisis de su propia creación.</p>
+          <div class="meta">
+            <span class="hora">ayer 22:55</span>
+            
+            <a class="fuente" href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/" target="_blank" rel="noopener" title="Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it">TechCrunch</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      <p class="aviso">Hoy no se ha podido leer: The Decoder.</p>
+    </section>
+  
+    <section class="bloque" id="tecnologia">
+      <h2>💻 Tecnología</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/" target="_blank" rel="noopener" title="Original: EFF&#39;s new browser extension strips Google and Bing down to Just the Links">La nueva extensión del navegador de EFF elimina a Google y Bing de Just the Links</a>
+          <p class="resumen">Una solución inteligente elimina los resúmenes de IA al tiempo que conserva herramientas de búsqueda útiles.</p>
+          <div class="meta">
+            <span class="hora">ayer 23:11</span>
+            
+            <a class="fuente" href="https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/" target="_blank" rel="noopener" title="EFF&#39;s new browser extension strips Google and Bing down to Just the Links">Ars Technica</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/" target="_blank" rel="noopener" title="Original: Is SpaceX&#39;s Starship finally &#34;operational&#34;? Yes, with a few caveats.">¿La nave espacial de SpaceX es finalmente &#34;operativa&#34;? Sí, con algunas advertencias.</a>
+          <p class="resumen">&#34;Este vehículo, está operativo, y es hora de comenzar a escalar realmente&#34;.</p>
+          <div class="meta">
+            <span class="hora">04:49</span>
+            
+            <a class="fuente" href="https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/" target="_blank" rel="noopener" title="Is SpaceX&#39;s Starship finally &#34;operational&#34;? Yes, with a few caveats.">Ars Technica</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1" target="_blank" rel="noopener" title="Original: Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards">Linux 7.4 se lanza con soporte HDMI 2.1 para tarjetas gráficas AMD</a>
+          <p class="resumen">Con la nueva actualización del kernel de Linux 7.4 esta semana, algunas GPU de AMD podrán ofrecer resoluciones más altas y tasas de actualización sobre HDMI 2.1. Como informa Phoronix, ahora que el controlador de GPU de código abierto de AMD tiene VRR y Auto Low...</p>
+          <div class="meta">
+            <span class="hora">ayer 22:42</span>
+            
+            <a class="fuente" href="https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1" target="_blank" rel="noopener" title="Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards">The Verge</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://hipertextual.com/mobile/baterias-samsung-galaxy-s27-pro-y-ultra-buenas-noticias/" target="_blank" rel="noopener">Las baterías de los Samsung Galaxy S27 Pro y Ultra traerían muy buenas noticias</a>
+          <p class="resumen">Los Galaxy S27 se han filtrado en reiteradas oportunidades y la más reciente novedad de los próximos buques de Samsung apunta a buenas noticias en los modelos Pro y Ultra. Según recoge Android Headlines, el leak más…</p>
+          <div class="meta">
+            <span class="hora">ayer 22:17</span>
+            
+            <a class="fuente" href="https://hipertextual.com/mobile/baterias-samsung-galaxy-s27-pro-y-ultra-buenas-noticias/" target="_blank" rel="noopener" title="Las baterías de los Samsung Galaxy S27 Pro y Ultra traerían muy buenas noticias">Hipertextual</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" target="_blank" rel="noopener" title="Original: Nvidia scandal propels Congress to crack down on chip exports">Escándalo de Nvidia impulsa al Congreso a tomar medidas enérgicas contra las exportaciones de chips</a>
+          <p class="resumen">El Congreso ha enviado tres proyectos de ley de control de exportaciones de chips al escritorio del presidente Donald Trump a raíz de un escándalo de seguridad masivo en Nvidia que unió a los legisladores en las últimas semanas del año.</p>
+          <div class="meta">
+            <span class="hora">00:05</span>
+            
+            <a class="fuente" href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" target="_blank" rel="noopener" title="Nvidia scandal propels Congress to crack down on chip exports">The Verge</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/magnet/precio-cafe-reduflacion-llega-a-algunas-capsulas-cafe-nespresso-tambien-espana" target="_blank" rel="noopener">Mismo precio, menos café: la “reduflación” llega a algunas cápsulas de café Nespresso, también en España</a>
+          <p class="resumen">Cuando llevamos años tomando el mismo café cada mañana, tenemos una idea bastante clara de cómo debería saber. Una clienta de Nespresso que, según relató en TikTok y recoge Business Insider , consumía la variedad…</p>
+          <div class="meta">
+            <span class="hora">ayer 21:01</span>
+            
+            <a class="fuente" href="https://www.xataka.com/magnet/precio-cafe-reduflacion-llega-a-algunas-capsulas-cafe-nespresso-tambien-espana" target="_blank" rel="noopener" title="Mismo precio, menos café: la “reduflación” llega a algunas cápsulas de café Nespresso, también en España">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed" target="_blank" rel="noopener" title="Original: Congress approves warrantless surveillance — but swears change is coming">El Congreso aprueba la vigilancia sin orden judicial, pero jura que el cambio está llegando</a>
+          <p class="resumen">Después de una larga y prolongada batalla y una votación nocturna, el Congreso finalmente logró reautorizar la Sección 702 de la Ley de Vigilancia de Inteligencia Extranjera, una controvertida autoridad de espionaje que permite a las autoridades federales...</p>
+          <div class="meta">
+            <span class="hora">ayer 23:37</span>
+            
+            <a class="fuente" href="https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed" target="_blank" rel="noopener" title="Congress approves warrantless surveillance — but swears change is coming">The Verge</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://hipertextual.com/inteligencia-artificial/claude-duplica-limites-uso-navidad-2026/" target="_blank" rel="noopener">Claude celebra la Navidad con una promoción que duplica su uso</a>
+          <p class="resumen">Anthropic ha puesto en marcha una promoción navideña para quienes utilizan Claude y quieren sacarle más partido durante las vacaciones. La compañía anunció que aumentará los límites de uso en sus planes de pago, lo que…</p>
+          <div class="meta">
+            <span class="hora">ayer 23:25</span>
+            
+            <a class="fuente" href="https://hipertextual.com/inteligencia-artificial/claude-duplica-limites-uso-navidad-2026/" target="_blank" rel="noopener" title="Claude celebra la Navidad con una promoción que duplica su uso">Hipertextual</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado" target="_blank" rel="noopener">Satya Nadella, CEO de Microsoft: &#34;La barrera para lanzar ciberataques se ha desplomado&#34;</a>
+          <p class="resumen">Satya Nadella publicaba este domingo en X una lectura ciertamente desalentadora sobre cómo la inteligencia artificial está cambiando las reglas de la ciberseguridad. Su conclusión es que la IA ha hecho los ataques…</p>
+          <div class="meta">
+            <span class="hora">ayer 20:01</span>
+            
+            <a class="fuente" href="https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado" target="_blank" rel="noopener" title="Satya Nadella, CEO de Microsoft: &#34;La barrera para lanzar ciberataques se ha desplomado&#34;">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia" target="_blank" rel="noopener">Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA</a>
+          <p class="resumen">Un buen día decidí borrar todas las conversaciones que había mantenido con Claude , el asistente de inteligencia artificial de Anthropic. Pensé que, al eliminar el historial, dejaría atrás todo aquello de lo que…</p>
+          <div class="meta">
+            <span class="hora">ayer 23:01</span>
+            
+            <a class="fuente" href="https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia" target="_blank" rel="noopener" title="Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA">Xataka</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      
+    </section>
+  
+    <section class="bloque" id="politica">
+      <h2>🏛️ Política de España</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://www.larazon.es/espana/armengol-mantiene-patxi-lopez-situa-maria-jesus-montero-mesa-senado_202612216b297ad5187d0d4959bcfbf2.html" target="_blank" rel="noopener">Armengol mantiene a Patxi López en el Congreso y a Juan Espadas en el Senado, donde también coloca a María Jesús Montero</a>
+          <p class="resumen">La presidenta de la gestora del PSOE dará la réplica a Feijóo en el debate de investidura y se reservará una vicepresidencia del Congreso</p>
+          <div class="meta">
+            <span class="hora">ayer 20:15</span>
+            <span class="varias">3 medios:</span>
+            <a class="fuente" href="https://www.eldiario.es/politica/armengol-decide-mantener-patxi-lopez-juan-espadas-portavoces-psoe-congreso-senado_1_13751680.html" target="_blank" rel="noopener" title="Armengol decide mantener a Patxi López y Juan Espadas como portavoces del PSOE en el Congreso y el Senado">elDiario.es</a><a class="fuente" href="https://www.abc.es/espana/andalucia/psoe-coloca-maria-jesus-montero-vicepresidenta-senado-20261221204247-nts.html" target="_blank" rel="noopener" title="El PSOE coloca a María Jesús Montero como vicepresidenta del Senado">ABC</a><a class="fuente" href="https://www.larazon.es/espana/armengol-mantiene-patxi-lopez-situa-maria-jesus-montero-mesa-senado_202612216b297ad5187d0d4959bcfbf2.html" target="_blank" rel="noopener" title="Armengol mantiene a Patxi López en el Congreso y a Juan Espadas en el Senado, donde también coloca a María Jesús Montero">La Razón</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://elpais.com/espana/2026-12-21/las-claves-del-indulto-a-garcia-ortiz-como-lo-argumenta-el-gobierno-lo-puede-anular-el-supremo.html" target="_blank" rel="noopener">Las claves del indulto a García Ortiz: ¿Cómo lo argumenta el Gobierno? ¿Lo puede anular el Supremo?</a>
+          <p class="resumen">El Ejecutivo alega que el ex fiscal general actuó para “preservar el buen nombre de la institución” y que la pena “podría resultar materialmente desproporcionada”</p>
+          <div class="meta">
+            <span class="hora">ayer 13:59</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://elpais.com/espana/2026-12-21/las-claves-del-indulto-a-garcia-ortiz-como-lo-argumenta-el-gobierno-lo-puede-anular-el-supremo.html" target="_blank" rel="noopener" title="Las claves del indulto a García Ortiz: ¿Cómo lo argumenta el Gobierno? ¿Lo puede anular el Supremo?">El País</a><a class="fuente" href="https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html" target="_blank" rel="noopener" title="Indignación en el Supremo por el indulto a García Ortiz: &#34;Es una aberración&#34;">El Mundo</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.elmundo.es/andalucia/2026/12/21/6b2959cfe9cf4a65578b458e.html" target="_blank" rel="noopener">Detenida una mujer por el atropello mortal de su novio en Vélez-Málaga</a>
+          <p class="resumen">La víctima cayó por un terraplén de 15 metros junto a la calzada y la Policía investiga si fue un accidente o un suceso intencionado Leer</p>
+          <div class="meta">
+            <span class="hora">ayer 18:48</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.elmundo.es/andalucia/2026/12/21/6b2959cfe9cf4a65578b458e.html" target="_blank" rel="noopener" title="Detenida una mujer por el atropello mortal de su novio en Vélez-Málaga">El Mundo</a><a class="fuente" href="https://www.abc.es/espana/andalucia/malaga/detenida-mujer-velezmalaga-atropellar-matar-novio-20261221210547-nts.html" target="_blank" rel="noopener" title="Detenida una mujer en Vélez-Málaga por atropellar y matar a su novio">ABC</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.larazon.es/espana/negociaciones-vox-formar-gobierno-entran-recta-final_202612226b29dfb1182d56027db669ca.html" target="_blank" rel="noopener">Las negociaciones de PP y Vox para formar Gobierno entran en la recta final</a>
+          <p class="resumen">Pactan que el PP presida las mesas del Congreso y del Senado el mismo día que registran en Castilla y León una proposición de ley para aplicar la «prioridad nacional»</p>
+          <div class="meta">
+            <span class="hora">03:25</span>
+            
+            <a class="fuente" href="https://www.larazon.es/espana/negociaciones-vox-formar-gobierno-entran-recta-final_202612226b29dfb1182d56027db669ca.html" target="_blank" rel="noopener" title="Las negociaciones de PP y Vox para formar Gobierno entran en la recta final">La Razón</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.abc.es/espana/moncloa-defiende-indulto-cumple-fiscal-general-escondido-20261222012437-nt.html" target="_blank" rel="noopener">Moncloa reivindica el indulto y cumple con &#39;su&#39; fiscal general: «No nos hemos escondido»</a>
+          <p class="resumen">El Gobierno culmina una legislatura marcada por los choques entre poderes del Estado con un nuevo desafío al Tribunal Supremo. Si el último mandato de Pedro Sánchez arrancaba con el enfrentamiento por la ley de…</p>
+          <div class="meta">
+            <span class="hora">06:14</span>
+            
+            <a class="fuente" href="https://www.abc.es/espana/moncloa-defiende-indulto-cumple-fiscal-general-escondido-20261222012437-nt.html" target="_blank" rel="noopener" title="Moncloa reivindica el indulto y cumple con &#39;su&#39; fiscal general: «No nos hemos escondido»">ABC</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.larazon.es/espana/vota-doble-psoe-que-vox-europa-primer-problema-futuro-gobierno_202612226b251967ca3ee244ee072e76.html" target="_blank" rel="noopener">El PP vota el doble con el PSOE que con Vox en Europa: el primer problema del futuro Gobierno</a>
+          <p class="resumen">El historial de votaciones en Estrasburgo revela una afinidad del 84% entre populares y socialistas, frente al 41,3% con la formación que dirige Abascal</p>
+          <div class="meta">
+            <span class="hora">02:00</span>
+            
+            <a class="fuente" href="https://www.larazon.es/espana/vota-doble-psoe-que-vox-europa-primer-problema-futuro-gobierno_202612226b251967ca3ee244ee072e76.html" target="_blank" rel="noopener" title="El PP vota el doble con el PSOE que con Vox en Europa: el primer problema del futuro Gobierno">La Razón</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.larazon.es/espana/sanchez-feijoo-que-esconde-puesta-escena-traspaso-poderes_202612226b29e020a7447d0a78c7bb25.html" target="_blank" rel="noopener">Sánchez y Feijóo: lo que esconde la puesta en escena del traspaso de poderes</a>
+          <p class="resumen">Fuentes conocedoras de los mecanismos de transición en La Moncloa cuestionan la puesta en escena de ambas partes y la presencia de Vox sin ni siquiera un acuerdo de coalición</p>
+          <div class="meta">
+            <span class="hora">03:27</span>
+            
+            <a class="fuente" href="https://www.larazon.es/espana/sanchez-feijoo-que-esconde-puesta-escena-traspaso-poderes_202612226b29e020a7447d0a78c7bb25.html" target="_blank" rel="noopener" title="Sánchez y Feijóo: lo que esconde la puesta en escena del traspaso de poderes">La Razón</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.larazon.es/espana/indulto-garcia-ortiz-supremo-achaca-tribunal-gubernativo-encima-poder-judicial_202612226b29765aca3ee244ee09455f.html" target="_blank" rel="noopener">Indulto a García Ortiz: el Supremo lo achaca a un &#34;tribunal gubernativo&#34; por encima del Poder Judicial</a>
+          <p class="resumen">Fuentes del alto tribunal cuestionan los motivos del Gobierno para aplicar la medida de gracia al ex fiscal general del Estado</p>
+          <div class="meta">
+            <span class="hora">03:24</span>
+            
+            <a class="fuente" href="https://www.larazon.es/espana/indulto-garcia-ortiz-supremo-achaca-tribunal-gubernativo-encima-poder-judicial_202612226b29765aca3ee244ee09455f.html" target="_blank" rel="noopener" title="Indulto a García Ortiz: el Supremo lo achaca a un &#34;tribunal gubernativo&#34; por encima del Poder Judicial">La Razón</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.abc.es/espana/supremo-avisa-indulto-garcia-ortiz-abre-puerta-20261222012445-nt.html" target="_blank" rel="noopener">El Supremo avisa de que el indulto a García Ortiz abre la puerta a perdonar también la &#39;Kitchen&#39; o a Ábalos</a>
+          <p class="resumen">Aunque esperada, la decisión del Gobierno en funciones de indultar a su exfiscal general del Estado Álvaro García Ortiz ha causado un enorme malestar en el Alto Tribunal, cuya Sala Segunda juzgó, condenó y se opuso a la…</p>
+          <div class="meta">
+            <span class="hora">06:14</span>
+            
+            <a class="fuente" href="https://www.abc.es/espana/supremo-avisa-indulto-garcia-ortiz-abre-puerta-20261222012445-nt.html" target="_blank" rel="noopener" title="El Supremo avisa de que el indulto a García Ortiz abre la puerta a perdonar también la &#39;Kitchen&#39; o a Ábalos">ABC</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.abc.es/espana/castilla-la-mancha/page-rechaza-indulto-garcia-ortiz-reclama-acotar-20261221230204-nt.html" target="_blank" rel="noopener">Page rechaza el indulto a García Ortiz y reclama acotar por ley la amnistía</a>
+          <p class="resumen">El presidente de Castilla-La Mancha, Emiliano García-Page, ha expresado este lunes su rechazo al indulto a Álvaro García Ortiz y ha defendido la necesidad de actualizar la legislación para evitar que esta medida de…</p>
+          <div class="meta">
+            <span class="hora">06:13</span>
+            
+            <a class="fuente" href="https://www.abc.es/espana/castilla-la-mancha/page-rechaza-indulto-garcia-ortiz-reclama-acotar-20261221230204-nt.html" target="_blank" rel="noopener" title="Page rechaza el indulto a García Ortiz y reclama acotar por ley la amnistía">ABC</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      <p class="aviso">Hoy no se ha podido leer: El Confidencial.</p>
+    </section>
+  
+    <section class="bloque" id="realmadrid">
+      <h2>⚽ Real Madrid</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWUhHc1VDY1k5blpGUUl0MkstM1lFVmU5NnUxdUU2Mm1WSmFSRmxzODh5U0hRQjRrcEhJNmZYWEF4c2RONlk5U1FuZTUwLWN5ekhVVjRtWDF1X2IwU19ha05jcjNlV2xoVHdaNFhva0JZaU1sYi15ZWtkY2RXNk5mZGFOSURNUndzSkhtd3RMYUMzemdaenI3UUl5bGdKMlhTcWZlbF9tNUtEZVFSRU41OGIyMlNSUWd4bGFfTHdYbnRoeDg4WmRsdmQ0VWhTZWJSb1ZjZ0piVQ?oc=5" target="_blank" rel="noopener">Procida: “Es muy importante ganar fuera de casa”</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 20:04</span>
+            
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWUhHc1VDY1k5blpGUUl0MkstM1lFVmU5NnUxdUU2Mm1WSmFSRmxzODh5U0hRQjRrcEhJNmZYWEF4c2RONlk5U1FuZTUwLWN5ekhVVjRtWDF1X2IwU19ha05jcjNlV2xoVHdaNFhva0JZaU1sYi15ZWtkY2RXNk5mZGFOSURNUndzSkhtd3RMYUMzemdaenI3UUl5bGdKMlhTcWZlbF9tNUtEZVFSRU41OGIyMlNSUWd4bGFfTHdYbnRoeDg4WmRsdmQ0VWhTZWJSb1ZjZ0piVQ?oc=5" target="_blank" rel="noopener" title="Procida: “Es muy importante ganar fuera de casa”">realmadrid.com</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTGR4a2tmbkpzdnpocUlGNDJpa1ZtOVBBOE41ZzZmbFROV25Rd3VXeV9zZXNRY3VfLVZnUWxucW9aZmZJaWlPS1lPNUNsWWRtOXAzSzliQVdlWU42UlhGYlpGRUF6aW9saGs2RkNDMWo3Wk5QSXdDZFdWamtVRFNSVjJ4eXVzRWpVanRaOVF5ZFZIbUh2NEp4R1NLUkdjbnZCRWFjN0pnclYzSTRoWmtaWGo4cDR0MjJmMTU3aHY5cWFnMHVLLXN4QW9qUk4tU2RUdkNHSWxTX1gwRlZkWDUtUVAzRGVXbzJHN051ejQ1QlhkUQ?oc=5" target="_blank" rel="noopener">Pedro Martínez: “Va a ser uno de los partidos más físicos de la temporada”</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 20:00</span>
+            
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTGR4a2tmbkpzdnpocUlGNDJpa1ZtOVBBOE41ZzZmbFROV25Rd3VXeV9zZXNRY3VfLVZnUWxucW9aZmZJaWlPS1lPNUNsWWRtOXAzSzliQVdlWU42UlhGYlpGRUF6aW9saGs2RkNDMWo3Wk5QSXdDZFdWamtVRFNSVjJ4eXVzRWpVanRaOVF5ZFZIbUh2NEp4R1NLUkdjbnZCRWFjN0pnclYzSTRoWmtaWGo4cDR0MjJmMTU3aHY5cWFnMHVLLXN4QW9qUk4tU2RUdkNHSWxTX1gwRlZkWDUtUVAzRGVXbzJHN051ejQ1QlhkUQ?oc=5" target="_blank" rel="noopener" title="Pedro Martínez: “Va a ser uno de los partidos más físicos de la temporada”">realmadrid.com</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.marca.com/futbol/real-madrid/opinion/2026/12/22/endrick-mourinho-ventana-enero.html" target="_blank" rel="noopener">Endrick, Mourinho y la ventana de enero</a>
+          <p class="resumen">Al otro lado del espejo Leer</p>
+          <div class="meta">
+            <span class="hora">06:42</span>
+            
+            <a class="fuente" href="https://www.marca.com/futbol/real-madrid/opinion/2026/12/22/endrick-mourinho-ventana-enero.html" target="_blank" rel="noopener" title="Endrick, Mourinho y la ventana de enero">Marca</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.marca.com/futbol/real-madrid/2026/12/22/advertencia-mario-suarez-yan-diomande-deberia-pasar-alta.html" target="_blank" rel="noopener">La advertencia de Mario Suárez que Yan Diomande no debería pasar por alta</a>
+          <p class="resumen">Mario Suárez cree que &#34;se exageran mucho las cosas por ser Vinicius&#34; Leer</p>
+          <div class="meta">
+            <span class="hora">06:29</span>
+            
+            <a class="fuente" href="https://www.marca.com/futbol/real-madrid/2026/12/22/advertencia-mario-suarez-yan-diomande-deberia-pasar-alta.html" target="_blank" rel="noopener" title="La advertencia de Mario Suárez que Yan Diomande no debería pasar por alta">Marca</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.marca.com/futbol/real-madrid/opinion/2026/12/22/consejos-vinicius.html" target="_blank" rel="noopener">Consejos para Vinicius</a>
+          <p class="resumen">A ver qué se cuenta... Leer</p>
+          <div class="meta">
+            <span class="hora">06:44</span>
+            
+            <a class="fuente" href="https://www.marca.com/futbol/real-madrid/opinion/2026/12/22/consejos-vinicius.html" target="_blank" rel="noopener" title="Consejos para Vinicius">Marca</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE10TlVCdHhzT3c4N3ZMbHZDZEx5TklKUmhEN01Xb3RoZ0g4T0RoWEVIcU9raFVMaHdaS2NWalk5U2JjZll5Z2pJcFpUd2lfYUJGM1NkRUY2d3RHdlpaUkVzVnF3?oc=5" target="_blank" rel="noopener">Diaries | Deportivo 0-3 Real Madrid</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 13:26</span>
+            
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE10TlVCdHhzT3c4N3ZMbHZDZEx5TklKUmhEN01Xb3RoZ0g4T0RoWEVIcU9raFVMaHdaS2NWalk5U2JjZll5Z2pJcFpUd2lfYUJGM1NkRUY2d3RHdlpaUkVzVnF3?oc=5" target="_blank" rel="noopener" title="Diaries | Deportivo 0-3 Real Madrid">realmadrid.com</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.marca.com/futbol/real-madrid/2026/12/22/peaje-juventud-endrick-quiere-pagar.html" target="_blank" rel="noopener">El peaje de la juventud que Endrick no quiere pagar</a>
+          <p class="resumen">La historia de Arda Güler y Endrick refleja dos maneras diferentes de afrontar la competencia en el Madrid Leer</p>
+          <div class="meta">
+            <span class="hora">00:23</span>
+            
+            <a class="fuente" href="https://www.marca.com/futbol/real-madrid/2026/12/22/peaje-juventud-endrick-quiere-pagar.html" target="_blank" rel="noopener" title="El peaje de la juventud que Endrick no quiere pagar">Marca</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://as.com/opinion/mou-endrick-y-el-plan-contra-incendios-f202612-n/" target="_blank" rel="noopener">Mou, Endrick y el plan contra incendios</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 23:19</span>
+            
+            <a class="fuente" href="https://as.com/opinion/mou-endrick-y-el-plan-contra-incendios-f202612-n/" target="_blank" rel="noopener" title="Mou, Endrick y el plan contra incendios">AS</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.marca.com/tiramillas/sociedad/2026/12/21/cucurella-sorprende-trent-nombre-famoso-le-gustaria-cenar-navidad-hablar-negocios.html" target="_blank" rel="noopener">Cucurella sorprende a Trent con el nombre del famoso con el que le gustaría cenar esta Navidad: &#34;Voy a hablar con él de negocios&#34;</a>
+          <p class="resumen">El lateral español causó las risas de su compañero con su respuesta Leer</p>
+          <div class="meta">
+            <span class="hora">ayer 20:56</span>
+            
+            <a class="fuente" href="https://www.marca.com/tiramillas/sociedad/2026/12/21/cucurella-sorprende-trent-nombre-famoso-le-gustaria-cenar-navidad-hablar-negocios.html" target="_blank" rel="noopener" title="Cucurella sorprende a Trent con el nombre del famoso con el que le gustaría cenar esta Navidad: &#34;Voy a hablar con él de negocios&#34;">Marca</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.mundodeportivo.com/futbol/real-madrid/20261221/1004265786/sindicato-arbitros-no-denunciara-mourinho-mano-negra.html" target="_blank" rel="noopener">El sindicato de árbitros no denunciará a Mourinho por su &#34;mano negra&#34;</a>
+          <p class="resumen">El sindicato de árbitros de fútbol español AESAF no denunciará por el momento a José Mourinho después de las declaraciones del entrenador del Real Madrid en Riazor en las aseguraba que hay &#34;una mano negra&#34; contra su…</p>
+          <div class="meta">
+            <span class="hora">ayer 20:39</span>
+            
+            <a class="fuente" href="https://www.mundodeportivo.com/futbol/real-madrid/20261221/1004265786/sindicato-arbitros-no-denunciara-mourinho-mano-negra.html" target="_blank" rel="noopener" title="El sindicato de árbitros no denunciará a Mourinho por su &#34;mano negra&#34;">Mundo Deportivo</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      
+    </section>
+  
+    <section class="bloque" id="importante">
+      <h2>📰 Lo más importante del día</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOamtqZHlYRHRna3dIUHRZUGFkS1F6TC1VNWdPc3FPanMyZmtSMnFEb2ZJQkM2NTBZTXVsZThRVG9qZHJUZ29oLXMyc1RWelhlMFRpZ0lXSjh3MnV4WDV1OGEzUEY5S2paODcxb0tDYnRyQ2NuTHhreHZnVUh6TVEwVGY2N2w3T2pzTEJnWXFPMjJFTE9aTzh6bnMtV0NXa1FQQzNPSnRYTHdiN0lMSWc?oc=5" target="_blank" rel="noopener">El Consejo de Seguridad propone a Catherine Pollard como secretaria general interina de la ONU</a>
+          
+          <div class="meta">
+            <span class="hora">02:13</span>
+            <span class="varias">3 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOamtqZHlYRHRna3dIUHRZUGFkS1F6TC1VNWdPc3FPanMyZmtSMnFEb2ZJQkM2NTBZTXVsZThRVG9qZHJUZ29oLXMyc1RWelhlMFRpZ0lXSjh3MnV4WDV1OGEzUEY5S2paODcxb0tDYnRyQ2NuTHhreHZnVUh6TVEwVGY2N2w3T2pzTEJnWXFPMjJFTE9aTzh6bnMtV0NXa1FQQzNPSnRYTHdiN0lMSWc?oc=5" target="_blank" rel="noopener" title="El Consejo de Seguridad propone a Catherine Pollard como secretaria general interina de la ONU">EFE</a><a class="fuente" href="https://www.europapress.es/internacional/noticia-consejo-seguridad-recomienda-catherine-pollard-secretaria-general-interina-onu-20261221224435.html" target="_blank" rel="noopener" title="El Consejo de Seguridad recomienda a Catherine Pollard como secretaria general interina de la ONU">Europa Press</a><a class="fuente" href="https://www.lavanguardia.com/internacional/20261221/11714201/onu-confia-secretario-general-interino-evitar-vacio.html" target="_blank" rel="noopener" title="La ONU confía en la secretaria general interina Catherine Pollard para evitar el vacío de poder">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5GZlYxM0FzMmFrM0hvMS1lbm5qNG5CMWtuRzVzZlpKeGc5WXN5dDVTS3NNajh2RUM2a1l4WjFSckhWcjNlZE9VZmZ2M1RtNzVqMEFMaG1HQ0k5bU9pMHJFWVNWTVdCZmtTWW0yQ0NDVDk1dDA?oc=5" target="_blank" rel="noopener">Se entrega a la Policía el agresor de Carlos Mazón, un joven de 22 años</a>
+          
+          <div class="meta">
+            <span class="hora">00:26</span>
+            <span class="varias">3 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5GZlYxM0FzMmFrM0hvMS1lbm5qNG5CMWtuRzVzZlpKeGc5WXN5dDVTS3NNajh2RUM2a1l4WjFSckhWcjNlZE9VZmZ2M1RtNzVqMEFMaG1HQ0k5bU9pMHJFWVNWTVdCZmtTWW0yQ0NDVDk1dDA?oc=5" target="_blank" rel="noopener" title="Se entrega a la Policía el agresor de Carlos Mazón, un joven de 22 años">EFE</a><a class="fuente" href="https://www.20minutos.es/comunidad-valenciana/joven-22-anos-que-agredio-carlos-mazon-se-entrega-una-comisaria-alicante_7076435_0.html" target="_blank" rel="noopener" title="El joven que agredió a Carlos Mazón se entrega en una comisaría de Alicante">20minutos</a><a class="fuente" href="https://www.lavanguardia.com/local/valencia/20261221/11714093/agreden-expresidente-valenciano-carlos-mazon-centro-alicante.html" target="_blank" rel="noopener" title="Agreden al expresidente valenciano Carlos Mazón en el centro de Alicante">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPcVl3Ui0tZTdWaWtmTFZiMjlFRWFxbzdXUmp4X182RWRzdGt1dXdGVTBma21qcDhDNzVZRC1KMHgxVDdDdjB0ZURReGZqLUZZYlZCd3lJMkdTR184MDdTa0IzaFd4Qk4zaGpVakppdlUwV1YxTDdLamlCU0dHel93b29xVFYyM1ZscUdSanVqX3lFTTdsRHJsd3MwWktWWDJYcUxV?oc=5" target="_blank" rel="noopener">La Guardia Civil denuncia a Pogacar por invadir un carril en una montaña de Alicante</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 16:04</span>
+            <span class="varias">3 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPcVl3Ui0tZTdWaWtmTFZiMjlFRWFxbzdXUmp4X182RWRzdGt1dXdGVTBma21qcDhDNzVZRC1KMHgxVDdDdjB0ZURReGZqLUZZYlZCd3lJMkdTR184MDdTa0IzaFd4Qk4zaGpVakppdlUwV1YxTDdLamlCU0dHel93b29xVFYyM1ZscUdSanVqX3lFTTdsRHJsd3MwWktWWDJYcUxV?oc=5" target="_blank" rel="noopener" title="La Guardia Civil denuncia a Pogacar por invadir un carril en una montaña de Alicante">EFE</a><a class="fuente" href="https://www.20minutos.es/deportes/guardia-civil-denuncia-tadej-pogacar-su-equipo-por-invadir-un-carril-durante-un-entrenamiento-alicante_7076295_0.html" target="_blank" rel="noopener" title="La Guardia Civil denuncia a Tadej Pogacar y su equipo por invadir un carril durante un entrenamiento">20minutos</a><a class="fuente" href="https://www.lavanguardia.com/deportes/ciclismo/20261221/11714344/guardia-civil-denuncia-pogacar-invadir-carril-montana-alicante.html" target="_blank" rel="noopener" title="La Guardia Civil denuncia a Pogacar por invadir un carril en una montaña de Alicante">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.lavanguardia.com/local/valencia/20261221/11714275/jueza-abre-juicio-oral-caso-azud-trama-mordidas-ayuntamiento-valencia.html" target="_blank" rel="noopener">La jueza abre juicio oral por el caso Azud, la trama de mordidas en el Ayuntamiento de València</a>
+          <p class="resumen">Entre los acusados están el cuñado de la que fuera alcaldesa de València Rita Barberá y el exvicealcalde de València del PP Alfonso Grau</p>
+          <div class="meta">
+            <span class="hora">ayer 18:45</span>
+            <span class="varias">3 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdGJpRlJiQVJtOEhRNWNXMXhJRUFDX1I5SWtDa1BGclVIVU12SzBiaG9DYUJvbVNVZGxyQm50WG5MVTgxZHV1V1V2TXJ0T3ZSc1hZUWtRR3ppaExyVjRaa0lQU3pqdExCYWc3enB4dTF5SkdpbWZlT0F5ZUMyY0xjSmh0VmxqSDdyUl9lUWZidWd3alVsOTQ2M1VsNkFQTF9TWUFLc3hJa3g1V2pEQVR6QVdMamRRYUs4QVNlRG1zRXhUaTlObmwzLQ?oc=5" target="_blank" rel="noopener" title="Abren juicio oral al cuñado de Rita Barberá y otros 30 acusados por el caso Azud">EFE</a><a class="fuente" href="https://www.20minutos.es/comunidad-valenciana/valencia/jueza-abre-juicio-oral-por-caso-azud-presunta-trama-mordidas-ayuntamiento-valencia_7076361_0.html" target="_blank" rel="noopener" title="La jueza abre juicio oral por el caso Azud, la presunta trama de mordidas en el Ayuntamiento de Valencia">20minutos</a><a class="fuente" href="https://www.lavanguardia.com/local/valencia/20261221/11714275/jueza-abre-juicio-oral-caso-azud-trama-mordidas-ayuntamiento-valencia.html" target="_blank" rel="noopener" title="La jueza abre juicio oral por el caso Azud, la trama de mordidas en el Ayuntamiento de València">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.europapress.es/internacional/noticia-guardia-revolucionaria-irani-ataca-sistema-antiaereo-patriot-eeuu-base-kuwaiti-ali-salem-20261222011406.html" target="_blank" rel="noopener">La Guardia Revolucionaria iraní ataca un sistema antiaéreo Patriot de EEUU en la base kuwaití de Alí al Salem</a>
+          <p class="resumen">El bombardeo llega tras los anuncios del Ejército iraní de la interceptación de dos drones estadounidenses, uno de ellos con capacidad ofensiva</p>
+          <div class="meta">
+            <span class="hora">01:14</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.europapress.es/internacional/noticia-guardia-revolucionaria-irani-ataca-sistema-antiaereo-patriot-eeuu-base-kuwaiti-ali-salem-20261222011406.html" target="_blank" rel="noopener" title="La Guardia Revolucionaria iraní ataca un sistema antiaéreo Patriot de EEUU en la base kuwaití de Alí al Salem">Europa Press</a><a class="fuente" href="https://www.20minutos.es/internacional/iran-ataca-una-base-militar-kuwait-con-objetivo-destruir-sistemas-antimisiles-eeuu_7076465_0.html" target="_blank" rel="noopener" title="Irán ataca una base militar en Kuwait con el objetivo de destruir sistemas antimisiles de EEUU ​">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9PVG8zcTVFY2E1Rnl6LUxUZDNhV0M4WEtnMkJHWndReEZXeGU3WHAtT3ZxU0lrYjVicjhwYnUwVGRfUGRYVVczdjZ3R01PNzFjbXZseS1zNTJZdTM1aWw0T1dZUHFzeUlGTkMyUDk3UQ?oc=5" target="_blank" rel="noopener">El actor Richard Portnow fallece a los 79 años tras quitarse la vida, según TMZ</a>
+          
+          <div class="meta">
+            <span class="hora">01:35</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9PVG8zcTVFY2E1Rnl6LUxUZDNhV0M4WEtnMkJHWndReEZXeGU3WHAtT3ZxU0lrYjVicjhwYnUwVGRfUGRYVVczdjZ3R01PNzFjbXZseS1zNTJZdTM1aWw0T1dZUHFzeUlGTkMyUDk3UQ?oc=5" target="_blank" rel="noopener" title="El actor Richard Portnow fallece a los 79 años tras quitarse la vida, según TMZ">EFE</a><a class="fuente" href="https://www.20minutos.es/cinemania/noticias/muere-richard-portnow-actor-los-soprano-los-79-anos-segun-tmz_7076462_0.html" target="_blank" rel="noopener" title="Muere Richard Portnow, actor de &#39;Los Soprano&#39;, tras quitarse la vida a los 79 años">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPdE9UNTBVOHNQc1NQaFBYdm9rYnFKZHc0Q1JkMU05dTVHWlpnUzdvZWU2T0d1Uml2SlkxQ1NVQVV5OERVNmRrSWd6OHJ2eEwzWXBFX0NiVnJvR0tBWXQ2QnRzQXVUSFBMcnZaNi1MUm1pOWpWM2pJdzdyTGNPZ3hzZ3JtQ1E?oc=5" target="_blank" rel="noopener">Armengol y los barones socialistas eligen a las direcciones de los grupos parlamentarios</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 08:02</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPdE9UNTBVOHNQc1NQaFBYdm9rYnFKZHc0Q1JkMU05dTVHWlpnUzdvZWU2T0d1Uml2SlkxQ1NVQVV5OERVNmRrSWd6OHJ2eEwzWXBFX0NiVnJvR0tBWXQ2QnRzQXVUSFBMcnZaNi1MUm1pOWpWM2pJdzdyTGNPZ3hzZ3JtQ1E?oc=5" target="_blank" rel="noopener" title="Armengol y los barones socialistas eligen a las direcciones de los grupos parlamentarios">EFE</a><a class="fuente" href="https://www.lavanguardia.com/politica/20261221/11714335/patxi-lopez-continuara-portavoz-psoe-congreso-inicio-nueva-legislatura.html" target="_blank" rel="noopener" title="Patxi López continuará como portavoz del PSOE en el Congreso en el inicio de la nueva legislatura">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.europapress.es/nacional/noticia-psoe-opta-patxi-lopez-juan-espadas-continuar-portavoces-congreso-senado-20261221204212.html" target="_blank" rel="noopener">El PSOE opta por Patxi López y Juan Espadas para continuar como portavoces en Congreso y Senado</a>
+          <p class="resumen">El COnsejo de Política Federal del PSOE, en el que están representados todos los secretarios generales autonómicos y la dirección del partido, ha aceptado por unanimidad la propuesta de la presidenta de la gestora…</p>
+          <div class="meta">
+            <span class="hora">ayer 20:42</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.europapress.es/nacional/noticia-psoe-opta-patxi-lopez-juan-espadas-continuar-portavoces-congreso-senado-20261221204212.html" target="_blank" rel="noopener" title="El PSOE opta por Patxi López y Juan Espadas para continuar como portavoces en Congreso y Senado">Europa Press</a><a class="fuente" href="https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html" target="_blank" rel="noopener" title="El PSOE confía en López y Espadas como portavoces de continuidad y aparca el debate sucesorio a después de la investidura">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ0Z3M2Y2cG1LeFVyNE81a1ctNk1TRlJRSlRWck51c01EQ3JIaXQyYjc3NVMxb0tibU5fcUJhRkF0d3hWNl9wQnA0eTk5T0N0c05WTzdfQnViaXdyX2phMkJFejA4X2ZqeXhfWUdRUUtNZ2R2MGZxbXdIaGJDdzFWaGtxQmdSc3pC?oc=5" target="_blank" rel="noopener">Supersubmarina consigue su primer número 1 en España con su disco de homenaje</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 18:40</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ0Z3M2Y2cG1LeFVyNE81a1ctNk1TRlJRSlRWck51c01EQ3JIaXQyYjc3NVMxb0tibU5fcUJhRkF0d3hWNl9wQnA0eTk5T0N0c05WTzdfQnViaXdyX2phMkJFejA4X2ZqeXhfWUdRUUtNZ2R2MGZxbXdIaGJDdzFWaGtxQmdSc3pC?oc=5" target="_blank" rel="noopener" title="Supersubmarina consigue su primer número 1 en España con su disco de homenaje">EFE</a><a class="fuente" href="https://www.20minutos.es/musica/supersubmarina-consigue-su-primer-numero-1-espana-con-su-disco-homenaje_7076397_0.html" target="_blank" rel="noopener" title="Supersubmarina consigue su primer número 1 en España con su disco de homenaje">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.lavanguardia.com/loterias/20261221/11713680/loteria-de-navidad-sorteo-extraordinario-2026-decimos-premios-hoy-en-directo.html" target="_blank" rel="noopener">Lotería de Navidad 2026, última hora en directo: hasta qué hora se pueden comprar décimos, horario del sorteo y El Gordo</a>
+          <p class="resumen">Sigue en directo toda la cobertura y la última hora del sorteo de la Lotería de Navidad de este año</p>
+          <div class="meta">
+            <span class="hora">ayer 17:34</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.europapress.es/sociedad/noticia-loteria-navidad-2026-probabilidad-tienes-ganar-gordo-decimos-tengas-graficos-20261221101152.html" target="_blank" rel="noopener" title="Lotería de Navidad 2026: qué probabilidad tienes de ganar el Gordo según los décimos que tengas | GRÁFICOS">Europa Press</a><a class="fuente" href="https://www.lavanguardia.com/loterias/20261221/11713680/loteria-de-navidad-sorteo-extraordinario-2026-decimos-premios-hoy-en-directo.html" target="_blank" rel="noopener" title="Lotería de Navidad 2026, última hora en directo: hasta qué hora se pueden comprar décimos, horario del sorteo y El Gordo">La Vanguardia</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      <p class="aviso">Hoy no se ha podido leer: RTVE.</p>
+    </section>
+  
+  </main>
+
+  <footer>
+    <p>Se actualiza sola cada día a las 7:00, 14:00 y 20:00 (hora de Madrid) con noticias de las últimas 24 horas leídas por RSS.
+    Cuando varios medios cuentan lo mismo, sale una sola vez con el enlace de cada uno.</p>
+    <p><a href="../archivo/">Días anteriores</a> · <a href="../">Hoy</a></p>
+    <details>
+      <summary>Estado de las fuentes</summary>
+      <ul class="estado">
+        
+        <li>20minutos (importante): 136</li>
+        
+        <li>ABC (politica): 25</li>
+        
+        <li>Anthropic (ia): 0</li>
+        
+        <li>Ars Technica (tecnologia): 13</li>
+        
+        <li>AS (realmadrid): 15</li>
+        
+        <li>EFE (importante): 99</li>
+        
+        <li class="ko">El Confidencial (politica): falló</li>
+        
+        <li>El Mundo (politica): 29</li>
+        
+        <li>El País (politica): 12</li>
+        
+        <li>elDiario.es (politica): 14</li>
+        
+        <li>Europa Press (importante): 8</li>
+        
+        <li>Genbeta (ia): 1</li>
+        
+        <li>Genbeta (tecnologia): 9</li>
+        
+        <li>Google AI (ia): 1</li>
+        
+        <li>Google News (español) (ia): 91</li>
+        
+        <li>Google News (inglés) (ia): 92</li>
+        
+        <li>Hipertextual (tecnologia): 8</li>
+        
+        <li>La Razón (politica): 15</li>
+        
+        <li>La Vanguardia (importante): 100</li>
+        
+        <li>Marca (realmadrid): 14</li>
+        
+        <li>Mundo Deportivo (realmadrid): 9</li>
+        
+        <li>OpenAI (ia): 3</li>
+        
+        <li>realmadrid.com (realmadrid): 11</li>
+        
+        <li>Relevo (realmadrid): 0</li>
+        
+        <li class="ko">RTVE (importante): falló</li>
+        
+        <li>TechCrunch (ia): 12</li>
+        
+        <li class="ko">The Decoder (ia): falló</li>
+        
+        <li>The Verge (ia): 6</li>
+        
+        <li>The Verge (tecnologia): 10</li>
+        
+        <li>Xataka (ia): 9</li>
+        
+        <li>Xataka (tecnologia): 30</li>
+        
+      </ul>
+    </details>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var r=document.documentElement, b=document.getElementById('tema');
+  function oscuro(){var t=r.getAttribute('data-tema');return t?t==='oscuro':matchMedia('(prefers-color-scheme: dark)').matches;}
+  function pinta(){b.textContent=oscuro()?'☀️':'🌙';}
+  pinta();
+  b.addEventListener('click',function(){
+    var nuevo=oscuro()?'claro':'oscuro';
+    r.setAttribute('data-tema',nuevo); localStorage.setItem('tema',nuevo); pinta();
+  });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',pinta);
+})();
+</script>
+</body>
+</html>
