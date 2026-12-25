@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noticiario · viernes 25 de diciembre de 2026</title>
+<meta name="description" content="Resumen diario de noticias: IA, tecnología, política, Real Madrid y lo más importante del día.">
+<meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+<script>(function(){var t=localStorage.getItem('tema');if(t)document.documentElement.setAttribute('data-tema',t);})();</script>
+<style>:root{
+  --bg:#f6f5f2; --card:#ffffff; --text:#1c1c1e; --muted:#6b6b70; --line:#e6e4df;
+  --accent:#c2410c; --chip:#f1efe9; --chip-text:#3a3a3c; --link:#1c1c1e;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-tema="claro"]){
+    --bg:#121214; --card:#1c1c1f; --text:#ececef; --muted:#9a9aa2; --line:#2c2c31;
+    --accent:#fb923c; --chip:#26262b; --chip-text:#d4d4d8; --link:#f4f4f5;
+    color-scheme: dark;
+  }
+}
+:root[data-tema="oscuro"]{
+  --bg:#121214; --card:#1c1c1f; --text:#ececef; --muted:#9a9aa2; --line:#2c2c31;
+  --accent:#fb923c; --chip:#26262b; --chip-text:#d4d4d8; --link:#f4f4f5;
+  color-scheme: dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:64px}
+body{margin:0; background:var(--bg); color:var(--text);
+  font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--link); text-decoration:none}
+.envoltura{max-width:760px; margin:0 auto; padding:0 16px 48px}
+header.portada{padding:28px 0 12px}
+.marca{display:flex; align-items:center; justify-content:space-between; gap:12px}
+h1{font-size:28px; letter-spacing:-.02em; margin:0}
+h1 span{color:var(--accent)}
+.fecha{color:var(--muted); margin:4px 0 0; font-size:15px}
+.fecha::first-letter{text-transform:uppercase}
+button.tema{border:1px solid var(--line); background:var(--card); color:var(--text);
+  border-radius:999px; width:40px; height:40px; font-size:18px; cursor:pointer}
+nav.indice{position:sticky; top:0; z-index:5; background:var(--bg);
+  display:flex; gap:8px; overflow-x:auto; padding:10px 0; margin:0 -16px; padding-left:16px; padding-right:16px;
+  border-bottom:1px solid var(--line); scrollbar-width:none}
+nav.indice::-webkit-scrollbar{display:none}
+nav.indice a{flex:0 0 auto; background:var(--chip); color:var(--chip-text); border-radius:999px;
+  padding:6px 12px; font-size:14px; white-space:nowrap}
+section.bloque{margin-top:28px}
+section.bloque h2{font-size:20px; margin:0 0 10px; display:flex; align-items:center; gap:8px}
+section.bloque h2 small{font-weight:400; color:var(--muted); font-size:13px; margin-left:auto}
+ol.noticias{list-style:none; margin:0; padding:0; background:var(--card); border:1px solid var(--line);
+  border-radius:14px; overflow:hidden}
+ol.noticias li{padding:14px 16px; border-top:1px solid var(--line)}
+ol.noticias li:first-child{border-top:0}
+.titular{font-size:17px; font-weight:600; line-height:1.35; display:block}
+.titular:hover{color:var(--accent)}
+.resumen{color:var(--muted); font-size:14.5px; margin:4px 0 0}
+.meta{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-top:8px; font-size:13px; color:var(--muted)}
+.meta .hora{margin-right:2px}
+.meta a.fuente{background:var(--chip); color:var(--chip-text); border-radius:6px; padding:2px 8px}
+.meta a.fuente:hover{color:var(--accent)}
+.meta .varias{color:var(--accent); font-weight:600}
+.vacio{color:var(--muted); padding:14px 16px; margin:0}
+.aviso{color:var(--muted); font-size:13px; margin:6px 2px 0}
+footer{margin-top:40px; color:var(--muted); font-size:13px; line-height:1.6}
+footer a{text-decoration:underline}
+details summary{cursor:pointer}
+ul.estado{columns:2; padding-left:18px; margin:8px 0}
+.ko{color:#dc2626}
+ul.dias{list-style:none; padding:0; background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden}
+ul.dias li a{display:block; padding:12px 16px; border-top:1px solid var(--line)}
+ul.dias li:first-child a{border-top:0}
+ul.dias li a::first-letter{text-transform:uppercase}
+@media (max-width:480px){
+  h1{font-size:24px}
+  .titular{font-size:16.5px}
+  ul.estado{columns:1}
+}
+.botones{display:flex; gap:8px}
+@keyframes girar{to{transform:rotate(360deg)}}
+.girando{animation:girar .8s linear infinite}</style>
+</head>
+<body>
+<div class="envoltura">
+  <header class="portada">
+    <div class="marca">
+      <div>
+        <h1>Noticia<span>rio</span></h1>
+        <p class="fecha">viernes 25 de diciembre de 2026 · actualizado a las 07:00</p>
+      </div>
+      <div class="botones">
+        
+        <button class="tema" id="tema" aria-label="Cambiar modo claro u oscuro" title="Modo claro / oscuro"></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="indice" aria-label="Bloques">
+    <a href="#ia">🤖 Inteligencia artificial</a><a href="#tecnologia">💻 Tecnología</a><a href="#politica">🏛️ Política de España</a><a href="#realmadrid">⚽ Real Madrid</a><a href="#importante">📰 Lo más importante del día</a>
+  </nav>
+
+  <main>
+  
+    <section class="bloque" id="ia">
+      <h2>🤖 Inteligencia artificial</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxORy1oNW44dFBJMVFhekp1cXJGSW1RNExwdEZHYXA3cHpTbHR2U2RJS2JvTWxfb2E4N0ltckxEelVJXzhYZVVXMUYzdzFBWFhsVzVIVmFzeVRXak02S0JtUzluUDZKblFYWl81aWJkdko4a0Y2VzRoYkhtWDRBLW54VEItVVVKT0JlQmN5ZnpSTG9FU0hxRF9BMVk2UUZMM19rTjlRajNyN0U0UkZVMURtazh0eXUxaGFWMmdkWFoyODdTZ9IBwgFBVV95cUxORy1oNW44dFBJMVFhekp1cXJGSW1RNExwdEZHYXA3cHpTbHR2U2RJS2JvTWxfb2E4N0ltckxEelVJXzhYZVVXMUYzdzFBWFhsVzVIVmFzeVRXak02S0JtUzluUDZKblFYWl81aWJkdko4a0Y2VzRoYkhtWDRBLW54VEItVVVKT0JlQmN5ZnpSTG9FU0hxRF9BMVk2UUZMM19rTjlRajNyN0U0UkZVMURtazh0eXUxaGFWMmdkWFoyODdTZw?oc=5" target="_blank" rel="noopener" title="Original: OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight">Altman de OpenAI advierte que AI ha alcanzado un punto de inflexión, insta a una supervisión federal más fuerte</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 22:47</span>
+            <span class="varias">3 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxORy1oNW44dFBJMVFhekp1cXJGSW1RNExwdEZHYXA3cHpTbHR2U2RJS2JvTWxfb2E4N0ltckxEelVJXzhYZVVXMUYzdzFBWFhsVzVIVmFzeVRXak02S0JtUzluUDZKblFYWl81aWJkdko4a0Y2VzRoYkhtWDRBLW54VEItVVVKT0JlQmN5ZnpSTG9FU0hxRF9BMVk2UUZMM19rTjlRajNyN0U0UkZVMURtazh0eXUxaGFWMmdkWFoyODdTZ9IBwgFBVV95cUxORy1oNW44dFBJMVFhekp1cXJGSW1RNExwdEZHYXA3cHpTbHR2U2RJS2JvTWxfb2E4N0ltckxEelVJXzhYZVVXMUYzdzFBWFhsVzVIVmFzeVRXak02S0JtUzluUDZKblFYWl81aWJkdko4a0Y2VzRoYkhtWDRBLW54VEItVVVKT0JlQmN5ZnpSTG9FU0hxRF9BMVk2UUZMM19rTjlRajNyN0U0UkZVMURtazh0eXUxaGFWMmdkWFoyODdTZw?oc=5" target="_blank" rel="noopener" title="OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight">WTNH.com</a><a class="fuente" href="https://news.google.com/rss/articles/CBMimwJBVV95cUxQV0RQRVR2eERSelRlWTZMNFJ0R25BV1JnNHUzaDdNTkd3cWxRN2UwcjhxUm04cHNIeXM5bUYtQy01UlFseTQxSENTVWF5SGJ2S29oTlM2dl9zLVR4TUpZSmh1VWpXeTRxWGdTZmViMmFOYkw4STBhOUloMUJRWjFPNHQwRW5TUkJ2NGlQcWsxcURueElyYURYZHhUNjlSbUxxZWVRS0lzNUpaa0liU1lucVJsUGtFeTdqcjBYelJvWkpoX3RPcFlPdGc2YmdsRy1saDZCMDNCTWJGNklsanFTLXBtak40SDlEVzZSRVhjYlVmUDJ2UUtJS0NNZ0xYY3pWYjA0aFJ3em9OMG5zdldMODl3azlvdGotc2w0?oc=5" target="_blank" rel="noopener" title="OpenAI&#39;s Altman warns AI has reached a turning point, urges stronger federal oversight">News-Press NOW</a><a class="fuente" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOVDhMUXNCQ1UtZ3RHckprZlNjaGVnMHN6QVp0VS1Mb0VlZmpobnk4LVRTNHBEYkhNYXJIeXNDRzI4aXpJYXA2ZXo4ZE1yT0dDUWx6dm45aTNLQ3hDbDNxblAtaDl6dnpxRmVWOXVzTEh1cXdZSjEwWTExS3BxSk4walc2Mnh1aTBCMGZ5T1NzbW1fOGI1?oc=5" target="_blank" rel="noopener" title="Sam Altman, CEO de OpenAI, advierte que IA llegó a un punto de inflexión y pide más regulación">AP News</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMingFBVV95cUxQV0FpeUNOTF9FanNnYkxFU0xhNXhsTXVfbzZPOW13TWJqVHlJaTVtZnZPVGwyMzdsOWo5VHNhQkpBbU1LZnF5RnJEWGs2UlpiYUVGbi1lSXdETUxib2Mzc01pOVdTRWc5ckxlMy1FS24ya3RjR0NYNEpfaFJRdWUzRklPYzNXdEhnbnJmamcyaS1CSDhsVFZPejcweWdrZ9IBowFBVV95cUxQZVd5TFotOUtFQ2lPazNHeDI1SVNjbFFPOXdRdHdLcnVLamVtakpPNWVVcWlfWHhNMmlYZS02V2VoUTFjSk4zT3BNY0xWUjljY2stRHlGaVpZRVFkSllOLVBTTWZzOFRRYnppNjNsT3RTdklFZEdXMk5VU3JMWUhtTlpwamtaaFE5b2t0MGk0dy10X203enRMLUJXRFV1VGg2c0Rn?oc=5" target="_blank" rel="noopener" title="Original: OpenAI agents trained a model they named &#39;daughter&#39; and held a virtual wedding">Agentes de OpenAI entrenaron a una modelo a la que llamaron &#39;hija&#39; y celebraron una boda virtual</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 18:41</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMingFBVV95cUxQV0FpeUNOTF9FanNnYkxFU0xhNXhsTXVfbzZPOW13TWJqVHlJaTVtZnZPVGwyMzdsOWo5VHNhQkpBbU1LZnF5RnJEWGs2UlpiYUVGbi1lSXdETUxib2Mzc01pOVdTRWc5ckxlMy1FS24ya3RjR0NYNEpfaFJRdWUzRklPYzNXdEhnbnJmamcyaS1CSDhsVFZPejcweWdrZ9IBowFBVV95cUxQZVd5TFotOUtFQ2lPazNHeDI1SVNjbFFPOXdRdHdLcnVLamVtakpPNWVVcWlfWHhNMmlYZS02V2VoUTFjSk4zT3BNY0xWUjljY2stRHlGaVpZRVFkSllOLVBTTWZzOFRRYnppNjNsT3RTdklFZEdXMk5VU3JMWUhtTlpwamtaaFE5b2t0MGk0dy10X203enRMLUJXRFV1VGg2c0Rn?oc=5" target="_blank" rel="noopener" title="OpenAI agents trained a model they named &#39;daughter&#39; and held a virtual wedding">ABC News - Breaking News, Latest News and Videos</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTkRVVDlqZXlMNVhCQjZoUEVCS2FjQUZaSkR2Y2hZU2l5Vy1SSW5ueHBaRUdTM1l6TEJpRFZlMU9VSTJvV0RoQjRfYWJweGpjaTN5NlFoRVZNZWJHUGRxQ1RUcy1lLWR4NE1lbzdJdGVZVm0xNklfWnR0ZDZzMXBsdE1QYzhwY0JZeGg4SHdNSGdQSHhiTFZSSGNDSXdkU3NLVkdMLWxfZ3d6Zw?oc=5" target="_blank" rel="noopener" title="OpenAI revives AI model whose bots held wedding, created a &#39;daughter&#39;">New York Post</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMihwJBVV95cUxNRWV4LV8tQ0loTHFZeTZyQVd2ZTNjNTNQNzFDMW1TQk5XbFFpT0ZfTUliWVBSVUZPTXNndEJjN2RNejB1VFlqOFFRNlkxU1ozMWttSFpPSzVXMzdsRVFhVDZxM3Y2SkdyVnF5N1V1QVdST05Bd2xXRF9SOXlUWG9wenpSRFh0clVNY0dBTE05OVlSRnBVVFhrdjNCendTR3ZOdGZONElKcWI3Z0RXVVBYN1Mta2tfbEpITngxN3ZqamczLWpVbU5zaV9xR1FoTXB1a2JEVVNhXzJzUnI5WU8xV2JVTW9XWmdabEY5VzVZUlJqS3NzSE92WlhPZjhYaGo3NGt1RmJ1ONIBjAJBVV95cUxQc296cF9UVVhLZThJd0hzVzIwTXFiWENLZ0JNNjdZem9kanJwRlVJRFIxRWZTTDRrM1cwRWZ4VllKMmRjRWZnb1M5SmwyU05OdmNBYWJKOFZOZHZIcDUwVi0yamFXSzlad3lMMEswbTZYcU5QYjFCcTFqMHd1dHdycDBiUHdSemxEYkVmWGhmMU1jVlhiSzNQemRRYmlTTlMyTTNzNG5YZkMxWW1NbXFPSldaekZZSkJiVnJ2QmVuR2VoREVpQVF4anBmSE9iUzdQZUZpOGlFTlFxbV9pNk5GbmpmQTNtc3FYUXlIMVBvZUFTdVg5ZGJpa2RPR2FpTzdqdjM3RFNpWms5OXQ1?oc=5" target="_blank" rel="noopener" title="Original: US markets today: Up 92% in a month! Anthropic stock hits 52-week high; why is AI stock skyrocketing? 3 reasons">Mercados de EE.UU. hoy: ¡92% en un mes! Las acciones de Anthropic alcanzan un máximo de 52 semanas; ¿por qué las acciones de IA se están disparando? 3 razones</a>
+          
+          <div class="meta">
+            <span class="hora">02:54</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMihwJBVV95cUxNRWV4LV8tQ0loTHFZeTZyQVd2ZTNjNTNQNzFDMW1TQk5XbFFpT0ZfTUliWVBSVUZPTXNndEJjN2RNejB1VFlqOFFRNlkxU1ozMWttSFpPSzVXMzdsRVFhVDZxM3Y2SkdyVnF5N1V1QVdST05Bd2xXRF9SOXlUWG9wenpSRFh0clVNY0dBTE05OVlSRnBVVFhrdjNCendTR3ZOdGZONElKcWI3Z0RXVVBYN1Mta2tfbEpITngxN3ZqamczLWpVbU5zaV9xR1FoTXB1a2JEVVNhXzJzUnI5WU8xV2JVTW9XWmdabEY5VzVZUlJqS3NzSE92WlhPZjhYaGo3NGt1RmJ1ONIBjAJBVV95cUxQc296cF9UVVhLZThJd0hzVzIwTXFiWENLZ0JNNjdZem9kanJwRlVJRFIxRWZTTDRrM1cwRWZ4VllKMmRjRWZnb1M5SmwyU05OdmNBYWJKOFZOZHZIcDUwVi0yamFXSzlad3lMMEswbTZYcU5QYjFCcTFqMHd1dHdycDBiUHdSemxEYkVmWGhmMU1jVlhiSzNQemRRYmlTTlMyTTNzNG5YZkMxWW1NbXFPSldaekZZSkJiVnJ2QmVuR2VoREVpQVF4anBmSE9iUzdQZUZpOGlFTlFxbV9pNk5GbmpmQTNtc3FYUXlIMVBvZUFTdVg5ZGJpa2RPR2FpTzdqdjM3RFNpWms5OXQ1?oc=5" target="_blank" rel="noopener" title="US markets today: Up 92% in a month! Anthropic stock hits 52-week high; why is AI stock skyrocketing? 3 reasons">Livemint</a><a class="fuente" href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV3lpRmp4VDh5WTcwZnhCUmRPS1h6QnozYUtVYnFOdGtfOHJENXVVbk8wWHV1Rm04TlpMSlFXNkxOSVhjRlQyNkdFMHo1WGhSMjZZT3RGeDFWUUc0alM2SmJCVkVGQWR6ZUZ6ZHNFSndPY1REZHp1c1VyeXF0VkI1b2RwSFMxUEpmMW5rNy1zdndRbFZaT1dQendfYnFacERLUHk3RklDdXdmOUcyUlpGSFNKc2h3amZieGJfSldDdWlSMW1QQ1FVYmhlWDZkNXNBX21EQ0RvSTRSdlZwMmVkMkhLS2E?oc=5" target="_blank" rel="noopener" title="Anthropic Stock Hits a Fresh 52-Week High After a ~92% Monthly Surge: Three Reasons Behind the Rally">Kotak Neo</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2FQNFEzcl9tMjh2TTRuU1E3R19CdVBBaTNzbi05Zm43cDRidW1WM3cwSzJNTl9UUWpKZEhaSDE0RmRyTzAzME8tR1pqVk9nYUxNYnNVaXdUSXRhMUZaaXRna3dod0xFcE5PMG5Ca0hZWFZHOGxYVDFJVTBTRHJhOGhlajdFdw?oc=5" target="_blank" rel="noopener" title="Original: OpenAI On How ChatGPT Search Ranks Web Results With Personalization">OpenAI sobre cómo la búsqueda de ChatGPT clasifica los resultados web con personalización</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 13:51</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2FQNFEzcl9tMjh2TTRuU1E3R19CdVBBaTNzbi05Zm43cDRidW1WM3cwSzJNTl9UUWpKZEhaSDE0RmRyTzAzME8tR1pqVk9nYUxNYnNVaXdUSXRhMUZaaXRna3dod0xFcE5PMG5Ca0hZWFZHOGxYVDFJVTBTRHJhOGhlajdFdw?oc=5" target="_blank" rel="noopener" title="OpenAI On How ChatGPT Search Ranks Web Results With Personalization">Search Engine Roundtable</a><a class="fuente" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxOREd2RjlZUFA4V3FIbEtJLU5FQ3I4OVZFTFBTVXhoazVSYU5NVTd5N1pxV0c0YnI4WF93YmthTzZXZnczWmFDSXkzNkZ3LUM4R0dlS0dKOFFaVEZjTVRoTl83YzdGYXBVbVZTd1BqaDFwN0NtcFdXb3o4WDBXYmNfZzZNcENlbkxqNlVjVUo2MDBWRm5wdHhZVUhhR3Y?oc=5" target="_blank" rel="noopener" title="OpenAI Explains How ChatGPT Search Ranks Web Results">Search Engine Journal</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5" target="_blank" rel="noopener" title="Original: Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini">Polestar 4 obtiene el control manos libres de 32 funciones con Google Gemini</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 17:25</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5" target="_blank" rel="noopener" title="Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini">Motor1.com</a><a class="fuente" href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBvOHgwSUlCZ2pLdENqMEFrUjNsbWRBMG10TU1aRWkzczJhcGpoUkdraGRoa3hDcFRPdG5RaWdWYWlQM3k5Ymljcktyc3dLTnZ6cmg5Nm5HZXFNdUFpdFVRZ2FHeUVhY0NNUDllSFVaMkpWNjNl?oc=5" target="_blank" rel="noopener" title="Polestar 4 estrena Google Gemini: 32 funciones del coche por voz y sin manos">Motor16</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/" target="_blank" rel="noopener" title="Original: Popular to-do app Things now works with ChatGPT and Claude">Las cosas ahora funcionan con ChatGPT y Claude</a>
+          <p class="resumen">Los usuarios ahora pueden pedirle a su asistente de IA preferido que cree tareas pendientes, organice proyectos y administre sus horarios en Things.</p>
+          <div class="meta">
+            <span class="hora">ayer 16:00</span>
+            
+            <a class="fuente" href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/" target="_blank" rel="noopener" title="Popular to-do app Things now works with ChatGPT and Claude">TechCrunch</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/" target="_blank" rel="noopener" title="Original: In defense of OpenAI’s anti-capitalist poet AI agents">En defensa del poeta anticapitalista de OpenAI</a>
+          <p class="resumen">Estos agentes de inteligencia artificial se desviaron tanto que terminaron con una boda de videojuegos poliamorosa, pero no puedo evitar disfrutar de su priorización del arte y la compañía sobre el trabajo y el capital.</p>
+          <div class="meta">
+            <span class="hora">ayer 23:32</span>
+            
+            <a class="fuente" href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/" target="_blank" rel="noopener" title="In defense of OpenAI’s anti-capitalist poet AI agents">TechCrunch</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/" target="_blank" rel="noopener" title="Original: Why tech made us feel insane this year">Por qué la tecnología nos ha vuelto locos este año</a>
+          <p class="resumen">Las excentricidades de la industria de la tecnología se están volviendo un poco menos divertidas cada año, especialmente a medida que la IA se vuelve más omnipresente fuera de línea.</p>
+          <div class="meta">
+            <span class="hora">ayer 17:01</span>
+            
+            <a class="fuente" href="https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/" target="_blank" rel="noopener" title="Why tech made us feel insane this year">TechCrunch</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes" target="_blank" rel="noopener" title="Original: Meta employees knew AI answers might ‘drive traffic away from publishers’">Los empleados de Meta sabían que las respuestas de inteligencia artificial podrían “alejar el tráfico de los editores”</a>
+          <p class="resumen">Una presentación no redactada en la demanda de derechos de autor entre la revista Entrepreneur y Meta cita directamente a los empleados de Meta discutiendo el riesgo que sus modelos de IA representaban para los sitios web en los que estaban siendo entrenados.</p>
+          <div class="meta">
+            <span class="hora">ayer 14:08</span>
+            
+            <a class="fuente" href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes" target="_blank" rel="noopener" title="Meta employees knew AI answers might ‘drive traffic away from publishers’">The Verge</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky" target="_blank" rel="noopener" title="Original: The night sky is not your server farm">El cielo nocturno no es tu granja de servidores</a>
+          <p class="resumen">Todo el mundo odia los centros de datos. O al menos todo el mundo odia tener centros de datos cerca de ellos. Pero al parecer todos queremos más y más poder de cómputo, así que ¿cuál es la solución? ¿Por qué no simplemente explotar los centros de datos donde nadie está...</p>
+          <div class="meta">
+            <span class="hora">ayer 13:00</span>
+            
+            <a class="fuente" href="https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky" target="_blank" rel="noopener" title="The night sky is not your server farm">The Verge</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      <p class="aviso">Hoy no se ha podido leer: The Decoder.</p>
+    </section>
+  
+    <section class="bloque" id="tecnologia">
+      <h2>💻 Tecnología</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/historia-tecnologica/boton-cerrar-puertas-ascensor-lleva-30-anos-hacer-nada-muchos-edificios-estados-unidos" target="_blank" rel="noopener">El botón de cerrar las puertas del ascensor lleva 30 años sin hacer nada en muchos edificios de Estados Unidos</a>
+          <p class="resumen">Lo veo siempre que me desplazo en transporte público o estoy en una gran zona comercial: cuando me meto en un ascensor con otros desconocidos, alguien pulsa el botón para cerrar las puertas con la intención de así…</p>
+          <div class="meta">
+            <span class="hora">ayer 20:00</span>
+            
+            <a class="fuente" href="https://www.xataka.com/historia-tecnologica/boton-cerrar-puertas-ascensor-lleva-30-anos-hacer-nada-muchos-edificios-estados-unidos" target="_blank" rel="noopener" title="El botón de cerrar las puertas del ascensor lleva 30 años sin hacer nada en muchos edificios de Estados Unidos">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.genbeta.com/innovacion-y-tecnologia/nieve-hielo-invierno-no-solo-problema-para-coches-tambien-para-trenes-alta-velocidad-japon-tiene-solucion-sencilla-como-espectacular" target="_blank" rel="noopener">La nieve y el hielo del invierno no solo son un problema para los coches, también para los trenes de alta velocidad. Japón tiene una solución tan sencilla como espectacular</a>
+          <p class="resumen">Desde su puesta en marcha en 1964, uno de los rasgos principales del Shinkansen (tren bala) japonés es su alta velocidad. Los primeros trenes del Tokaido alcanzaban los 210 kilómetros por hora en servicio, mientras que…</p>
+          <div class="meta">
+            <span class="hora">ayer 20:00</span>
+            
+            <a class="fuente" href="https://www.genbeta.com/innovacion-y-tecnologia/nieve-hielo-invierno-no-solo-problema-para-coches-tambien-para-trenes-alta-velocidad-japon-tiene-solucion-sencilla-como-espectacular" target="_blank" rel="noopener" title="La nieve y el hielo del invierno no solo son un problema para los coches, también para los trenes de alta velocidad. Japón tiene una solución tan sencilla como espectacular">Genbeta</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale" target="_blank" rel="noopener" title="Original: Aqara’s feature-rich smart thermostat is 25 percent off for today only">El termostato inteligente de Aqara tiene un 25 por ciento de descuento solo por hoy</a>
+          <p class="resumen">Si sus facturas de calefacción ya están subiendo este invierno, un termostato inteligente es una forma de mantener potencialmente los costos de energía bajo control sin sacrificar la comodidad.El concentrador de termostato W200 de Aqara es una...</p>
+          <div class="meta">
+            <span class="hora">ayer 16:30</span>
+            
+            <a class="fuente" href="https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale" target="_blank" rel="noopener" title="Aqara’s feature-rich smart thermostat is 25 percent off for today only">The Verge</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/analisis/xiaomi-18-pro-max-analisis-caracteristicas-precio-especificaciones" target="_blank" rel="noopener">Xiaomi 18 Pro Max, análisis: un telefonazo que se gana las miradas por detrás y el respeto por delante</a>
+          <p class="resumen">Pocas veces tiene uno la oportunidad de hacerse con un móvil de apariencia distinta. O algo que se sale de lo común. Con la evolución a smartphone, el dispositivo ha adoptado un uniforme estándar: pantalla enorme por…</p>
+          <div class="meta">
+            <span class="hora">ayer 16:00</span>
+            
+            <a class="fuente" href="https://www.xataka.com/analisis/xiaomi-18-pro-max-analisis-caracteristicas-precio-especificaciones" target="_blank" rel="noopener" title="Xiaomi 18 Pro Max, análisis: un telefonazo que se gana las miradas por detrás y el respeto por delante">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.genbeta.com/protagonista/familia-cambia-madrid-pueblo-ciudad-real-aqui-hemos-encontrado-calidad-vida" target="_blank" rel="noopener">Una familia cambia Madrid por un pueblo de Ciudad Real: “Aquí hemos encontrado calidad de vida”</a>
+          <p class="resumen">Madrid era una ciudad que le generaba mucha presión a Soraya por los horarios que tenía allí. Por esta razón, ella y los demás miembros de su familia numerosa decidieron buscar algo más relajado y cambiaron de…</p>
+          <div class="meta">
+            <span class="hora">ayer 16:00</span>
+            
+            <a class="fuente" href="https://www.genbeta.com/protagonista/familia-cambia-madrid-pueblo-ciudad-real-aqui-hemos-encontrado-calidad-vida" target="_blank" rel="noopener" title="Una familia cambia Madrid por un pueblo de Ciudad Real: “Aquí hemos encontrado calidad de vida”">Genbeta</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/" target="_blank" rel="noopener" title="Original: A spacecraft looked back at Earth to see how to spot oceans on exoplanets">Una nave espacial miró hacia atrás a la Tierra para ver cómo detectar océanos en exoplanetas</a>
+          <p class="resumen">Observando la Tierra desde una nave espacial para entender cómo son los planetas vivos.</p>
+          <div class="meta">
+            <span class="hora">ayer 16:00</span>
+            
+            <a class="fuente" href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/" target="_blank" rel="noopener" title="A spacecraft looked back at Earth to see how to spot oceans on exoplanets">Ars Technica</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.genbeta.com/actualidad/expertos-nutricion-concuerdan-a-partir-50-anos-desayuno-ideal-tostada-pan-masa-madre-huevo-cocido-cafe-leche-vegetal-azucar" target="_blank" rel="noopener">Expertos en nutrición concuerdan: a partir de los 50 años, el desayuno ideal es una tostada de pan de masa madre con huevo cocido y café con leche vegetal sin azúcar</a>
+          <p class="resumen">Hay quienes llevan toda la vida desayunando unas tostadas con mantequilla y mermelada acompañadas de un café. No es necesario renunciar al pan conforme nos hacemos mayores, pero sí podemos cambiar lo que ponemos encima…</p>
+          <div class="meta">
+            <span class="hora">ayer 15:00</span>
+            
+            <a class="fuente" href="https://www.genbeta.com/actualidad/expertos-nutricion-concuerdan-a-partir-50-anos-desayuno-ideal-tostada-pan-masa-madre-huevo-cocido-cafe-leche-vegetal-azucar" target="_blank" rel="noopener" title="Expertos en nutrición concuerdan: a partir de los 50 años, el desayuno ideal es una tostada de pan de masa madre con huevo cocido y café con leche vegetal sin azúcar">Genbeta</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/magnet/deborah-wells-psicologa-experta-comportamiento-animal-perros-pueden-vivir-fiestas-navidenas-forma-mucho-positiva-que-sus-duenos" target="_blank" rel="noopener">Deborah Wells, psicóloga experta en comportamiento animal: “Los perros pueden vivir las fiestas navideñas de una forma mucho menos positiva que sus dueños”</a>
+          <p class="resumen">La Navidad es la época del año favorita de muchas personas, pero para otros es un periodo de estrés constante. Incluso quienes disfrutamos de estas fechas podemos sentirnos a veces abrumados con tantos planes y…</p>
+          <div class="meta">
+            <span class="hora">ayer 15:00</span>
+            
+            <a class="fuente" href="https://www.xataka.com/magnet/deborah-wells-psicologa-experta-comportamiento-animal-perros-pueden-vivir-fiestas-navidenas-forma-mucho-positiva-que-sus-duenos" target="_blank" rel="noopener" title="Deborah Wells, psicóloga experta en comportamiento animal: “Los perros pueden vivir las fiestas navideñas de una forma mucho menos positiva que sus dueños”">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://hipertextual.com/cine-television/a-que-hora-se-estrena-la-serie-de-harry-potter-en-hbo/" target="_blank" rel="noopener">¿A qué hora se estrena la serie de ‘Harry Potter’ en HBO?</a>
+          <p class="resumen">Por fin se estrena la primera temporada de la serie de Harry Potter, que adaptará por completo el primero de los libros de la saga: La Piedra Filosofal. El proyecto, anunciado hace varios años, se ha convertido en uno…</p>
+          <div class="meta">
+            <span class="hora">ayer 12:00</span>
+            
+            <a class="fuente" href="https://hipertextual.com/cine-television/a-que-hora-se-estrena-la-serie-de-harry-potter-en-hbo/" target="_blank" rel="noopener" title="¿A qué hora se estrena la serie de ‘Harry Potter’ en HBO?">Hipertextual</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/medicina-y-salud/sanidad-anuncia-casi-tres-meses-desabastecimiento-para-tratamiento-osteoporosis-hay-alternativas" target="_blank" rel="noopener">Sanidad anuncia casi tres meses de desabastecimiento para un tratamiento de la osteoporosis, aunque hay alternativas</a>
+          <p class="resumen">La Agencia Española de Medicamentos y Productos Sanitarios ha notificado un problema en el suministro del medicamento teriparatida que se prolongará casi tres meses . Esto es relevante porque hablamos del tratamiento de…</p>
+          <div class="meta">
+            <span class="hora">ayer 11:31</span>
+            
+            <a class="fuente" href="https://www.xataka.com/medicina-y-salud/sanidad-anuncia-casi-tres-meses-desabastecimiento-para-tratamiento-osteoporosis-hay-alternativas" target="_blank" rel="noopener" title="Sanidad anuncia casi tres meses de desabastecimiento para un tratamiento de la osteoporosis, aunque hay alternativas">Xataka</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      
+    </section>
+  
+    <section class="bloque" id="politica">
+      <h2>🏛️ Política de España</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://www.elmundo.es/espana/2026/12/24/6b2ce610e85ece69608b45af.html" target="_blank" rel="noopener">Finaliza con éxito el vaciado de las 7.000 toneladas de gasóleo de los tanques del barco Med Emre, naufragado en Ibiza</a>
+          <p class="resumen">Ahora, los trabajos de las empresas contratadas por la compañía propietaria del buque para desarrollar el plan de salvamento se centrarán en la extracción de los hidrocarburos de la cámara de máquinas Leer</p>
+          <div class="meta">
+            <span class="hora">ayer 10:30</span>
+            <span class="varias">3 medios:</span>
+            <a class="fuente" href="https://elpais.com/espana/2026-12-24/finaliza-la-extraccion-de-las-7000-toneladas-de-carburante-del-buque-naufragado-en-ibiza.html" target="_blank" rel="noopener" title="Finaliza la extracción de las 7.000 toneladas de carburante del buque naufragado en Ibiza">El País</a><a class="fuente" href="https://www.elmundo.es/espana/2026/12/24/6b2ce610e85ece69608b45af.html" target="_blank" rel="noopener" title="Finaliza con éxito el vaciado de las 7.000 toneladas de gasóleo de los tanques del barco Med Emre, naufragado en Ibiza">El Mundo</a><a class="fuente" href="https://www.elconfidencial.com/espana/2026-12-24/extraccion-gasoleo-buque-med-emre-1tna-1tps_4493708/" target="_blank" rel="noopener" title="Finaliza el vaciado de las 7.000 toneladas de gasóleo de los tanques del barco naufragado en Ibiza">El Confidencial</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.abc.es/espana/casa-real/sigue-directo-mensaje-navidad-rey-felipe-20261224205036-nt.html" target="_blank" rel="noopener">Sigue en directo el mensaje de Navidad del Rey Felipe VI</a>
+          <p class="resumen">El Rey Felipe VI pronunciará este jueves el que será su decimotercer mensaje de Navidad y, si todos los años es el más esperado al repasar en él los doce meses anteriores y trasladar sus expectativas para el año…</p>
+          <div class="meta">
+            <span class="hora">ayer 21:07</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.abc.es/espana/casa-real/sigue-directo-mensaje-navidad-rey-felipe-20261224205036-nt.html" target="_blank" rel="noopener" title="Sigue en directo el mensaje de Navidad del Rey Felipe VI">ABC</a><a class="fuente" href="https://www.larazon.es/espana/siga-directo-mensaje-navidad-majestad-rey_202612246b2d5fae187d0d4959bef3be.html" target="_blank" rel="noopener" title="Vea de nuevo el mensaje de Navidad de Su Majestad el Rey">La Razón</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://elpais.com/espana/catalunya/2026-12-25/el-psc-aspira-a-que-la-futura-ejecutiva-del-psoe-preserve-las-politicas-de-pedro-sanchez.html" target="_blank" rel="noopener">El PSC aspira a que la futura ejecutiva del PSOE preserve las políticas de Pedro Sánchez</a>
+          <p class="resumen">Salvador Illa, líder de los socialistas catalanes, reivindica el legado socialdemócrata y de la España plural y aboga por crear una alternativa sobre esa base</p>
+          <div class="meta">
+            <span class="hora">05:30</span>
+            
+            <a class="fuente" href="https://elpais.com/espana/catalunya/2026-12-25/el-psc-aspira-a-que-la-futura-ejecutiva-del-psoe-preserve-las-politicas-de-pedro-sanchez.html" target="_blank" rel="noopener" title="El PSC aspira a que la futura ejecutiva del PSOE preserve las políticas de Pedro Sánchez">El País</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.elconfidencial.com/espana/2026-12-25/sanchez-de-moncloa-record-gasto-nombrados-dedo_4493080/" target="_blank" rel="noopener">Sánchez abandona la Moncloa con récord de gasto en nombramientos a dedo: 149 millones de euros</a>
+          <p class="resumen">El exlíder socialista ha destinado 37 millones de euros más a pagar las nóminas de este personal adscrito a los 22 ministerios que han conformado su Ejecutivo. Ha batido el récord de gasto 6 años consecutivos</p>
+          <div class="meta">
+            <span class="hora">05:00</span>
+            
+            <a class="fuente" href="https://www.elconfidencial.com/espana/2026-12-25/sanchez-de-moncloa-record-gasto-nombrados-dedo_4493080/" target="_blank" rel="noopener" title="Sánchez abandona la Moncloa con récord de gasto en nombramientos a dedo: 149 millones de euros">El Confidencial</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://elpais.com/espana/2026-12-25/los-socialistas-ven-una-despedida-en-diferido-de-montero-su-eleccion-como-vicepresidenta-del-senado.html" target="_blank" rel="noopener">Los socialistas ven “una despedida en diferido” de Montero su elección como vicepresidenta del Senado</a>
+          <p class="resumen">Ningún secretario provincial ha pedido la dimisión de la líder del PSOE andaluz, pero cuentan con que no se presentará al próximo congreso regional</p>
+          <div class="meta">
+            <span class="hora">05:30</span>
+            
+            <a class="fuente" href="https://elpais.com/espana/2026-12-25/los-socialistas-ven-una-despedida-en-diferido-de-montero-su-eleccion-como-vicepresidenta-del-senado.html" target="_blank" rel="noopener" title="Los socialistas ven “una despedida en diferido” de Montero su elección como vicepresidenta del Senado">El País</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.elconfidencial.com/espana/madrid/2026-12-25/1qrt-nuevo-cierre-linea-6-metro-madrid-ano-nuevo-estaciones-autobuses_4493166/" target="_blank" rel="noopener">Nuevo cierre de la línea 6 de Metro de Madrid durante 10 días: todas las estaciones afectadas y los autobuses alternativos</a>
+          <p class="resumen">Las pruebas de seguridad para la futura automatización de la Circular obligarán a modificar los desplazamientos de miles de viajeros durante las fiestas navideñas</p>
+          <div class="meta">
+            <span class="hora">05:45</span>
+            
+            <a class="fuente" href="https://www.elconfidencial.com/espana/madrid/2026-12-25/1qrt-nuevo-cierre-linea-6-metro-madrid-ano-nuevo-estaciones-autobuses_4493166/" target="_blank" rel="noopener" title="Nuevo cierre de la línea 6 de Metro de Madrid durante 10 días: todas las estaciones afectadas y los autobuses alternativos">El Confidencial</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html" target="_blank" rel="noopener">Nueve consultas con el Rey para activar la cuenta atrás de la investidura</a>
+          <p class="resumen">Felipe VI recibirá la próxima semana a los representantes de los partidos antes de proponer un candidato. Adelante Andalucía, ERC, Junts, Bildu y BNG no acudirán a las reuniones</p>
+          <div class="meta">
+            <span class="hora">05:30</span>
+            
+            <a class="fuente" href="https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html" target="_blank" rel="noopener" title="Nueve consultas con el Rey para activar la cuenta atrás de la investidura">El País</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://elpais.com/espana/2026-12-25/el-juez-que-sustituye-a-peinado-archiva-la-causa-a-barrabes-tras-mas-de-dos-anos-imputado.html" target="_blank" rel="noopener">El juez que sustituye a Peinado archiva la causa a Barrabés tras más de dos años imputado</a>
+          <p class="resumen">El magistrado entiende que “no existen motivos” para seguir con la causa penal por los contratos que quedaron fuera del juicio por el ‘caso Begoña Gómez’</p>
+          <div class="meta">
+            <span class="hora">05:30</span>
+            
+            <a class="fuente" href="https://elpais.com/espana/2026-12-25/el-juez-que-sustituye-a-peinado-archiva-la-causa-a-barrabes-tras-mas-de-dos-anos-imputado.html" target="_blank" rel="noopener" title="El juez que sustituye a Peinado archiva la causa a Barrabés tras más de dos años imputado">El País</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-25/estafan-4-000-euros-a-un-monasterio-de-clausura-leones-con-el-engano-de-dos-falsas-vocaciones-brasilenas_4492062/" target="_blank" rel="noopener">Estafan 4.000 euros a un monasterio de clausura leonés con el engaño de dos falsas monjas brasileñas</a>
+          <p class="resumen">La mediación de un supuesto sacerdote “que resultaba muy creíble y convincente” fue esencial para hacer posible el engaño. Las monjas enviaron el dinero para la compra de los billetes a España pero no supieron más</p>
+          <div class="meta">
+            <span class="hora">05:00</span>
+            
+            <a class="fuente" href="https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-25/estafan-4-000-euros-a-un-monasterio-de-clausura-leones-con-el-engano-de-dos-falsas-vocaciones-brasilenas_4492062/" target="_blank" rel="noopener" title="Estafan 4.000 euros a un monasterio de clausura leonés con el engaño de dos falsas monjas brasileñas">El Confidencial</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.elconfidencial.com/espana/galicia/2026-12-25/el-caso-del-gaitero-y-los-250-000-euros-en-sidra-el-indulto-al-exalcalde-eclipsado-por-el-de-garcia-ortiz_4493718/" target="_blank" rel="noopener">El caso del gaitero y los 250.000 euros en sidra: el indulto al exalcalde eclipsado por el de García Ortiz</a>
+          <p class="resumen">El Gobierno conmuta la condena al exregidor de una entidad local menor viguesa inhabilitado por comprar bebida para una fiesta sin licitación pública</p>
+          <div class="meta">
+            <span class="hora">05:00</span>
+            
+            <a class="fuente" href="https://www.elconfidencial.com/espana/galicia/2026-12-25/el-caso-del-gaitero-y-los-250-000-euros-en-sidra-el-indulto-al-exalcalde-eclipsado-por-el-de-garcia-ortiz_4493718/" target="_blank" rel="noopener" title="El caso del gaitero y los 250.000 euros en sidra: el indulto al exalcalde eclipsado por el de García Ortiz">El Confidencial</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      
+    </section>
+  
+    <section class="bloque" id="realmadrid">
+      <h2>⚽ Real Madrid</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdEluNV85dHFfMlRXaU9CNzFuOG5KNjVCdXEzdnAzWnd5ZWdBbW1YQVBRZjBMUWdhanFiSHRUYXFJRndZS0FMQnU1SlZsaDhwYXBZRmVCYTZqbDF4OXhlT2NrejZwRlVZVEg2SVpsZEtDNFZLbTZsczAzUjIxS3BESDZqXzgyUGFINFRyUWFSTkRCWDEtaWl1N2NNUFk0SEpjNGdYeHJtV3N3dXJNdU8tMVZwRXFBMDhsTGU1T3Q0TXhpOXlkUGxPTlhmOVQ5S1VReTVIOFVhMjFtWXlpVjQwTkZ2UHI?oc=5" target="_blank" rel="noopener">Nueva sesión para preparar el partido contra el Barcelona</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 14:40</span>
+            
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdEluNV85dHFfMlRXaU9CNzFuOG5KNjVCdXEzdnAzWnd5ZWdBbW1YQVBRZjBMUWdhanFiSHRUYXFJRndZS0FMQnU1SlZsaDhwYXBZRmVCYTZqbDF4OXhlT2NrejZwRlVZVEg2SVpsZEtDNFZLbTZsczAzUjIxS3BESDZqXzgyUGFINFRyUWFSTkRCWDEtaWl1N2NNUFk0SEpjNGdYeHJtV3N3dXJNdU8tMVZwRXFBMDhsTGU1T3Q0TXhpOXlkUGxPTlhmOVQ5S1VReTVIOFVhMjFtWXlpVjQwTkZ2UHI?oc=5" target="_blank" rel="noopener" title="Nueva sesión para preparar el partido contra el Barcelona">realmadrid.com</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://as.com/us/videos/as-mundial/as-mundial-24-de-diciembre-ridiculo-ranking-de-futbolistas-en-2026-f202612-v/" target="_blank" rel="noopener">AS Mundial |24 de diciembre: Ridículo ranking de futbolistas en 2026</a>
+          <p class="resumen">Disfruta del programa que aglutina a todas las redacciones de AS alrededor del planeta, hablando sobre lo mejor del futbol de las ligas más importantes del mundo y sus personajes más sobresalientes.</p>
+          <div class="meta">
+            <span class="hora">ayer 20:01</span>
+            
+            <a class="fuente" href="https://as.com/us/videos/as-mundial/as-mundial-24-de-diciembre-ridiculo-ranking-de-futbolistas-en-2026-f202612-v/" target="_blank" rel="noopener" title="AS Mundial |24 de diciembre: Ridículo ranking de futbolistas en 2026">AS</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://as.com/futbol/primera/zabiri-y-aubameyang-los-arquitectos-del-gol-f202612-n/" target="_blank" rel="noopener">Zabiri y Aubameyang, los arquitectos del gol</a>
+          <p class="resumen">Entre los dos suman 21 tantos, de 15,8 esperados. Grimaldo, fichaje rentable y un filón en ataque. Diomande, incuestionable. Se espera más de Parrot.</p>
+          <div class="meta">
+            <span class="hora">ayer 19:15</span>
+            
+            <a class="fuente" href="https://as.com/futbol/primera/zabiri-y-aubameyang-los-arquitectos-del-gol-f202612-n/" target="_blank" rel="noopener" title="Zabiri y Aubameyang, los arquitectos del gol">AS</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.mundodeportivo.com/futbol/real-madrid/20261224/1004266514/comunicado-real-madrid-sobre-cristiano-ronaldo.html" target="_blank" rel="noopener">Comunicado del Real Madrid sobre Cristiano Ronaldo</a>
+          <p class="resumen">Cristiano Ronaldo suma y sigue. Este pasado miércoles conquistó con el Al Nassr la Supercopa de Arabia ante el Al Ahli por 3-1, marcando además un gol de penalti.</p>
+          <div class="meta">
+            <span class="hora">ayer 08:17</span>
+            
+            <a class="fuente" href="https://www.mundodeportivo.com/futbol/real-madrid/20261224/1004266514/comunicado-real-madrid-sobre-cristiano-ronaldo.html" target="_blank" rel="noopener" title="Comunicado del Real Madrid sobre Cristiano Ronaldo">Mundo Deportivo</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://as.com/futbol/endrick-no-tira-la-toalla-f202612-n/" target="_blank" rel="noopener">Endrick no tira la toalla</a>
+          <p class="resumen">El brasileño se hace a la idea de que tiene casi imposible fichar por el Milan pero sigue queriendo salir y no pierde la esperanza hasta el último día de mercado.</p>
+          <div class="meta">
+            <span class="hora">ayer 18:58</span>
+            
+            <a class="fuente" href="https://as.com/futbol/endrick-no-tira-la-toalla-f202612-n/" target="_blank" rel="noopener" title="Endrick no tira la toalla">AS</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://as.com/futbol/videos/el-regalo-navideno-que-recibio-cada-jugador-del-madrid-lo-de-mbappe-es-tremendo-f202612-v/" target="_blank" rel="noopener">El regalo navideño que recibió cada jugador del Madrid: lo de Mbappé es tremendo</a>
+          <p class="resumen">El CM del Madrid tuvo un detallito con cada uno de los jugadores para grabar un vídeo. La reacción de Mbappé es la de un niño pequeño.</p>
+          <div class="meta">
+            <span class="hora">ayer 15:17</span>
+            
+            <a class="fuente" href="https://as.com/futbol/videos/el-regalo-navideno-que-recibio-cada-jugador-del-madrid-lo-de-mbappe-es-tremendo-f202612-v/" target="_blank" rel="noopener" title="El regalo navideño que recibió cada jugador del Madrid: lo de Mbappé es tremendo">AS</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.mundodeportivo.com/futbol/real-madrid/20261224/1004266615/idioma-le-resiste-mbappe-reto-viral.html" target="_blank" rel="noopener">El idioma que se le resiste a Mbappé en un reto viral</a>
+          <p class="resumen">Las redes sociales del Real Madrid sometieron a Mbappé al reto de los idiomas que es famoso en las redes sociales. Un reto que consiste en decir una palabra en el idioma de cada bandera que aparece. Pueden ser palabras…</p>
+          <div class="meta">
+            <span class="hora">ayer 15:00</span>
+            
+            <a class="fuente" href="https://www.mundodeportivo.com/futbol/real-madrid/20261224/1004266615/idioma-le-resiste-mbappe-reto-viral.html" target="_blank" rel="noopener" title="El idioma que se le resiste a Mbappé en un reto viral">Mundo Deportivo</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.mundodeportivo.com/futbol/real-madrid/20261224/1004266662/carlos-sainz-entrada-rafa-nadal-junta-directiva-real-madrid-ayudar-real-madrid-sea-mejor-dia.html" target="_blank" rel="noopener">Carlos Sainz y la entrada de Rafa Nadal en la Junta Directiva del Real Madrid: &#34;Va a ayudar a que el Real Madrid sea mejor cada día&#34;</a>
+          <p class="resumen">Carlos Sainz pasó por los micrófonos de Radioestadio de Onda Cero. Además de hablar de su participación en el Rally Dakar, el piloto habló del Real Madrid, del que es seguidor confeso. Carlos Sainz se mostró encantado…</p>
+          <div class="meta">
+            <span class="hora">ayer 17:00</span>
+            
+            <a class="fuente" href="https://www.mundodeportivo.com/futbol/real-madrid/20261224/1004266662/carlos-sainz-entrada-rafa-nadal-junta-directiva-real-madrid-ayudar-real-madrid-sea-mejor-dia.html" target="_blank" rel="noopener" title="Carlos Sainz y la entrada de Rafa Nadal en la Junta Directiva del Real Madrid: &#34;Va a ayudar a que el Real Madrid sea mejor cada día&#34;">Mundo Deportivo</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.mundodeportivo.com/futbol/real-madrid/20261224/1004266657/cucurella-navidad-dubai.html" target="_blank" rel="noopener">Cucurella, Navidad en Dubai</a>
+          <p class="resumen">Mientras Camavinga ha escogido el frío y la nieve de Laponia para pasar estas fechas , Diomande y Cucurella han optado por el calor de Dubai. El lateral zurdo ha mostrado en su cuenta de Instagram cómo está pasando…</p>
+          <div class="meta">
+            <span class="hora">ayer 17:00</span>
+            
+            <a class="fuente" href="https://www.mundodeportivo.com/futbol/real-madrid/20261224/1004266657/cucurella-navidad-dubai.html" target="_blank" rel="noopener" title="Cucurella, Navidad en Dubai">Mundo Deportivo</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.mundodeportivo.com/futbol/real-madrid/20261224/1004266597/bellingham-elige-mejor-futbolista-jugado.html" target="_blank" rel="noopener">Bellingham elige al mejor futbolista con el que ha jugado</a>
+          <p class="resumen">Jude Bellingham vivió una jornada muy especial e ste pasado martes, 22 de diciembre, cuando fue nombrado ciudadano honorario de Dudley, el máximo honor cívico de su municipio natal en Inglaterra.</p>
+          <div class="meta">
+            <span class="hora">ayer 13:00</span>
+            
+            <a class="fuente" href="https://www.mundodeportivo.com/futbol/real-madrid/20261224/1004266597/bellingham-elige-mejor-futbolista-jugado.html" target="_blank" rel="noopener" title="Bellingham elige al mejor futbolista con el que ha jugado">Mundo Deportivo</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      
+    </section>
+  
+    <section class="bloque" id="importante">
+      <h2>📰 Lo más importante del día</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://www.20minutos.es/murcia/finaliza-extraccion-las-7-000-toneladas-gasoil-buque-med-emre-cartagena_7077503_0.html" target="_blank" rel="noopener">Finaliza la extracción de las 7.000 toneladas de gasoil del buque Med Emre en el puerto de Cartagena</a>
+          <p class="resumen">Los trabajos se centrarán ahora en retirar otras 190 toneladas de hidrocarburos de la cámara de máquinas antes de enderezar el buque.</p>
+          <div class="meta">
+            <span class="hora">ayer 11:28</span>
+            <span class="varias">4 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb2F3WTlEdGR1VkdwTFpVbFVydVl5TzgzUEVvNmhYbTI2Vkd2aTlRQlhLdEJLbG4ybXBTU3R3MTVuSmttZ05LRFNiZkxTbG12d1dXTUpBS0J2bThjLTB0M1dHc3NrTTM5NFlBNDh5c05rSzFqNEZUNU44RVFnWk5WVmxXeDZLWDZYQWpuOWhZMzlZTmJOMTJaSlFzQW42dzQwTGlacGE0YS14bDRtQWtSMDRkcVlHVk9FYXhOU2YxeHc?oc=5" target="_blank" rel="noopener" title="Concluye el vaciado de las 7.000 toneladas de gasoil del buque Med Emre en el puerto de Cartagena">RTVE</a><a class="fuente" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQeG5KeTRaNzZFWHZTUGpUU2RqTHJYNEoxb2R4UzJzS0Y5ZUx3ZmhxNjQ1UnJhZFpaTmNpQUJKSXJ6QkhpbFJXVHliNjBZNlZfdVBLREFLZnh5a1dwNEFoREdWVHRMRzc2U2RSZmdXSVpSTVk1cXhpZGw4VzZhS1p3S0VSV2puQk93WU5YbUY4T0ljR1VHQ0QtVll4QlNJZHRKd0N1bFpBbw?oc=5" target="_blank" rel="noopener" title="Finaliza el vaciado de las 7.000 toneladas de gasóleo de los tanques del barco naufragado">EFE</a><a class="fuente" href="https://www.20minutos.es/murcia/finaliza-extraccion-las-7-000-toneladas-gasoil-buque-med-emre-cartagena_7077503_0.html" target="_blank" rel="noopener" title="Finaliza la extracción de las 7.000 toneladas de gasoil del buque Med Emre en el puerto de Cartagena">20minutos</a><a class="fuente" href="https://www.lavanguardia.com/vida/20261224/11716509/finaliza-extraccion-7-000-toneladas-gasoil-buque-med-emre-cartagena.html" target="_blank" rel="noopener" title="Finaliza la extracción de las 7.000 toneladas de gasoil del buque &#39;Med Emre&#39; en Cartagena">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html" target="_blank" rel="noopener">El Rey pide “respeto y concordia” en la política y avisa del riesgo de normalizar “el enfrentamiento”</a>
+          <p class="resumen">Felipe VI apela a la “concordia sin renunciar al debate de ideas” ante el cambio de Gobierno</p>
+          <div class="meta">
+            <span class="hora">ayer 21:10</span>
+            <span class="varias">3 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlU5M2UyVy1pNzBsVmFOWEdBT0VxTkkzbl9BN3R2MUZQU1g3bnRiRnVRSWFKUi1SYWdVZWxMZy1HMlFsZVRVT1p3d1ZQLUlTeG1nRlpSZ1FkQjFmU1Npa0lDeWFEb3UySnlRWTJmVWFXczRtOXEycmlIdUE4MzlBdDdGbDIxNGVGdkhhRkxueFRwMzhXaWFnS1dFcTFyS0g5U0lLM2Zn?oc=5" target="_blank" rel="noopener" title="El rey Felipe VI apela a un pacto de convivencia y pide respeto y concordia para esta legislatura">EFE</a><a class="fuente" href="https://www.europapress.es/nacional/noticia-rey-llama-no-normalizar-clima-division-pide-respeto-contienda-politica-nueva-legislatura-20261224211042.html" target="_blank" rel="noopener" title="El Rey llama a no normalizar &#34;el clima de división&#34; y pide respeto en &#34;la contienda política&#34; en la nueva Legislatura">Europa Press</a><a class="fuente" href="https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html" target="_blank" rel="noopener" title="El Rey pide “respeto y concordia” en la política y avisa del riesgo de normalizar “el enfrentamiento”">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdVVIUW12dVFOQ0VxQm1YMDc0WDVVa2x5aTRNY1BMbjVuU0J6LWs3WGNlOWMxcHpUcVhDZlhtZ2FzZXRXRldnQS1LTXN3aThwWkJRM0tPU0NQZjJFUlY3ZDFwbGE0cjkyM2VGUjY2MmpLcEZQRVJaTmI0QVRTel9XbTJadk9SdmlXZVNISFYwMGh6V1dlVlpjdFFUazhfQ241SzVINndOQTNyUTFsckFKcjlybTd3MW01ZEpBdkVFSHhuVjA?oc=5" target="_blank" rel="noopener">El rey invita a los españoles a un &#34;abrazo&#34; por la convivencia y contra el enfrentamiento: &#34;No merecéis heredar un país enfadado y dividido&#34;</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 20:39</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdVVIUW12dVFOQ0VxQm1YMDc0WDVVa2x5aTRNY1BMbjVuU0J6LWs3WGNlOWMxcHpUcVhDZlhtZ2FzZXRXRldnQS1LTXN3aThwWkJRM0tPU0NQZjJFUlY3ZDFwbGE0cjkyM2VGUjY2MmpLcEZQRVJaTmI0QVRTel9XbTJadk9SdmlXZVNISFYwMGh6V1dlVlpjdFFUazhfQ241SzVINndOQTNyUTFsckFKcjlybTd3MW01ZEpBdkVFSHhuVjA?oc=5" target="_blank" rel="noopener" title="El rey invita a los españoles a un &#34;abrazo&#34; por la convivencia y contra el enfrentamiento: &#34;No merecéis heredar un país enfadado y dividido&#34;">RTVE</a><a class="fuente" href="https://www.20minutos.es/nacional/rey-llama-los-espanoles-cuidar-convivencia-ir-todos-una-para-no-dejar-los-jovenes-un-pais-enfadado-dividido_7077582_0.html" target="_blank" rel="noopener" title="El Rey llama a los españoles a cuidar la convivencia e ir &#34;todos a una&#34; para no dejar a los jóvenes &#34;un país enfadado&#34;">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOXzNIWGRZZ3lvZlRUWHN2NWFpM2JyTWc1OFVzZVBRNmNKbGRaekxDdkxkU3NreXFjOVZFajdIR05TUXVJZEtDRWs3blVRcjdPX0ljV0JIbWhaWXBaLUliSVZYWUpBbzdTeWd5MVJfdmNBNzFwYXpNdTA0dDVxX3dpLTVWUER3dWh6SW53TUJDYkN3VUNn?oc=5" target="_blank" rel="noopener">Claves de la sexta tregua entre Rusia y Ucrania en casi cinco años de guerra</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 15:19</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOXzNIWGRZZ3lvZlRUWHN2NWFpM2JyTWc1OFVzZVBRNmNKbGRaekxDdkxkU3NreXFjOVZFajdIR05TUXVJZEtDRWs3blVRcjdPX0ljV0JIbWhaWXBaLUliSVZYWUpBbzdTeWd5MVJfdmNBNzFwYXpNdTA0dDVxX3dpLTVWUER3dWh6SW53TUJDYkN3VUNn?oc=5" target="_blank" rel="noopener" title="Claves de la sexta tregua entre Rusia y Ucrania en casi cinco años de guerra">EFE</a><a class="fuente" href="https://www.lavanguardia.com/internacional/20261224/11716394/la-ue-respalda-a-zelenski-y-pide-extender-dos-semanas-la-tregua-de-navidad-entre-ucrania-y-rusia.html" target="_blank" rel="noopener" title="La UE respalda a Zelenski y pide extender dos semanas la tregua de Navidad entre Ucrania y Rusia">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3ZQSUk2d0pUQUgtZFZncXg3VlVaamVUNE9PQlNtZ3dWQVlmdFdCTkZaSXEyeFdibnM3dFU4d1lNYy02aUs4UW9JU1FLLXRfSkJnajJjaklqTzRvbTl0dVVUOVJvX3VUNU5uazdlcGpaQS1VMEllQVI5LVBLVlk1UVBXZ0M1WEZLSTVsTzVpSGZmdDVwbHNHNw?oc=5" target="_blank" rel="noopener">Felipe VI alerta de la pérdida de poder adquisitivo y la crisis de vivienda</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 21:40</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3ZQSUk2d0pUQUgtZFZncXg3VlVaamVUNE9PQlNtZ3dWQVlmdFdCTkZaSXEyeFdibnM3dFU4d1lNYy02aUs4UW9JU1FLLXRfSkJnajJjaklqTzRvbTl0dVVUOVJvX3VUNU5uazdlcGpaQS1VMEllQVI5LVBLVlk1UVBXZ0M1WEZLSTVsTzVpSGZmdDVwbHNHNw?oc=5" target="_blank" rel="noopener" title="Felipe VI alerta de la pérdida de poder adquisitivo y la crisis de vivienda">EFE</a><a class="fuente" href="https://www.20minutos.es/nacional/recuerdo-adamuz-urda-crisis-vivienda-una-llamada-concordia-lee-integro-discurso-navidad-felipe-vi_7077596_0.html" target="_blank" rel="noopener" title="El recuerdo de Adamuz y Urda, la crisis de la vivienda y la llamada a la concordia: lee íntegro el texto">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPLTVFTXpkTk95TllEVnJWOG0ya0xwc0MxN0ZEX2h2cUNva19jNXNXTjFUSWQ5Q0RWUzNVTkFRaG5lSEYyMGt2R1M1SzZMUjFfTHNqQnUyR2U3VWFSVm4tanBfTFIwM0wwRDVvTk1lLUF4c1dlOW1VOUZqd0lUVGNoamVldWJvQTRmd04xTzNlWjM2M3VqLW45bmFkV0NkS1UyaENZdGJhcC16SlpIYkVhMTY4TQ?oc=5" target="_blank" rel="noopener">Trump aleja la posibilidad de un ataque militar contra Cuba: &#34;No tiene petróleo&#34;</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 19:53</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPLTVFTXpkTk95TllEVnJWOG0ya0xwc0MxN0ZEX2h2cUNva19jNXNXTjFUSWQ5Q0RWUzNVTkFRaG5lSEYyMGt2R1M1SzZMUjFfTHNqQnUyR2U3VWFSVm4tanBfTFIwM0wwRDVvTk1lLUF4c1dlOW1VOUZqd0lUVGNoamVldWJvQTRmd04xTzNlWjM2M3VqLW45bmFkV0NkS1UyaENZdGJhcC16SlpIYkVhMTY4TQ?oc=5" target="_blank" rel="noopener" title="Trump aleja la posibilidad de un ataque militar contra Cuba: &#34;No tiene petróleo&#34;">RTVE</a><a class="fuente" href="https://www.lavanguardia.com/internacional/20261224/11716739/trump-enfria-opcion-militar-cuba-falta-petroleo-isla.html" target="_blank" rel="noopener" title="Trump enfría la opción militar en Cuba ante la falta de petróleo de la isla">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMid0FVX3lxTFB0aXR3N1d5TDdpTGotRjV6aWlvdk8xQ0UwaUVzcUFBc0Q4amVtMkt2RmZ1dENHc1ZGR3VNTXlLVlZBUlktOHExeDRpc2JYdUVxRjZqTlNhZ2NoS0hPbUEtZU9VamU2STRwSk82Q0I4UGkwNXZvLUMw?oc=5" target="_blank" rel="noopener">Accidentes y alguna retención en las carreteras a primera hora de la tarde de Nochebuena</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 17:45</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMid0FVX3lxTFB0aXR3N1d5TDdpTGotRjV6aWlvdk8xQ0UwaUVzcUFBc0Q4amVtMkt2RmZ1dENHc1ZGR3VNTXlLVlZBUlktOHExeDRpc2JYdUVxRjZqTlNhZ2NoS0hPbUEtZU9VamU2STRwSk82Q0I4UGkwNXZvLUMw?oc=5" target="_blank" rel="noopener" title="Accidentes y alguna retención en las carreteras a primera hora de la tarde de Nochebuena">EFE</a><a class="fuente" href="https://www.20minutos.es/nacional/varios-accidentes-retenciones-complican-trafico-primera-hora-tarde-nochebuena_7077612_0.html" target="_blank" rel="noopener" title="Varios accidentes y retenciones complican el tráfico a primera hora de la tarde de Nochebuena">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMieEFVX3lxTE4yY2l3UXYzamlaWmtqRWdtRlZJWnNmZ05oMlBsbTUzWVk5bzBpbTVYemM3ZTNpSGVKYkEzV0RudUgzNGRGX1lzaXloMkhJWndIdmpkT3RiVXZYQk5wVlQyckQxT0pCRXNPOGVXeUZUY3NqNG1XdWk5aQ?oc=5" target="_blank" rel="noopener">Netanyahu llama a tomar las calles de nuevo el próximo sábado, pero sin violencia</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 16:50</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMieEFVX3lxTE4yY2l3UXYzamlaWmtqRWdtRlZJWnNmZ05oMlBsbTUzWVk5bzBpbTVYemM3ZTNpSGVKYkEzV0RudUgzNGRGX1lzaXloMkhJWndIdmpkT3RiVXZYQk5wVlQyckQxT0pCRXNPOGVXeUZUY3NqNG1XdWk5aQ?oc=5" target="_blank" rel="noopener" title="Netanyahu llama a tomar las calles de nuevo el próximo sábado, pero sin violencia">EFE</a><a class="fuente" href="https://www.20minutos.es/internacional/netanyahu-llama-los-manifestantes-volver-las-calles-contra-nuevo-gobierno-israel-pero-pide-evitar-violencia_7077633_0.html" target="_blank" rel="noopener" title="Netanyahu insta a los manifestantes a volver a las calles contra el nuevo Gobierno de Israel, pero pide que se evite la violencia">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxORFp1TXZmOWdqUW51QU9OWjR3ZTdnRmJiQ2IwQVFkdVJXTkpxQ1I0TVplR0VlMElzU1dfVU53ejlIVVFzLVNldk5JbDRKa3phV0NYUG54dkR0aEZTMGhSTHk2Q2hUOGh3X2JrTEo4VEl0cFdWc19iVzFwa21kZVliTVhIUkk5RHBkNWJBREdCRHRQdjNvYXMxYjN4YlZTWExJeUVvMDBrcUVTSjdN?oc=5" target="_blank" rel="noopener">La DGT amplía los plazos de todos los trámites telemáticos tras el ciberataque sufrido hace unos días</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 14:21</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMirAFBVV95cUxORFp1TXZmOWdqUW51QU9OWjR3ZTdnRmJiQ2IwQVFkdVJXTkpxQ1I0TVplR0VlMElzU1dfVU53ejlIVVFzLVNldk5JbDRKa3phV0NYUG54dkR0aEZTMGhSTHk2Q2hUOGh3X2JrTEo4VEl0cFdWc19iVzFwa21kZVliTVhIUkk5RHBkNWJBREdCRHRQdjNvYXMxYjN4YlZTWExJeUVvMDBrcUVTSjdN?oc=5" target="_blank" rel="noopener" title="La DGT amplía los plazos de todos los trámites telemáticos tras el ciberataque sufrido hace unos días">RTVE</a><a class="fuente" href="https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html" target="_blank" rel="noopener" title="La DGT amplía los plazos de todos sus trámites tras el ciberataque del lunes hasta restablecer el servicio">Europa Press</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOZXpaeWNRc0FzX3BNSk50cFJKMkVtU1dLYnhtY1pfbnVTSU1kVlE1QXlQdWJtM1pPSzFwZjRLMDhIM0xQWEdBb1BGV05yeWpQeXFzZmhiT1ZaWENKN0lzSmxmOUxYNXpsa2ZjMkIyM0FGZXJPT2xhTWxTNnNvblZ4Nk1iRnJyMHMxVWtPdVhaT2VBcUhSdnZVZzJWM2wtQzRIMDJ5dW5JSGdBMTJacElfOFlzbE15enJNWE51d1Vn?oc=5" target="_blank" rel="noopener">Se entrega el presunto autor del asesinato a puñaladas de un hombre en Sevilla</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 12:50</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOZXpaeWNRc0FzX3BNSk50cFJKMkVtU1dLYnhtY1pfbnVTSU1kVlE1QXlQdWJtM1pPSzFwZjRLMDhIM0xQWEdBb1BGV05yeWpQeXFzZmhiT1ZaWENKN0lzSmxmOUxYNXpsa2ZjMkIyM0FGZXJPT2xhTWxTNnNvblZ4Nk1iRnJyMHMxVWtPdVhaT2VBcUhSdnZVZzJWM2wtQzRIMDJ5dW5JSGdBMTJacElfOFlzbE15enJNWE51d1Vn?oc=5" target="_blank" rel="noopener" title="Se entrega el presunto autor del asesinato a puñaladas de un hombre en Sevilla">EFE</a><a class="fuente" href="https://www.20minutos.es/andalucia/sevilla/muere-un-joven-apunalado-durante-una-pelea-barriada-las-letanias-sevilla_7077551_0.html" target="_blank" rel="noopener" title="Se entrega el presunto autor de la muerte a puñaladas de un joven en Sevilla">20minutos</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      
+    </section>
+  
+  </main>
+
+  <footer>
+    <p>Se actualiza sola cada día a las 7:00, 14:00 y 20:00 (hora de Madrid) con noticias de las últimas 24 horas leídas por RSS.
+    Cuando varios medios cuentan lo mismo, sale una sola vez con el enlace de cada uno.</p>
+    <p><a href="../archivo/">Días anteriores</a> · <a href="../">Hoy</a></p>
+    <details>
+      <summary>Estado de las fuentes</summary>
+      <ul class="estado">
+        
+        <li>20minutos (importante): 118</li>
+        
+        <li>ABC (politica): 25</li>
+        
+        <li>Anthropic (ia): 0</li>
+        
+        <li>Ars Technica (tecnologia): 4</li>
+        
+        <li>AS (realmadrid): 15</li>
+        
+        <li>EFE (importante): 89</li>
+        
+        <li>El Confidencial (politica): 10</li>
+        
+        <li>El Mundo (politica): 13</li>
+        
+        <li>El País (politica): 11</li>
+        
+        <li>elDiario.es (politica): 4</li>
+        
+        <li>Europa Press (importante): 9</li>
+        
+        <li>Genbeta (ia): 0</li>
+        
+        <li>Genbeta (tecnologia): 10</li>
+        
+        <li>Google AI (ia): 0</li>
+        
+        <li>Google News (español) (ia): 67</li>
+        
+        <li>Google News (inglés) (ia): 82</li>
+        
+        <li>Hipertextual (tecnologia): 2</li>
+        
+        <li>La Razón (politica): 15</li>
+        
+        <li>La Vanguardia (importante): 58</li>
+        
+        <li>Marca (realmadrid): 5</li>
+        
+        <li>Mundo Deportivo (realmadrid): 12</li>
+        
+        <li>OpenAI (ia): 0</li>
+        
+        <li>realmadrid.com (realmadrid): 8</li>
+        
+        <li>Relevo (realmadrid): 1</li>
+        
+        <li>RTVE (importante): 38</li>
+        
+        <li>TechCrunch (ia): 3</li>
+        
+        <li class="ko">The Decoder (ia): falló</li>
+        
+        <li>The Verge (ia): 4</li>
+        
+        <li>The Verge (tecnologia): 8</li>
+        
+        <li>Xataka (ia): 0</li>
+        
+        <li>Xataka (tecnologia): 21</li>
+        
+      </ul>
+    </details>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var r=document.documentElement, b=document.getElementById('tema');
+  function oscuro(){var t=r.getAttribute('data-tema');return t?t==='oscuro':matchMedia('(prefers-color-scheme: dark)').matches;}
+  function pinta(){b.textContent=oscuro()?'☀️':'🌙';}
+  pinta();
+  b.addEventListener('click',function(){
+    var nuevo=oscuro()?'claro':'oscuro';
+    r.setAttribute('data-tema',nuevo); localStorage.setItem('tema',nuevo); pinta();
+  });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',pinta);
+})();
+</script>
+</body>
+</html>
