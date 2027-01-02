@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noticiario · sábado 2 de enero de 2027</title>
+<meta name="description" content="Resumen diario de noticias: IA, tecnología, política, Real Madrid y lo más importante del día.">
+<meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+<script>(function(){var t=localStorage.getItem('tema');if(t)document.documentElement.setAttribute('data-tema',t);})();</script>
+<style>:root{
+  --bg:#f6f5f2; --card:#ffffff; --text:#1c1c1e; --muted:#6b6b70; --line:#e6e4df;
+  --accent:#c2410c; --chip:#f1efe9; --chip-text:#3a3a3c; --link:#1c1c1e;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-tema="claro"]){
+    --bg:#121214; --card:#1c1c1f; --text:#ececef; --muted:#9a9aa2; --line:#2c2c31;
+    --accent:#fb923c; --chip:#26262b; --chip-text:#d4d4d8; --link:#f4f4f5;
+    color-scheme: dark;
+  }
+}
+:root[data-tema="oscuro"]{
+  --bg:#121214; --card:#1c1c1f; --text:#ececef; --muted:#9a9aa2; --line:#2c2c31;
+  --accent:#fb923c; --chip:#26262b; --chip-text:#d4d4d8; --link:#f4f4f5;
+  color-scheme: dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:64px}
+body{margin:0; background:var(--bg); color:var(--text);
+  font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--link); text-decoration:none}
+.envoltura{max-width:760px; margin:0 auto; padding:0 16px 48px}
+header.portada{padding:28px 0 12px}
+.marca{display:flex; align-items:center; justify-content:space-between; gap:12px}
+h1{font-size:28px; letter-spacing:-.02em; margin:0}
+h1 span{color:var(--accent)}
+.fecha{color:var(--muted); margin:4px 0 0; font-size:15px}
+.fecha::first-letter{text-transform:uppercase}
+button.tema{border:1px solid var(--line); background:var(--card); color:var(--text);
+  border-radius:999px; width:40px; height:40px; font-size:18px; cursor:pointer}
+nav.indice{position:sticky; top:0; z-index:5; background:var(--bg);
+  display:flex; gap:8px; overflow-x:auto; padding:10px 0; margin:0 -16px; padding-left:16px; padding-right:16px;
+  border-bottom:1px solid var(--line); scrollbar-width:none}
+nav.indice::-webkit-scrollbar{display:none}
+nav.indice a{flex:0 0 auto; background:var(--chip); color:var(--chip-text); border-radius:999px;
+  padding:6px 12px; font-size:14px; white-space:nowrap}
+section.bloque{margin-top:28px}
+section.bloque h2{font-size:20px; margin:0 0 10px; display:flex; align-items:center; gap:8px}
+section.bloque h2 small{font-weight:400; color:var(--muted); font-size:13px; margin-left:auto}
+ol.noticias{list-style:none; margin:0; padding:0; background:var(--card); border:1px solid var(--line);
+  border-radius:14px; overflow:hidden}
+ol.noticias li{padding:14px 16px; border-top:1px solid var(--line)}
+ol.noticias li:first-child{border-top:0}
+.titular{font-size:17px; font-weight:600; line-height:1.35; display:block}
+.titular:hover{color:var(--accent)}
+.resumen{color:var(--muted); font-size:14.5px; margin:4px 0 0}
+.meta{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-top:8px; font-size:13px; color:var(--muted)}
+.meta .hora{margin-right:2px}
+.meta a.fuente{background:var(--chip); color:var(--chip-text); border-radius:6px; padding:2px 8px}
+.meta a.fuente:hover{color:var(--accent)}
+.meta .varias{color:var(--accent); font-weight:600}
+.vacio{color:var(--muted); padding:14px 16px; margin:0}
+.aviso{color:var(--muted); font-size:13px; margin:6px 2px 0}
+footer{margin-top:40px; color:var(--muted); font-size:13px; line-height:1.6}
+footer a{text-decoration:underline}
+details summary{cursor:pointer}
+ul.estado{columns:2; padding-left:18px; margin:8px 0}
+.ko{color:#dc2626}
+ul.dias{list-style:none; padding:0; background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden}
+ul.dias li a{display:block; padding:12px 16px; border-top:1px solid var(--line)}
+ul.dias li:first-child a{border-top:0}
+ul.dias li a::first-letter{text-transform:uppercase}
+@media (max-width:480px){
+  h1{font-size:24px}
+  .titular{font-size:16.5px}
+  ul.estado{columns:1}
+}
+.botones{display:flex; gap:8px}
+@keyframes girar{to{transform:rotate(360deg)}}
+.girando{animation:girar .8s linear infinite}</style>
+</head>
+<body>
+<div class="envoltura">
+  <header class="portada">
+    <div class="marca">
+      <div>
+        <h1>Noticia<span>rio</span></h1>
+        <p class="fecha">sábado 2 de enero de 2027 · actualizado a las 07:00</p>
+      </div>
+      <div class="botones">
+        
+        <button class="tema" id="tema" aria-label="Cambiar modo claro u oscuro" title="Modo claro / oscuro"></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="indice" aria-label="Bloques">
+    <a href="#ia">🤖 Inteligencia artificial</a><a href="#tecnologia">💻 Tecnología</a><a href="#politica">🏛️ Política de España</a><a href="#realmadrid">⚽ Real Madrid</a><a href="#importante">📰 Lo más importante del día</a>
+  </nav>
+
+  <main>
+  
+    <section class="bloque" id="ia">
+      <h2>🤖 Inteligencia artificial</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1QxMEJjVVpFOHRFQTRCbHNYUDlENzVzWC1fRlBNS1dEY1d2a2xUMEhzaWJvV3l6b0pmcGo4RVVQY2dLNllxbDB5ZDVKRklXemM3cURxR3haNUpBMU5ENmp1LURURE1HQlh0X3UwZkJjMmNOT0VaZDVNaldOQ0EyRU1WaEhtMzVkZUMtMkswZFhxWmZZNXJkdXlaNlg?oc=5" target="_blank" rel="noopener" title="Original: Anthropic says it &#39;unintentionally&#39; sent 2 years of user data to outside firm">Anthropic dice que envió &#34;involuntariamente&#34; 2 años de datos de usuarios a empresas externas</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 05:53</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1QxMEJjVVpFOHRFQTRCbHNYUDlENzVzWC1fRlBNS1dEY1d2a2xUMEhzaWJvV3l6b0pmcGo4RVVQY2dLNllxbDB5ZDVKRklXemM3cURxR3haNUpBMU5ENmp1LURURE1HQlh0X3UwZkJjMmNOT0VaZDVNaldOQ0EyRU1WaEhtMzVkZUMtMkswZFhxWmZZNXJkdXlaNlg?oc=5" target="_blank" rel="noopener" title="Anthropic says it &#39;unintentionally&#39; sent 2 years of user data to outside firm">Business Insider</a><a class="fuente" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNRXFKalp5NjJaREJ2NVNqNGdEVVo0S0s4ektCRUdGN3loa29RelhOVnNPOHRTT013d3ZzaFZxVF9qdTFJejZIOGJHc3ktZUpxQWIzTXpWQTRIUUlvYW1fc3FVN05kWnBTMVpyRUtxY3hyVG55OWtGdVJja1pHZVZ6OFlQN0dRN09MVUU5R09sV0ZYeHVidTByNG9sUWc0c2lTQmYxeUlOQlBuVVZ5UmZPUFVMWFlFRjJBVVRfclBXeklFcEVY?oc=5" target="_blank" rel="noopener" title="Claude shared user data with an outside firm for years, and you probably never noticed">Digital Trends</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkRHLV9zVlNTak5YNDBFN3lBTVVUMC1ySlFVTVhISktyNTJ5R1pYVy0ya1FKSUx0LVNHUlh3R3Z5Q2l6Z1RZZ0ppRHZWN1Z1Z2RqSU1pd3BOMEdzckhvSjJ3WWJHeWRlR08tTlo3UDhWTmVJUjhtN2lQaUs5aDRsQ2xzN3M0UdIBiwFBVV95cUxON3duWFI3WnRKeWNwYkhVX3o0aFlhN0lfcVJUQkpreDUzTGRZWV9UbzA4WEJDY1B2YXZHd1JwSG5RUlE0YUhZeVpLQmd6eE1GUFV5NTQzUk81bmR1cmVNRVlBMlJVRHBkTVhMaEFWZzFZcHRyRzcwR1FjeFF0dEZxQmo0SFZxanVOSVJR?oc=5" target="_blank" rel="noopener" title="Original: New artificial intelligence laws go into effect">Nuevas leyes de inteligencia artificial entran en vigor</a>
+          
+          <div class="meta">
+            <span class="hora">00:31</span>
+            <span class="varias">3 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkRHLV9zVlNTak5YNDBFN3lBTVVUMC1ySlFVTVhISktyNTJ5R1pYVy0ya1FKSUx0LVNHUlh3R3Z5Q2l6Z1RZZ0ppRHZWN1Z1Z2RqSU1pd3BOMEdzckhvSjJ3WWJHeWRlR08tTlo3UDhWTmVJUjhtN2lQaUs5aDRsQ2xzN3M0UdIBiwFBVV95cUxON3duWFI3WnRKeWNwYkhVX3o0aFlhN0lfcVJUQkpreDUzTGRZWV9UbzA4WEJDY1B2YXZHd1JwSG5RUlE0YUhZeVpLQmd6eE1GUFV5NTQzUk81bmR1cmVNRVlBMlJVRHBkTVhMaEFWZzFZcHRyRzcwR1FjeFF0dEZxQmo0SFZxanVOSVJR?oc=5" target="_blank" rel="noopener" title="New artificial intelligence laws go into effect">FOX21 News Colorado</a><a class="fuente" href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5CTXdfOUgyMEQ4Z20xRGJmNVFtYWtmRWVfUWFfS1V0TUI3V2YxREtRckZlS1FycTBHZUN5WjUxR0tZU3NvdElXdlFyOGJaY3NNczcwV0k5ZEx0ckwxc0Q3Vmp5bDJyQmQwSWxLVg?oc=5" target="_blank" rel="noopener" title="New 2027 laws in New York address artificial intelligence, social media, insurance and more">CBS News</a><a class="fuente" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE0tdXpnMlVXRHR4S3Y0ajMtSlhIR0NDc2NaUDRtZWpqNWxBcU1KQ3N2WDhDdk9YUEt1UmZjYUdSZGtJTUVISmh6UG01WUp0ekFzVHc3aVBuZEF5MmtxWDV3djRuMUxKOXhENUZtcmNlMmk?oc=5" target="_blank" rel="noopener" title="New Colorado laws on artificial intelligence, rideshare companies begin in 2027">Colorado Newsline</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMifEFVX3lxTE1HU1dkb0FtSUdOZ2c0WEZpQWxOT21lSmJrR1llUzhROTVRdGllVWVQbExkMjAzZW9MTE1rNF9tYVVHeUcwUGx4Z29aQU8xQmEwMWo0Qmt4bFRpZG9QTWpVRkJ4alhUazQwXzZuWHZUcXhDcUo5MXR2RHpQM0o?oc=5" target="_blank" rel="noopener" title="Original: Hackers targeted Anthropic in Christmas AI breach that exposed Google code">Hackers atacan a Anthropic en Navidad por violación de IA que expuso el código de Google</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 18:52</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMifEFVX3lxTE1HU1dkb0FtSUdOZ2c0WEZpQWxOT21lSmJrR1llUzhROTVRdGllVWVQbExkMjAzZW9MTE1rNF9tYVVHeUcwUGx4Z29aQU8xQmEwMWo0Qmt4bFRpZG9QTWpVRkJ4alhUazQwXzZuWHZUcXhDcUo5MXR2RHpQM0o?oc=5" target="_blank" rel="noopener" title="Hackers targeted Anthropic in Christmas AI breach that exposed Google code">Mashable</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZEZzdGZpVnVZN3BMZnA5X2lnYWJLTWdqcTVyQ3VuZEJjTldfTVE3blhvMmswLVBrSnNDQnd1VHJQOFkwd0FwNmRhREhCOHNTZjJTQXVxZjBvV0dUVEozdWNhMDZXTGRBUUtOSjktcXlSTGp6U080NW1LNlpQRlFvSHlhSUsyV1d5Nl9B?oc=5" target="_blank" rel="noopener" title="Hackers Target Anthropic In Christmas Cyberattack That Exposed Google’s AI Code">LinkedIn</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDZKRGJKSnVqTlgzSVZGQTJNamI5TW4wamZocDl0dUxBb3RtTUxHMDdlRHBCY3FnZmlnWlpYX1VTSEN1ejMxNkxRcWgyTFU0YktJaDlrRFlUZGwyYTcwVnMyOVFaYVdjaTQ1WmRoNWJTMGdiZUdXMUNTRXRTNWx2al9ONW9mQWtpQ3ZLLS1uMnRmaVdFQ29MUjAzU1NnYlE5c1E?oc=5" target="_blank" rel="noopener" title="Original: Anthropic Hides Device Scanner In Claude Desktop">Anthropic oculta el escáner de dispositivos en Claude Desktop</a>
+          
+          <div class="meta">
+            <span class="hora">00:30</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDZKRGJKSnVqTlgzSVZGQTJNamI5TW4wamZocDl0dUxBb3RtTUxHMDdlRHBCY3FnZmlnWlpYX1VTSEN1ejMxNkxRcWgyTFU0YktJaDlrRFlUZGwyYTcwVnMyOVFaYVdjaTQ1WmRoNWJTMGdiZUdXMUNTRXRTNWx2al9ONW9mQWtpQ3ZLLS1uMnRmaVdFQ29MUjAzU1NnYlE5c1E?oc=5" target="_blank" rel="noopener" title="Anthropic Hides Device Scanner In Claude Desktop">Forbes</a><a class="fuente" href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOcnNZUktjX2ZzazNQMF8tUnZ2R2dNZ2lTN1pja3pScS1FODBsVllVcHRwMEVxQmRKc1dVei0wRTJCeWNpVkVkYXVjcDhZeVE0VmdkVHAyYkg1MDNQdEhyYlpCaDlLemhDYlZFbGZKcV94aHdMaEhGMzAtWHhXSUtIRExmNjZYSEFmdHhHelFOcTVqT09ZMDEyekV3?oc=5" target="_blank" rel="noopener" title="Anthropic Hides Device Scanner In Claude Desktop">Yahoo Tech</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOTlh6eDhHT2VTZWlBNWlKakxoaC1MQTZaTm15d1l0eFJiSC04Rkw0UzBhczdvaGxLNnl2VjItak9TMWI0cEtjTzlhbFltZy1ITHZOOTJWbGVqaExoYXFCVjBPNEpDLUFEYWVRY1dYSGFBY3ZoT0xPamcxTFlidkRYemYtQnpyS2dwV3hLT3pWSHdjM25mS0R1V0tR0gGaAUFVX3lxTE5ZMW5nSTlDTTZYcFRpMEVPd1NNb255cVVTQzJzcFhNYXlTak1pQUR2a3A0VlFGbnpHMHB0blhUdnNhUTVpVHpNekdwSHdKMmZ4RFhJU0M5VmhaYnhOSWFrdzdpNmgxVEZDZ1FIdEFqd1hBaEhuQ1dHVjV2TzBtandPYkZaeENPQjhnVW9hTENpbElOWUIzRVJPaVE?oc=5" target="_blank" rel="noopener">¿Qué pasó detrás de ChatGPT? Andrew Garfield interpreta a Sam Altman en &#39;Artificial&#39;: fecha de estreno en Méxi</a>
+          
+          <div class="meta">
+            <span class="hora">04:53</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOTlh6eDhHT2VTZWlBNWlKakxoaC1MQTZaTm15d1l0eFJiSC04Rkw0UzBhczdvaGxLNnl2VjItak9TMWI0cEtjTzlhbFltZy1ITHZOOTJWbGVqaExoYXFCVjBPNEpDLUFEYWVRY1dYSGFBY3ZoT0xPamcxTFlidkRYemYtQnpyS2dwV3hLT3pWSHdjM25mS0R1V0tR0gGaAUFVX3lxTE5ZMW5nSTlDTTZYcFRpMEVPd1NNb255cVVTQzJzcFhNYXlTak1pQUR2a3A0VlFGbnpHMHB0blhUdnNhUTVpVHpNekdwSHdKMmZ4RFhJU0M5VmhaYnhOSWFrdzdpNmgxVEZDZ1FIdEFqd1hBaEhuQ1dHVjV2TzBtandPYkZaeENPQjhnVW9hTENpbElOWUIzRVJPaVE?oc=5" target="_blank" rel="noopener" title="¿Qué pasó detrás de ChatGPT? Andrew Garfield interpreta a Sam Altman en &#39;Artificial&#39;: fecha de estreno en Méxi">MILENIO</a><a class="fuente" href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUXM2ZHhVSzVzMEowX0ozdW1MQmhGd1RXZ3B1b0lZdnpCTUlrZ3F3WVRlU2lzX3kwMzJXdEwyU2JGdWQxVGZhMDdELXNxR1R0ZDZCRjNXZUV3SDFZM2UzSkQyRzBtNDVkXzNxUkdkcTJNODNLNUp4b2M2Q29ma19NY0FpcW84OUxjRDVEQ3l5RjcxV2hjWEZoUUkwRDFZRnJ5YkF6dFhtbDJJUEpGRi10WjQ1dHNWRnhBTTN5REI2R0EycE94WndsVzZWakNKWnZXQnV1UXRfazRITUlLWnZReXhwQ1Z5T2MzazFtdy1LY2w?oc=5" target="_blank" rel="noopener" title="¿Qué pasó detrás de ChatGPT? Andrew Garfield interpreta a Sam Altman en &#39;Artificial&#39;; te contamos cuándo llega a México https://mile.io/3WRJ1GF">Facebook</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/" target="_blank" rel="noopener" title="Original: OpenAI&#39;s desktop app kept sending local code to its servers despite privacy opt-outs">La aplicación de escritorio de OpenAI siguió enviando código local a sus servidores a pesar de las opciones de privacidad</a>
+          <p class="resumen">La aplicación de escritorio de OpenAI para ChatGPT y Codex envió cambios de código locales y archivos de proyecto a un servidor de análisis incluso cuando los usuarios desactivaban explícitamente los análisis. Cada turno de chat desencadenó una carga de aproximadamente un megabyte de...</p>
+          <div class="meta">
+            <span class="hora">ayer 10:01</span>
+            
+            <a class="fuente" href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/" target="_blank" rel="noopener" title="OpenAI&#39;s desktop app kept sending local code to its servers despite privacy opt-outs">The Decoder</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder" target="_blank" rel="noopener" title="Original: Plaud says a hacker may have accessed your private recordings and conversations">Plaud dice que un hacker pudo haber accedido a sus grabaciones y conversaciones privadas</a>
+          <p class="resumen">¿Alguna vez alguien te ha grabado con una grabadora de voz Plaud AI? Es posible que un hacker ahora tenga una grabación completa, transcripción y / o resumen de IA de las cosas que dijiste. Plaud acaba de anunciar una violación de datos, una...</p>
+          <div class="meta">
+            <span class="hora">ayer 22:08</span>
+            
+            <a class="fuente" href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder" target="_blank" rel="noopener" title="Plaud says a hacker may have accessed your private recordings and conversations">The Verge</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/" target="_blank" rel="noopener" title="Original: How to regain control of your feed if you’re sticking with social media">Cómo recuperar el control de tu feed si te quedas con las redes sociales</a>
+          <p class="resumen">Dejar las redes sociales es más fácil decirlo que hacerlo, pero si estás cansado de tus feeds y no estás listo para renunciar por completo a las redes sociales, puedes tomar medidas para recuperar tu feed y hacer que vuelva a funcionar para ti.</p>
+          <div class="meta">
+            <span class="hora">ayer 19:00</span>
+            
+            <a class="fuente" href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/" target="_blank" rel="noopener" title="How to regain control of your feed if you’re sticking with social media">TechCrunch</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027" target="_blank" rel="noopener" title="Original: Meet the new tech laws of 2027">Conoce las nuevas leyes tecnológicas de 2027</a>
+          <p class="resumen">A partir de hoy, la IA y los usuarios de las redes sociales en muchos estados viven bajo nuevas reglas destinadas a limitar los riesgos de salud mental en línea, el aumento de los costos de energía, las falsificaciones profundas de IA no reveladas y más. Las leyes incluyen prohibiciones de...</p>
+          <div class="meta">
+            <span class="hora">ayer 14:00</span>
+            
+            <a class="fuente" href="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027" target="_blank" rel="noopener" title="Meet the new tech laws of 2027">The Verge</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica" target="_blank" rel="noopener">China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica</a>
+          <p class="resumen">La inteligencia artificial es la gran tecnología de los últimos años sin lugar a dudas y, según a quién le preguntes, también el mayor peligro . Dicho esto, grandes personajes de la tecnología como Bill Gates ya han…</p>
+          <div class="meta">
+            <span class="hora">ayer 12:00</span>
+            
+            <a class="fuente" href="https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica" target="_blank" rel="noopener" title="China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica">Xataka</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      
+    </section>
+  
+    <section class="bloque" id="tecnologia">
+      <h2>💻 Tecnología</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/historia-tecnologica/hice-mejor-tipografia-mundo-vincent-connare-creo-comic-sans-decadas-despues-no-se-arrepiente-nada" target="_blank" rel="noopener">&#34;Hice la mejor tipografía del mundo&#34;: Vincent Connare creó Comic Sans y décadas después no se arrepiente de nada</a>
+          <p class="resumen">Corría el año 1994. Vincent Connare , que había estudiado Bellas Artes en Nueva York, traía al mundo Comic Sans, una tipografía con más de 30 años de historia y que a día de hoy llega preinstalada en la inmensa mayoría…</p>
+          <div class="meta">
+            <span class="hora">ayer 21:00</span>
+            
+            <a class="fuente" href="https://www.xataka.com/historia-tecnologica/hice-mejor-tipografia-mundo-vincent-connare-creo-comic-sans-decadas-despues-no-se-arrepiente-nada" target="_blank" rel="noopener" title="&#34;Hice la mejor tipografía del mundo&#34;: Vincent Connare creó Comic Sans y décadas después no se arrepiente de nada">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/" target="_blank" rel="noopener" title="Original: Exotic quantum vortexes can be modeled with soap bubbles">Los vórtices cuánticos exóticos se pueden modelar con burbujas de jabón</a>
+          <p class="resumen">Las matemáticas que describen una solución de jabón que fluye más allá de un obstáculo coinciden con el comportamiento cuántico.</p>
+          <div class="meta">
+            <span class="hora">ayer 20:01</span>
+            
+            <a class="fuente" href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/" target="_blank" rel="noopener" title="Exotic quantum vortexes can be modeled with soap bubbles">Ars Technica</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas" target="_blank" rel="noopener">Alemania quiere despedirse del carbón, pero tiene un problema: necesitará hasta 25,3 GW de nuevas centrales de gas</a>
+          <p class="resumen">Alemania lleva mucho tiempo tratando de transformar su sistema energético. Su primera gran apuesta fue el cierre de sus centrales nucleares , que culminó en 2023. También, su apuesta sin ambages por las renovables…</p>
+          <div class="meta">
+            <span class="hora">ayer 20:00</span>
+            
+            <a class="fuente" href="https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas" target="_blank" rel="noopener" title="Alemania quiere despedirse del carbón, pero tiene un problema: necesitará hasta 25,3 GW de nuevas centrales de gas">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/telecomunicaciones/explicacion-que-sigues-recibiendo-llamadas-comerciales-prefijo-400" target="_blank" rel="noopener">La explicación por la que sigues recibiendo llamadas comerciales sin el prefijo 400</a>
+          <p class="resumen">Desde el pasado 17 de octubre en España existe la obligación de identificar con el prefijo 400 las llamadas comerciales. Es algo que se ha repetido por activa y por pasiva, pero pocas veces se habla de la letra pequeña…</p>
+          <div class="meta">
+            <span class="hora">ayer 16:00</span>
+            
+            <a class="fuente" href="https://www.xataka.com/telecomunicaciones/explicacion-que-sigues-recibiendo-llamadas-comerciales-prefijo-400" target="_blank" rel="noopener" title="La explicación por la que sigues recibiendo llamadas comerciales sin el prefijo 400">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/aplicaciones/google-decide-que-apps-ves-android-auto-este-proyecto-open-source-permite-instalar-usar" target="_blank" rel="noopener">Google decide qué apps ves en Android Auto: este proyecto open source permite instalar y usar cualquiera</a>
+          <p class="resumen">Aunque Google ha ido amplianco poco a poco el tipo de apps permitidas en el coche, como el vídeo o los juegos , el catálogo de Android Auto sigue bajo un estricto control. Fuera de las apps aprobadas, la pantalla que…</p>
+          <div class="meta">
+            <span class="hora">ayer 10:00</span>
+            
+            <a class="fuente" href="https://www.xataka.com/aplicaciones/google-decide-que-apps-ves-android-auto-este-proyecto-open-source-permite-instalar-usar" target="_blank" rel="noopener" title="Google decide qué apps ves en Android Auto: este proyecto open source permite instalar y usar cualquiera">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/magnet/hay-quien-paga-le-saquen-al-perro-china-tambien-hay-gente-paga-para-sacarle-perro-a-otro" target="_blank" rel="noopener">Hay quien paga para que le saquen al perro. En China también hay gente ahora que paga para sacarle el perro a otro</a>
+          <p class="resumen">Seguro que estás familiarizado con la figura del paseador de perros . Es toda una profesión y en España existen incluso plataformas que conectan a estos trabajadores con los dueños de las mascotas, permitiendo a estos…</p>
+          <div class="meta">
+            <span class="hora">ayer 15:00</span>
+            
+            <a class="fuente" href="https://www.xataka.com/magnet/hay-quien-paga-le-saquen-al-perro-china-tambien-hay-gente-paga-para-sacarle-perro-a-otro" target="_blank" rel="noopener" title="Hay quien paga para que le saquen al perro. En China también hay gente ahora que paga para sacarle el perro a otro">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein" target="_blank" rel="noopener" title="Original: Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain">Drácula de Bela Lugosi y Frankenstein de Boris Karloff están ahora en el dominio público.</a>
+          <p class="resumen">El nuevo año marca un nuevo comienzo, no solo para usted y para mí, sino también para el tesoro de obras con derechos de autor que ingresan al dominio público. Este año, varias películas, libros, canciones y obras de arte notables de 1931, además...</p>
+          <div class="meta">
+            <span class="hora">ayer 15:00</span>
+            
+            <a class="fuente" href="https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein" target="_blank" rel="noopener" title="Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain">The Verge</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.genbeta.com/ciencia-1/copa-romana-aparecio-soria-arqueologos-creen-que-era-souvenir-muro-adriano" target="_blank" rel="noopener">Una copa romana apareció en Soria. Los arqueólogos creen que era un souvenir del muro de Adriano</a>
+          <p class="resumen">Se ha encontrado en el municipio soriano de Berlanga de Duero una copa que los arqueólogos han analizado y han detectado en su decoración algunos elementos conocidos que hacen suponer que puede pertenecer a una serie…</p>
+          <div class="meta">
+            <span class="hora">ayer 14:00</span>
+            
+            <a class="fuente" href="https://www.genbeta.com/ciencia-1/copa-romana-aparecio-soria-arqueologos-creen-que-era-souvenir-muro-adriano" target="_blank" rel="noopener" title="Una copa romana apareció en Soria. Los arqueólogos creen que era un souvenir del muro de Adriano">Genbeta</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.xataka.com/magnet/ninos-que-lloraron-muerte-su-tamagotchi-tienen-sueldo-industria-juguete-esta-aprovechando" target="_blank" rel="noopener">Los niños que lloraron la muerte de su Tamagotchi ya tienen sueldo. Y la industria del juguete lo está aprovechando</a>
+          <p class="resumen">Parece que la IA puede ser nuestro psicólogo , darnos la receta perfecta para Nochebuena o generar casi cualquier tipo de imagen que le pidamos. Puede facilitarnos muchas tareas, pero parece que hay algo que todavía no…</p>
+          <div class="meta">
+            <span class="hora">ayer 14:00</span>
+            
+            <a class="fuente" href="https://www.xataka.com/magnet/ninos-que-lloraron-muerte-su-tamagotchi-tienen-sueldo-industria-juguete-esta-aprovechando" target="_blank" rel="noopener" title="Los niños que lloraron la muerte de su Tamagotchi ya tienen sueldo. Y la industria del juguete lo está aprovechando">Xataka</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.theverge.com/tech/1063871/ces-2027-what-to-expect" target="_blank" rel="noopener" title="Original: What to expect at CES 2027">Qué esperar en el CES 2027</a>
+          <p class="resumen">El mayor espectáculo tecnológico del año se estrena la próxima semana, trayendo a los principales actores de la industria a Las Vegas. Estaremos en el lugar para ver las mejores demostraciones de productos, los nuevos gadgets más únicos y los más confusos ...</p>
+          <div class="meta">
+            <span class="hora">ayer 14:00</span>
+            
+            <a class="fuente" href="https://www.theverge.com/tech/1063871/ces-2027-what-to-expect" target="_blank" rel="noopener" title="What to expect at CES 2027">The Verge</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      
+    </section>
+  
+    <section class="bloque" id="politica">
+      <h2>🏛️ Política de España</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://elpais.com/espana/2027-01-02/el-veto-del-pp-a-bildu-enfrenta-al-psoe-con-sus-antiguos-socios.html" target="_blank" rel="noopener">El veto del PP a Bildu enfrenta al PSOE con sus antiguos socios</a>
+          <p class="resumen">ERC, Junts y BNG no acudirán a la cita con Feijóo mientras Frente Amplio se lo piensa</p>
+          <div class="meta">
+            <span class="hora">05:30</span>
+            
+            <a class="fuente" href="https://elpais.com/espana/2027-01-02/el-veto-del-pp-a-bildu-enfrenta-al-psoe-con-sus-antiguos-socios.html" target="_blank" rel="noopener" title="El veto del PP a Bildu enfrenta al PSOE con sus antiguos socios">El País</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.larazon.es/espana/vox-coinciden-necesario-aumentar-inversion-defensa_202701026b37bffd187d0d4959c68407.html" target="_blank" rel="noopener">PP y Vox coinciden: es necesario aumentar la inversión en Defensa</a>
+          <p class="resumen">La OTAN exigirá mayor gasto y Tierra, la Armada y el Ejército del Aire esperan renovación</p>
+          <div class="meta">
+            <span class="hora">03:25</span>
+            
+            <a class="fuente" href="https://www.larazon.es/espana/vox-coinciden-necesario-aumentar-inversion-defensa_202701026b37bffd187d0d4959c68407.html" target="_blank" rel="noopener" title="PP y Vox coinciden: es necesario aumentar la inversión en Defensa">La Razón</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.larazon.es/espana/psoe-juega-elecciones-municipales-autonomicas-mayo-tercio-presupuesto-anual_202701026b385a2dca3ee244ee12eb22.html" target="_blank" rel="noopener">El PSOE se juega en las elecciones municipales y autonómicas de mayo un tercio de su presupuesto anual</a>
+          <p class="resumen">La financiación de las instituciones que se renuevan en las municipales y autonómicas asciende a 21 millones</p>
+          <div class="meta">
+            <span class="hora">03:00</span>
+            
+            <a class="fuente" href="https://www.larazon.es/espana/psoe-juega-elecciones-municipales-autonomicas-mayo-tercio-presupuesto-anual_202701026b385a2dca3ee244ee12eb22.html" target="_blank" rel="noopener" title="El PSOE se juega en las elecciones municipales y autonómicas de mayo un tercio de su presupuesto anual">La Razón</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://elpais.com/espana/2027-01-02/la-intensa-agenda-judicial-marca-el-arranque-de-la-nueva-legislatura-con-el-psoe-en-el-disparadero.html" target="_blank" rel="noopener">La intensa agenda judicial marca el arranque de la nueva legislatura con el PSOE en el disparadero</a>
+          <p class="resumen">El PP de Feijóo, golpeado por la sentencia de Kitchen, prevé aprovechar el acelerón del ‘caso Leire Díez’, que se reanuda este enero con los interrogatorios de la exmilitante socialista y Santos Cerdán después de que la…</p>
+          <div class="meta">
+            <span class="hora">05:30</span>
+            
+            <a class="fuente" href="https://elpais.com/espana/2027-01-02/la-intensa-agenda-judicial-marca-el-arranque-de-la-nueva-legislatura-con-el-psoe-en-el-disparadero.html" target="_blank" rel="noopener" title="La intensa agenda judicial marca el arranque de la nueva legislatura con el PSOE en el disparadero">El País</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://elpais.com/espana/2027-01-02/como-han-ido-cambiando-las-reglas-del-poder-en-el-congreso.html" target="_blank" rel="noopener">Cómo han ido cambiando las reglas de juego del Congreso</a>
+          <p class="resumen">El Reglamento de la Cámara, que Álvarez de Toledo ha anunciado que se reformará, ha experimentado 199 cambios en 45 años, pero solo una treintena han sido de fondo. Algunas de las decisiones que han alterado el ‘statu…</p>
+          <div class="meta">
+            <span class="hora">05:30</span>
+            
+            <a class="fuente" href="https://elpais.com/espana/2027-01-02/como-han-ido-cambiando-las-reglas-del-poder-en-el-congreso.html" target="_blank" rel="noopener" title="Cómo han ido cambiando las reglas de juego del Congreso">El País</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.abc.es/espana/2027-arranca-juicio-begona-gomez-horizonte-imputacion-20270102015920-nt.html" target="_blank" rel="noopener">El 2027 arranca con el juicio contra Begoña Gómez en el horizonte y la imputación del PSOE y Pedro Sánchez en el aire</a>
+          <p class="resumen">El PSOE está a punto de salir del Gobierno tras el resultado electoral que dio como triunfador al popular Alberto Núñez Feijóo, pero las investigaciones por casos de corrupción que afectan a quienes estuvieron al lado…</p>
+          <div class="meta">
+            <span class="hora">02:00</span>
+            
+            <a class="fuente" href="https://www.abc.es/espana/2027-arranca-juicio-begona-gomez-horizonte-imputacion-20270102015920-nt.html" target="_blank" rel="noopener" title="El 2027 arranca con el juicio contra Begoña Gómez en el horizonte y la imputación del PSOE y Pedro Sánchez en el aire">ABC</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.elconfidencial.com/espana/andalucia/2027-01-02/juego-tronos-mijas-transfuguismo-vendettas-gobierno-minoria_4496395/" target="_blank" rel="noopener">Juego de tronos en Mijas: 11 años de transfuguismo, &#39;vendettas&#39;… y ahora un Gobierno en minoría</a>
+          <p class="resumen">La ruptura de la ya exedil de Urbanismo, que pasa al grupo de no adscritos, deja al tripartito PP, Vox y Por Mi Pueblo a un concejal de la mayoría absoluta y devuelve la convulsión política al municipio</p>
+          <div class="meta">
+            <span class="hora">05:00</span>
+            
+            <a class="fuente" href="https://www.elconfidencial.com/espana/andalucia/2027-01-02/juego-tronos-mijas-transfuguismo-vendettas-gobierno-minoria_4496395/" target="_blank" rel="noopener" title="Juego de tronos en Mijas: 11 años de transfuguismo, &#39;vendettas&#39;… y ahora un Gobierno en minoría">El Confidencial</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html" target="_blank" rel="noopener">Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP</a>
+          <p class="resumen">Sólo el 19,6% contempla que se quede al margen. El 90% de los electores de derechas cree que PP y Vox se entenderán durante toda la legislatura Leer</p>
+          <div class="meta">
+            <span class="hora">ayer 22:43</span>
+            
+            <a class="fuente" href="https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html" target="_blank" rel="noopener" title="Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP">El Mundo</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.elmundo.es/espana/encuestas/2027/01/01/6b3793adfdddffe12c8b45c3.html" target="_blank" rel="noopener">Más del 85% de los votantes de PP y Vox confían en Álvarez de Toledo para presidir el Congreso</a>
+          <p class="resumen">La tercera autoridad del Estado no convence, en cambio, al ciudadano de izquierdas Leer</p>
+          <div class="meta">
+            <span class="hora">ayer 22:41</span>
+            
+            <a class="fuente" href="https://www.elmundo.es/espana/encuestas/2027/01/01/6b3793adfdddffe12c8b45c3.html" target="_blank" rel="noopener" title="Más del 85% de los votantes de PP y Vox confían en Álvarez de Toledo para presidir el Congreso">El Mundo</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.larazon.es/espana/cloacas-psoe-cierran-filas-frenar-ofensiva-judicial_202701026b38600d182d56027dbfee9d.html" target="_blank" rel="noopener">Las «cloacas» del PSOE cierran filas para frenar la ofensiva judicial</a>
+          <p class="resumen">Los investigados mantienen el contacto entre ellos y planifican sus movimientos procesales a fin de buscar la nulidad de la causa</p>
+          <div class="meta">
+            <span class="hora">03:25</span>
+            
+            <a class="fuente" href="https://www.larazon.es/espana/cloacas-psoe-cierran-filas-frenar-ofensiva-judicial_202701026b38600d182d56027dbfee9d.html" target="_blank" rel="noopener" title="Las «cloacas» del PSOE cierran filas para frenar la ofensiva judicial">La Razón</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      
+    </section>
+  
+    <section class="bloque" id="realmadrid">
+      <h2>⚽ Real Madrid</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWWdMNzgzMUl6enhHdGh5Q2hzOHB4M0RmNEU1WWFPSWE4S0JYbWduR0hwNE9BVm1RdG12OGE0TkhMbS13cWFHVUU2NHF5SUFCR1NlZ2hIX0xWcnl6TVpkZUVvNFBGUW16Y2k0cDdkZDRZam16a3VlYWZJS2RXQVNmLVA0OG9XdkZnc0NnY0dZQ05CYl9pYzhERHpzUzRlSUYwWUhPUEZ0WlIyQWZaSHNzYy1WQ1gyM2tad3BN?oc=5" target="_blank" rel="noopener">Horarios de la 18ª jornada de Liga</a>
+          
+          <div class="meta">
+            <span class="hora">06:44</span>
+            
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWWdMNzgzMUl6enhHdGh5Q2hzOHB4M0RmNEU1WWFPSWE4S0JYbWduR0hwNE9BVm1RdG12OGE0TkhMbS13cWFHVUU2NHF5SUFCR1NlZ2hIX0xWcnl6TVpkZUVvNFBGUW16Y2k0cDdkZDRZam16a3VlYWZJS2RXQVNmLVA0OG9XdkZnc0NnY0dZQ05CYl9pYzhERHpzUzRlSUYwWUhPUEZ0WlIyQWZaSHNzYy1WQ1gyM2tad3BN?oc=5" target="_blank" rel="noopener" title="Horarios de la 18ª jornada de Liga">realmadrid.com</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMihAJBVV95cUxNVDJRSy01NG13UHB4dzh1VmlPTUdNU3dZNlJmLTNpb0laZ2NRVTY3SjR6TWhqRUk3OTRzdWpBNHFmN2NHU1h2amRjV2FLa1F2QUxYSXM4eWctTmpzdTc5Y3NrZnBBWlBxc2p6UzNwc2IyUFYwZG84SzBRYXg4U0lRQm0xRFp3R0NYM1BxZVAta3YxclYwall1UGVaVW9oRk13Ujl4LTlqckpab0w0ZTNNLVhteVpmWVctM3cxWk52eTZMb3Nhd3dERm95MFAxdmF3dzhXd3dSTGxnaWcxSjB5RG9HX1dXSHdyX0tTbFlCNEJoS090cEtaOGpfZU56aEl5NElwYg?oc=5" target="_blank" rel="noopener">Real Madrid-La Laguna Tenerife: el líder busca iniciar el año con el 15º triunfo seguido en Liga</a>
+          
+          <div class="meta">
+            <span class="hora">06:26</span>
+            
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMihAJBVV95cUxNVDJRSy01NG13UHB4dzh1VmlPTUdNU3dZNlJmLTNpb0laZ2NRVTY3SjR6TWhqRUk3OTRzdWpBNHFmN2NHU1h2amRjV2FLa1F2QUxYSXM4eWctTmpzdTc5Y3NrZnBBWlBxc2p6UzNwc2IyUFYwZG84SzBRYXg4U0lRQm0xRFp3R0NYM1BxZVAta3YxclYwall1UGVaVW9oRk13Ujl4LTlqckpab0w0ZTNNLVhteVpmWVctM3cxWk52eTZMb3Nhd3dERm95MFAxdmF3dzhXd3dSTGxnaWcxSjB5RG9HX1dXSHdyX0tTbFlCNEJoS090cEtaOGpfZU56aEl5NElwYg?oc=5" target="_blank" rel="noopener" title="Real Madrid-La Laguna Tenerife: el líder busca iniciar el año con el 15º triunfo seguido en Liga">realmadrid.com</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQek93X0FIZmJyZzRlT3dOb01sV2dfY2pnR3Y5SVc4cWNWWVRBa3lEWm5qaGNVeGJFSXphTTJnVmE5LWNhRm5GaUxSdzNNRFJPUEJPOEx0ZVdScE9NbWdPdG5jY0RWd0VRdUljM0xtTkN6a0U1b1hpcWdTYWZSVy1SaXd6N09fQlk?oc=5" target="_blank" rel="noopener">meta_title-fan-clubs-detail</a>
+          
+          <div class="meta">
+            <span class="hora">04:38</span>
+            
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQek93X0FIZmJyZzRlT3dOb01sV2dfY2pnR3Y5SVc4cWNWWVRBa3lEWm5qaGNVeGJFSXphTTJnVmE5LWNhRm5GaUxSdzNNRFJPUEJPOEx0ZVdScE9NbWdPdG5jY0RWd0VRdUljM0xtTkN6a0U1b1hpcWdTYWZSVy1SaXd6N09fQlk?oc=5" target="_blank" rel="noopener" title="meta_title-fan-clubs-detail">realmadrid.com</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdnE4YnBrVkhETWtZOVlsNU01d18zZHk4UkJEOW1OaTdFREZZSDJ4Mm5tb00xLTU0c0M4TDE1WlFWR1ZHT053NzlQdm5CeFd3WXgxanpyUk94dFhuQUNRVTl6a1dGUlJjR0JBdHozOGloLUJzUzg3bGVyNHhLOXI5cnl2MEJDRGlWaVhuZE9Idmx3NURJVWtFRkNYNlpPWHM5TENWSnFGemFaYlE?oc=5" target="_blank" rel="noopener">Comunicado Oficial: fallecimiento de Arthur Sales</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 20:54</span>
+            
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdnE4YnBrVkhETWtZOVlsNU01d18zZHk4UkJEOW1OaTdFREZZSDJ4Mm5tb00xLTU0c0M4TDE1WlFWR1ZHT053NzlQdm5CeFd3WXgxanpyUk94dFhuQUNRVTl6a1dGUlJjR0JBdHozOGloLUJzUzg3bGVyNHhLOXI5cnl2MEJDRGlWaVhuZE9Idmx3NURJVWtFRkNYNlpPWHM5TENWSnFGemFaYlE?oc=5" target="_blank" rel="noopener" title="Comunicado Oficial: fallecimiento de Arthur Sales">realmadrid.com</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.marca.com/futbol/real-madrid/2027/01/01/rodrygo-vuelve-madrid-suyo.html" target="_blank" rel="noopener">Rodrygo vuelve a un Madrid que ya no es el suyo</a>
+          <p class="resumen">Diez meses después de su lesión, el brasileño encara su regreso a un Real Madrid muy diferente, con nuevas jerarquías y un escenario que puede abrirle otra oportunidad Leer</p>
+          <div class="meta">
+            <span class="hora">ayer 23:20</span>
+            
+            <a class="fuente" href="https://www.marca.com/futbol/real-madrid/2027/01/01/rodrygo-vuelve-madrid-suyo.html" target="_blank" rel="noopener" title="Rodrygo vuelve a un Madrid que ya no es el suyo">Marca</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMitgJBVV95cUxPS0poYS1jb3dndmRNM0lvOF9HcHgzWDlJVDY5MTVURkdmUDMxenVXNWNHV3g4Zm1oSTJ4Z2cwcUtPU3BNSjMtN2hUYVJIbkNkaUo1ZDFhQzF3czUwMWMxRVk5NExkMEZBeHByT2Y0bWlpZnZZdGwyclJkRlcwNXFON0Fac2FHRVVWWEVPbWRQcXFfeDlnMm93bGdXb0hGMm5DcktnR0pST0pRNFlGbXhpaXZIa1VJX01PUWtJcVNGcTdoMUNsQWNlTUtiRXdqdlNYLU1SX3dOUVFKZDNSNzJ5QXcxbEVqdHJNaU9RV01EVHFqUU80T3VCUlkzbDl1MHNYcFlBMG1HSGlPaUp4bE8xT3d2MmlmUFRfUm9lNF8wcUhzRkZTRk43RzlrckNwRURxTkJTZTBB?oc=5" target="_blank" rel="noopener">125th anniversary</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 12:10</span>
+            
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMitgJBVV95cUxPS0poYS1jb3dndmRNM0lvOF9HcHgzWDlJVDY5MTVURkdmUDMxenVXNWNHV3g4Zm1oSTJ4Z2cwcUtPU3BNSjMtN2hUYVJIbkNkaUo1ZDFhQzF3czUwMWMxRVk5NExkMEZBeHByT2Y0bWlpZnZZdGwyclJkRlcwNXFON0Fac2FHRVVWWEVPbWRQcXFfeDlnMm93bGdXb0hGMm5DcktnR0pST0pRNFlGbXhpaXZIa1VJX01PUWtJcVNGcTdoMUNsQWNlTUtiRXdqdlNYLU1SX3dOUVFKZDNSNzJ5QXcxbEVqdHJNaU9RV01EVHFqUU80T3VCUlkzbDl1MHNYcFlBMG1HSGlPaUp4bE8xT3d2MmlmUFRfUm9lNF8wcUhzRkZTRk43RzlrckNwRURxTkJTZTBB?oc=5" target="_blank" rel="noopener" title="125th anniversary">realmadrid.com</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://as.com/futbol/primera/un-enero-de-locura-f202701-n/" target="_blank" rel="noopener">Un enero de locura</a>
+          <p class="resumen">El 2027 arrancará con un carrusel de derbis. Solo dos días estarán libres de fútbol. Un mes clave para la pelea por LaLiga, la Copa y la Champions.</p>
+          <div class="meta">
+            <span class="hora">ayer 21:42</span>
+            
+            <a class="fuente" href="https://as.com/futbol/primera/un-enero-de-locura-f202701-n/" target="_blank" rel="noopener" title="Un enero de locura">AS</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.marca.com/futbol/getafe/2027/01/01/getafe-estara-bernabeu-aficion-azulona-agota-entradas-zona-visitante.html" target="_blank" rel="noopener">El Getafe no estará solo en el Bernabéu: la afición azulona agota las entradas para la zona visitante</a>
+          <p class="resumen">Alrededor de 300 hinchas animarán a los de Bordalás desde la grada del Santiago Bernabéu Leer</p>
+          <div class="meta">
+            <span class="hora">ayer 13:13</span>
+            
+            <a class="fuente" href="https://www.marca.com/futbol/getafe/2027/01/01/getafe-estara-bernabeu-aficion-azulona-agota-entradas-zona-visitante.html" target="_blank" rel="noopener" title="El Getafe no estará solo en el Bernabéu: la afición azulona agota las entradas para la zona visitante">Marca</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://as.com/futbol/videos/el-proposito-de-bellingham-para-2027-que-ha-sorprendido-a-propios-y-extranos-f202701-v/" target="_blank" rel="noopener">El propósito de Bellingham para 2027 que ha sorprendido a propios y extraños</a>
+          <p class="resumen">La estrella inglesa del Real Madrid fue preguntado por las redes sociales del club y dejó esta sorprendente respuesta.</p>
+          <div class="meta">
+            <span class="hora">ayer 12:02</span>
+            
+            <a class="fuente" href="https://as.com/futbol/videos/el-proposito-de-bellingham-para-2027-que-ha-sorprendido-a-propios-y-extranos-f202701-v/" target="_blank" rel="noopener" title="El propósito de Bellingham para 2027 que ha sorprendido a propios y extraños">AS</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://as.com/futbol/fotorrelato/asi-celebraron-los-deportistas-la-nochevieja-f202701-f/" target="_blank" rel="noopener">Así celebraron los deportistas la Nochevieja</a>
+          <p class="resumen">Hacemos un repaso de cómo los futbolistas y los deportistas han celebrado el último día del año. En familia, con fuegos artificiales...</p>
+          <div class="meta">
+            <span class="hora">ayer 14:47</span>
+            
+            <a class="fuente" href="https://as.com/futbol/fotorrelato/asi-celebraron-los-deportistas-la-nochevieja-f202701-f/" target="_blank" rel="noopener" title="Así celebraron los deportistas la Nochevieja">AS</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      
+    </section>
+  
+    <section class="bloque" id="importante">
+      <h2>📰 Lo más importante del día</h2>
+      
+      <ol class="noticias">
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFRYRURQN0tGQWhoemRwQmowd1BSSjBhT0dsTWJLOTFUSGgzZlJ3MURDY3ZTR0hYV1FnTVF5bXZhUngyYnV5OVE3djFyRWNRQUNrUTRoRHdRSTRHblVvbkFwZ0hGakQ3UU5mV3MxUEhNcWZhd2Z2R3Uyd01tUTdvTndYeW1RUHNuQ0Ew?oc=5" target="_blank" rel="noopener">Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 20:01</span>
+            <span class="varias">4 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNd2t2aWZpZUE4SDFTd2oycW1oY01HRmFsOHNUN3JWQXZPM28xRTJJQUd0cUlqMUxMOWs1cGFyVzd4T2UwLV95c21Sa2R3NF83YWpUb0VEdjNsQ0hEdXpqSlZMTXliY2lCZzU4TW4waU1Za1ZRQ2lIMFo5T2k0aUppaTE5X0dsMjM2bEpHdHdPWTNMRkpjdFpMVi1VbGxZcnZ6Y2x0Q0JoajktS3pUOHZ3MG5iUTl4R2M?oc=5" target="_blank" rel="noopener" title="Al menos 31 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano">RTVE</a><a class="fuente" href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFRYRURQN0tGQWhoemRwQmowd1BSSjBhT0dsTWJLOTFUSGgzZlJ3MURDY3ZTR0hYV1FnTVF5bXZhUngyYnV5OVE3djFyRWNRQUNrUTRoRHdRSTRHblVvbkFwZ0hGakQ3UU5mV3MxUEhNcWZhd2Z2R3Uyd01tUTdvTndYeW1RUHNuQ0Ew?oc=5" target="_blank" rel="noopener" title="Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano">EFE</a><a class="fuente" href="https://www.20minutos.es/internacional/mueren-menos-29-paramilitares-un-bombardeo-gobierno-colombiano_7079685_0.html" target="_blank" rel="noopener" title="Mueren al menos 29 paramilitares en un bombardeo del Gobierno colombiano">20minutos</a><a class="fuente" href="https://www.lavanguardia.com/internacional/20270101/11720619/29-presuntos-paramilitares-mueren-bombardeo-gobierno-colombiano.html" target="_blank" rel="noopener" title="Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.europapress.es/internacional/noticia-trump-confirma-ataques-drones-cazas-misiles-contra-iran-urge-congreso-actuar-20270102003742.html" target="_blank" rel="noopener">EEUU e Israel lanzan nuevos ataques con drones, cazas y misiles contra Irán</a>
+          <p class="resumen">Estados Unidos e Israel han lanzado este sábado una oleada de bombardeos contra objetivos &#34;terroristas&#34; en Irán, reanudando así los ataques iniciados el 28 de febrero con el objetivo declarado de destruir la capacidad…</p>
+          <div class="meta">
+            <span class="hora">00:37</span>
+            <span class="varias">3 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5OQ3RoMkVXOTBuTFAyQWRDV1F2WWNFUElJMjdCcUpRSWtOYlgtMTRwMkM3Rzc0TS12ZjhxMlM2V2JoMVp5amh5T2xlbWxvMDhXbzJKZTUzcW9HYktTcDdTZ2hlcFpMSnpxU3Uta1J2bw?oc=5" target="_blank" rel="noopener" title="EE.UU. e Israel lanzan nuevos ataques a gran escala contra Irán">EFE</a><a class="fuente" href="https://www.europapress.es/internacional/noticia-trump-confirma-ataques-drones-cazas-misiles-contra-iran-urge-congreso-actuar-20270102003742.html" target="_blank" rel="noopener" title="EEUU e Israel lanzan nuevos ataques con drones, cazas y misiles contra Irán">Europa Press</a><a class="fuente" href="https://www.20minutos.es/internacional/eeuu-israel-lanzan-nuevos-ataques-gran-escala-contra-iran_7079705_0.html" target="_blank" rel="noopener" title="EEUU e Israel lanzan una nueva ofensiva a gran escala contra Irán">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.20minutos.es/internacional/rusia-ucrania-se-acusan-mutuamente-violar-tregua-ano-nuevo-con-miles-ataques-con-drones-misiles_7079612_0.html" target="_blank" rel="noopener">Rusia y Ucrania se acusan mutuamente de violar la tregua de Año Nuevo con miles de ataques con drones y misiles</a>
+          <p class="resumen">Según el mando ucraniano, a consecuencia de las violaciones rusas murieron seis civiles y otros quince resultaron heridos.</p>
+          <div class="meta">
+            <span class="hora">ayer 12:10</span>
+            <span class="varias">3 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNZklCa19xUkdNdElkeEtSOVVSdHJYX1FlaVNQVXBsN19pRmhzalJ1NTN6NERRR29wR2hyazhFdXR0VVpKWVhwSTJ3a3did3FsY2ZXVWRRdzQ5LWVTS3ZyV2p3MXRzbURDR2NOTGdaaHV6S3E0VXQtVzByOGJLU1B4Wi05WEcyMWxWNnF3MEE4R3B1R1RMMFpKMmtyTjNBR1duZDdjUHUyMS1nVk1IX2F3dHJLTXdrXzdLNG42ZUE4WTlPRzAyYm5rTFY3bw?oc=5" target="_blank" rel="noopener" title="Rusia y Ucrania se acusan mutuamente de violar el alto el fuego en el segundo día de la tregua de Año Nuevo">RTVE</a><a class="fuente" href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1oRXNFN3c1eDN0emNXR3pIVmhneFZ6OXBHaGk1aWhKanZfQlc3YXd4VlZzVF85N0pQMXRrb2pUaU1ld1A4R0FRZjNlanRENDdJZDFDU0Rod3RlZ3JKZ1ZDNVlxLVJQNDcwanItNldMZw?oc=5" target="_blank" rel="noopener" title="Seis ucranianos muertos durante una tregua en la que Ucrania y Rusia denuncian violaciones">EFE</a><a class="fuente" href="https://www.20minutos.es/internacional/rusia-ucrania-se-acusan-mutuamente-violar-tregua-ano-nuevo-con-miles-ataques-con-drones-misiles_7079612_0.html" target="_blank" rel="noopener" title="Rusia y Ucrania se acusan mutuamente de violar la tregua de Año Nuevo con miles de ataques con drones y misiles">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPZkV1Nzluam1maEZ1b3QwUTVvRDQweW1hWEtJdGwxTTg0UmsxNm1DN3ZvRkVoRWREbnpNeUI1ZWRLT2h0NkM3bHdhdWxfa0Rua1d6OVBBa1BhU0cxRDJKY3hyQmhjSkoybWVLeGZrWkh5NnNUdlYzRjVaU0dKck1pYXg2OTFYNDkxYWNwMUZ3Mjh3LUJxMnVLZ2l2TVc4Y3pwcFFhaEdiOGNvTjVRUEVTM3lUeHRoZk5sMGZILUNmZ0VJOW4xWl9HM045aFVxanM?oc=5" target="_blank" rel="noopener">Estados Unidos e Israel lanzan una nueva oleada de ataques contra Irán y la cúpula del régimen</a>
+          
+          <div class="meta">
+            <span class="hora">06:17</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPZkV1Nzluam1maEZ1b3QwUTVvRDQweW1hWEtJdGwxTTg0UmsxNm1DN3ZvRkVoRWREbnpNeUI1ZWRLT2h0NkM3bHdhdWxfa0Rua1d6OVBBa1BhU0cxRDJKY3hyQmhjSkoybWVLeGZrWkh5NnNUdlYzRjVaU0dKck1pYXg2OTFYNDkxYWNwMUZ3Mjh3LUJxMnVLZ2l2TVc4Y3pwcFFhaEdiOGNvTjVRUEVTM3lUeHRoZk5sMGZILUNmZ0VJOW4xWl9HM045aFVxanM?oc=5" target="_blank" rel="noopener" title="Estados Unidos e Israel lanzan una nueva oleada de ataques contra Irán y la cúpula del régimen">RTVE</a><a class="fuente" href="https://www.lavanguardia.com/internacional/20270102/11720820/medios-estatales-iranies-informan-explosiones-teheran-mashhad.html" target="_blank" rel="noopener" title="Estados Unidos e Israel vuelven a atacar Irán">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEthUGtpdUpYbWUwZ1dzYTRIY2dQWHQ1aHBpVmJadWg0UVJidlRWVUdMUmtrY1hEMzN5eTRxamlMbDZMNDA0S3g1X0NGbWRvX0FkVU1YbUNIb1NYSFVFdVU3cTVnVXNxTldSZndkeHU2TFAzYzBBVTlPaHczQW1WbUdSRmlQUXVKd2gtT2piU2xBMldlT09xdnA0VWVxLW5wMmdMYm5wdFhqZkpIREd3MA?oc=5" target="_blank" rel="noopener">El fabricante francés de neumáticos Michelin, víctima de un ciberataque que afecta a una parte de sus sistemas informáticos</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 23:21</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEthUGtpdUpYbWUwZ1dzYTRIY2dQWHQ1aHBpVmJadWg0UVJidlRWVUdMUmtrY1hEMzN5eTRxamlMbDZMNDA0S3g1X0NGbWRvX0FkVU1YbUNIb1NYSFVFdVU3cTVnVXNxTldSZndkeHU2TFAzYzBBVTlPaHczQW1WbUdSRmlQUXVKd2gtT2piU2xBMldlT09xdnA0VWVxLW5wMmdMYm5wdFhqZkpIREd3MA?oc=5" target="_blank" rel="noopener" title="El fabricante francés de neumáticos Michelin, víctima de un ciberataque que afecta a una parte de sus sistemas informáticos">RTVE</a><a class="fuente" href="https://www.20minutos.es/tecnologia/michelin-victima-un-ciberataque-que-puede-afectar-sus-servicios_7079681_0.html" target="_blank" rel="noopener" title="Michelin se suma a la ola de ciberataques tras ser víctima de un hackeo que puede afectar a sus servicios">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPaDk2ODQyUS1aRlVvNmlmbHJfcmtNSnpfMUlkYzkzLTlja1l5Zk5EUS1XSHZfTm43ak82dDlLQ3FweEZfVWlrOS10N25ad2V1WjRiakwxUWozNkZuS0Ric043RWp6cTVZTHNmX0MzendVM3JsQ0c2T3lCY2ZVczBvamJIcVg4UENrdy1mM3NURzl0UE4tYWNxQU9adnc?oc=5" target="_blank" rel="noopener">María Corina Machado asegura que 2027 será &#34;la liberación&#34; y convoca marchas para el 23 de enero</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 20:09</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPaDk2ODQyUS1aRlVvNmlmbHJfcmtNSnpfMUlkYzkzLTlja1l5Zk5EUS1XSHZfTm43ak82dDlLQ3FweEZfVWlrOS10N25ad2V1WjRiakwxUWozNkZuS0Ric043RWp6cTVZTHNmX0MzendVM3JsQ0c2T3lCY2ZVczBvamJIcVg4UENrdy1mM3NURzl0UE4tYWNxQU9adnc?oc=5" target="_blank" rel="noopener" title="María Corina Machado asegura que 2027 será &#34;la liberación&#34; y convoca marchas para el 23 de enero">EFE</a><a class="fuente" href="https://www.20minutos.es/internacional/maria-corina-machado-asegura-que-2027-sera-ano-liberacion-convoca-marchas-para-23-enero_7079693_0.html" target="_blank" rel="noopener" title="María Corina Machado asegura que 2027 será el año de &#34;la liberación&#34; y convoca marchas para el 23 de enero">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQUFBmVXp1YW1Ga3pLSDlDVkdNU2ZSa2F3M0VRZUNzT2RJd0VPN0phdWowTVFIMk1Nd1AyU29VUTdxY1NaX3ZxVzVDS3l5NGhfOWRNZDg1STJsZ0tPRy1zYlRuNjdJc21RYUJmLTRVOUFLN24yYkJoZnRBRHEtMnlJZDRZd0RtejVUeUd2NnB4WFFzNmtJWUx4S2dsNA?oc=5" target="_blank" rel="noopener">El PP denuncia la reducción de agentes de Policía y Guardia Civil en Ceuta</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 13:16</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQUFBmVXp1YW1Ga3pLSDlDVkdNU2ZSa2F3M0VRZUNzT2RJd0VPN0phdWowTVFIMk1Nd1AyU29VUTdxY1NaX3ZxVzVDS3l5NGhfOWRNZDg1STJsZ0tPRy1zYlRuNjdJc21RYUJmLTRVOUFLN24yYkJoZnRBRHEtMnlJZDRZd0RtejVUeUd2NnB4WFFzNmtJWUx4S2dsNA?oc=5" target="_blank" rel="noopener" title="El PP denuncia la reducción de agentes de Policía y Guardia Civil en Ceuta">EFE</a><a class="fuente" href="https://www.20minutos.es/ceuta/pp-denuncia-reduccion-agentes-policia-guardia-civil-ceuta-solo-quedan-40-los-240-efectivos-uip-desplegados_7079660_0.html" target="_blank" rel="noopener" title="El PP denuncia la reducción de agentes de Policía y Guardia Civil en Ceuta: solo quedan 40 de los 240 efectivos de la UIP desplegados">20minutos</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5" target="_blank" rel="noopener">La Aemet activa avisos por viento, nieve y lluvia en 11 comunidades, 4 en naranja por oleaje</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 11:25</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWJndExuNlBtSkQ5OE5oSnpiVHFhLVVXSXlHa1BkSlhrdlVCZUR5MzlZa0FiVm1GLWhWOU1NUnFzQkdPMjhSSzhDdUY4NGdfaF9fdFUzZ25fNnVIazlXcGhQWS1xa2tFZ0JUclNXNWoycHhaMFdHN05PRENMdmVjUUpNeDFYVzdlbFE?oc=5" target="_blank" rel="noopener" title="La Aemet activa avisos por viento, nieve y lluvia en 11 comunidades, 4 en naranja por oleaje">EFE</a><a class="fuente" href="https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html" target="_blank" rel="noopener" title="La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve">Europa Press</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://www.20minutos.es/comunidad-valenciana/alicante/muere-un-bebe-18-meses-tras-caer-una-piscina-un-domicilio-crevillent_7079623_0.html" target="_blank" rel="noopener">Muere un bebé de 18 meses tras caer a una piscina de un domicilio en Crevillent</a>
+          <p class="resumen">El CICU recibió sobre las 14.30 horas de este jueves el aviso para asistir a un bebé de 18 meses que había caído a una piscina privada.</p>
+          <div class="meta">
+            <span class="hora">ayer 12:35</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://www.20minutos.es/comunidad-valenciana/alicante/muere-un-bebe-18-meses-tras-caer-una-piscina-un-domicilio-crevillent_7079623_0.html" target="_blank" rel="noopener" title="Muere un bebé de 18 meses tras caer a una piscina de un domicilio en Crevillent">20minutos</a><a class="fuente" href="https://www.lavanguardia.com/local/valencia/20270101/11720559/fallece-bebe-18-meses-caer-piscina-domicilio-crevillent.html" target="_blank" rel="noopener" title="Fallece un bebé de 18 meses tras caer a una piscina de un domicilio en Crevillent">La Vanguardia</a>
+          </div>
+        </li>
+        
+        <li>
+          <a class="titular" href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBJUm9EM1JRSzFqX1JNdU5oVi0wMFZUZ2hBYng1WHNoQ1BaRk5NT3pQN1JsRlozV3hFWnVlUHBteUNxbVB2T0JpXzdSSHd0QjF6VXZGRDRaRURKRTI5RWU2WjhKZmhwNTBpWC1JVm9qYWprYXJ1?oc=5" target="_blank" rel="noopener">La huelga de repartidores a domicilio de este viernes tiene amplio seguimiento, según CCOO</a>
+          
+          <div class="meta">
+            <span class="hora">ayer 13:03</span>
+            <span class="varias">2 medios:</span>
+            <a class="fuente" href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBJUm9EM1JRSzFqX1JNdU5oVi0wMFZUZ2hBYng1WHNoQ1BaRk5NT3pQN1JsRlozV3hFWnVlUHBteUNxbVB2T0JpXzdSSHd0QjF6VXZGRDRaRURKRTI5RWU2WjhKZmhwNTBpWC1JVm9qYWprYXJ1?oc=5" target="_blank" rel="noopener" title="La huelga de repartidores a domicilio de este viernes tiene amplio seguimiento, según CCOO">EFE</a><a class="fuente" href="https://www.20minutos.es/lainformacion/economia-y-finanzas/ccoo-destaca-un-amplio-seguimiento-segunda-huelga-riders-pese-las-denuncias-represalias_7079645_0.html" target="_blank" rel="noopener" title="CCOO destaca un &#34;amplio&#34; seguimiento en la segunda huelga de &#39;riders&#39; pese a las denuncias de &#34;represalias&#34;">20minutos</a>
+          </div>
+        </li>
+        
+      </ol>
+      
+      
+    </section>
+  
+  </main>
+
+  <footer>
+    <p>Se actualiza sola cada día a las 7:00, 14:00 y 20:00 (hora de Madrid) con noticias de las últimas 24 horas leídas por RSS.
+    Cuando varios medios cuentan lo mismo, sale una sola vez con el enlace de cada uno.</p>
+    <p><a href="../archivo/">Días anteriores</a> · <a href="../">Hoy</a></p>
+    <details>
+      <summary>Estado de las fuentes</summary>
+      <ul class="estado">
+        
+        <li>20minutos (importante): 90</li>
+        
+        <li>ABC (politica): 25</li>
+        
+        <li>Anthropic (ia): 0</li>
+        
+        <li>Ars Technica (tecnologia): 6</li>
+        
+        <li>AS (realmadrid): 9</li>
+        
+        <li>EFE (importante): 82</li>
+        
+        <li>El Confidencial (politica): 10</li>
+        
+        <li>El Mundo (politica): 12</li>
+        
+        <li>El País (politica): 3</li>
+        
+        <li>elDiario.es (politica): 3</li>
+        
+        <li>Europa Press (importante): 10</li>
+        
+        <li>Genbeta (ia): 0</li>
+        
+        <li>Genbeta (tecnologia): 5</li>
+        
+        <li>Google AI (ia): 0</li>
+        
+        <li>Google News (español) (ia): 86</li>
+        
+        <li>Google News (inglés) (ia): 89</li>
+        
+        <li>Hipertextual (tecnologia): 1</li>
+        
+        <li>La Razón (politica): 15</li>
+        
+        <li>La Vanguardia (importante): 68</li>
+        
+        <li>Marca (realmadrid): 6</li>
+        
+        <li>Mundo Deportivo (realmadrid): 2</li>
+        
+        <li>OpenAI (ia): 0</li>
+        
+        <li>realmadrid.com (realmadrid): 13</li>
+        
+        <li>Relevo (realmadrid): 1</li>
+        
+        <li>RTVE (importante): 43</li>
+        
+        <li>TechCrunch (ia): 1</li>
+        
+        <li>The Decoder (ia): 5</li>
+        
+        <li>The Verge (ia): 3</li>
+        
+        <li>The Verge (tecnologia): 6</li>
+        
+        <li>Xataka (ia): 1</li>
+        
+        <li>Xataka (tecnologia): 14</li>
+        
+      </ul>
+    </details>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var r=document.documentElement, b=document.getElementById('tema');
+  function oscuro(){var t=r.getAttribute('data-tema');return t?t==='oscuro':matchMedia('(prefers-color-scheme: dark)').matches;}
+  function pinta(){b.textContent=oscuro()?'☀️':'🌙';}
+  pinta();
+  b.addEventListener('click',function(){
+    var nuevo=oscuro()?'claro':'oscuro';
+    r.setAttribute('data-tema',nuevo); localStorage.setItem('tema',nuevo); pinta();
+  });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',pinta);
+})();
+</script>
+</body>
+</html>
